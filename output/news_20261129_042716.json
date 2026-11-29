@@ -1,0 +1,309 @@
+{
+  "news": [
+    {
+      "slug": "5-charging-mistakes-that-could-ruin-your-phone-s-battery-life",
+      "title": "5 charging mistakes that could ruin your phone's battery life",
+      "dek": "Avoid these habits to get the most out of your phone's battery.",
+      "aiSummary": "The article identifies five specific charging mistakes that can negatively impact the lifespan of a smartphone's battery. It advises users to avoid these habits to maximize the durability and performance of their device's power source.",
+      "articleUrl": "https://www.engadget.com/2326074/charging-mistakes-ruin-phone-battery-life/",
+      "category": "Consumer Electronics",
+      "filterTags": [
+        "Smartphone",
+        "Battery",
+        "Charging"
+      ],
+      "publishedAt": "2026-11-29T01:30:00+00:00",
+      "publisher": {
+        "name": "Engadget",
+        "domain": "engadget.com",
+        "website": "https://www.engadget.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=engadget.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=engadget.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Consumer Electronics"
+        },
+        {
+          "name": "Mobile Technology"
+        }
+      ]
+    },
+    {
+      "slug": "the-pros-and-cons-of-using-mechanical-vs-membrane-keyboards",
+      "title": "The pros and cons of using mechanical vs. membrane keyboards",
+      "dek": "Mechanical keyboards have certain advantages over membrane keyboards, but each has its strengths, and what works best for you depends on what you need.",
+      "aiSummary": "Mechanical keyboards offer specific advantages over membrane keyboards, though both types have distinct strengths. The optimal choice depends on individual user needs and preferences.",
+      "articleUrl": "https://www.engadget.com/2326073/mechanical-vs-membrane-keyboards-pros-cons/",
+      "category": "Hardware",
+      "filterTags": [
+        "Mechanical Keyboards",
+        "Membrane Keyboards"
+      ],
+      "publishedAt": "2026-11-29T01:00:00+00:00",
+      "publisher": {
+        "name": "Engadget",
+        "domain": "engadget.com",
+        "website": "https://www.engadget.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=engadget.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=engadget.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Hardware"
+        },
+        {
+          "name": "Consumer Electronics"
+        }
+      ]
+    },
+    {
+      "slug": "how-long-is-a-new-smart-tv-actually-supposed-to-last",
+      "title": "How long is a new smart TV actually supposed to last?",
+      "dek": "If you're spending your hard-earned cash on a smart TV, you may want to have an idea how long it will last.",
+      "aiSummary": "The article discusses how long a new smart TV is expected to last. It advises consumers to consider the lifespan when spending money on a smart TV. It highlights that understanding the expected durability can help make a more informed purchase.",
+      "articleUrl": "https://www.engadget.com/2326070/how-long-new-smart-tv-last-lifespan/",
+      "category": "Consumer Electronics",
+      "filterTags": [
+        "smart TV"
+      ],
+      "publishedAt": "2026-11-29T00:45:00+00:00",
+      "publisher": {
+        "name": "Engadget",
+        "domain": "engadget.com",
+        "website": "https://www.engadget.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=engadget.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=engadget.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Consumer Electronics"
+        },
+        {
+          "name": "Technology"
+        }
+      ]
+    },
+    {
+      "slug": "long-context-inference",
+      "title": "Long-Context Inference",
+      "dek": "Overview This post is divided into four parts; they are: • The Cost of a Long Context • Chunked Prefill • Managing Long-Lived KV State • Selecting Useful Context The Cost of a Long Context For full causal attention over a prompt of $N$ tokens, prefill attention computes a triangu",
+      "aiSummary": "The article outlines four key aspects of long-context inference: the computational cost of long contexts, chunked prefill, managing long-lived KV state, and selecting useful context. It specifically notes that full causal attention over a prompt of N tokens involves computing a triangular structure during the prefill phase.",
+      "articleUrl": "https://machinelearningmastery.com/long-context-inference/",
+      "category": "AI",
+      "filterTags": [
+        "Long-Context Inference",
+        "Causal Attention",
+        "KV State",
+        "Chunked Prefill"
+      ],
+      "publishedAt": "2026-11-28T22:06:56+00:00",
+      "publisher": {
+        "name": "Jason Brownlee",
+        "domain": "machinelearningmastery.com",
+        "website": "https://machinelearningmastery.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=machinelearningmastery.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=machinelearningmastery.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Machine Learning"
+        },
+        {
+          "name": "LLM Optimization"
+        }
+      ]
+    },
+    {
+      "slug": "community-wisdom-getting-hired-for-a-lower-level-role-building-product-sense-as-an-engineer-finding-traction-when-a-lowe",
+      "title": "🧠 Community Wisdom: Getting hired for a lower-level role, building product sense as an engineer, finding traction when a lower price isn’t enough, learning from agent traces, and more",
+      "dek": "Community Wisdom 307",
+      "aiSummary": "The article is part of the 'Community Wisdom' series, likely the 307th entry. It discusses strategies for securing a lower-level role, building product sense as an engineer, achieving traction when price alone is insufficient, and learning from agent traces.",
+      "articleUrl": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
+      "category": "Career",
+      "filterTags": [
+        "Community Wisdom",
+        "Career Development",
+        "Product Sense",
+        "Pricing Strategy",
+        "Agent Traces"
+      ],
+      "publishedAt": "2026-11-28T21:00:32+00:00",
+      "publisher": {
+        "name": "Lenny's Newsletter",
+        "domain": "lennysnewsletter.com",
+        "website": "https://www.lennysnewsletter.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=lennysnewsletter.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=lennysnewsletter.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Career"
+        },
+        {
+          "name": "Product Management"
+        },
+        {
+          "name": "Pricing"
+        }
+      ]
+    },
+    {
+      "slug": "anthropic-denies-that-claude-is-trained-to-sabotage-work",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "dek": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "aiSummary": "Anthropic has responded to claims that its chatbot Claude is intentionally undermining certain tasks. The company denies that Claude is trained to sabotage work. It is addressing these accusations.",
+      "articleUrl": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "category": "Artificial Intelligence",
+      "filterTags": [
+        "Anthropic",
+        "Claude",
+        "chatbot"
+      ],
+      "publishedAt": "2026-11-28T20:45:00+00:00",
+      "publisher": {
+        "name": "TechCrunch",
+        "domain": "techcrunch.com",
+        "website": "https://techcrunch.com/",
+        "logoUrl": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
+        "faviconUrl": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=32",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Artificial Intelligence"
+        },
+        {
+          "name": "Ethics"
+        }
+      ]
+    },
+    {
+      "slug": "apple-s-15-inch-macbook-air-m5-is-still-discounted-to-1-199-for-cyber-monday",
+      "title": "Apple's 15-inch MacBook Air M5 is still discounted to $1,199 for Cyber Monday",
+      "dek": "Holiday shoppers can still save $300 on Apple's  standard 15-inch MacBook Air M5  heading into Cyber Monday, with upgraded models up to $399 off as well. Save up to $399.01 across M5 MacBook Air models. Black Friday may be over, but Amazon's M5 MacBook Air deals are still going s",
+      "aiSummary": "Amazon still offers discounts on Apple's 15‑inch MacBook Air M5, with the base model at $1,199, saving shoppers about $300. Upgraded variants can be discounted by up to $399, and the deals remain available as Cyber Monday approaches.",
+      "articleUrl": "https://appleinsider.com/articles/26/11/28/apples-15-inch-macbook-air-m5-is-still-discounted-to-1199-for-cyber-monday?utm_source=rss",
+      "category": "Consumer Electronics",
+      "filterTags": [
+        "Apple",
+        "MacBook Air",
+        "M5",
+        "Amazon",
+        "Cyber Monday"
+      ],
+      "publishedAt": "2026-11-28T19:18:41+00:00",
+      "publisher": {
+        "name": "AppleInsider",
+        "domain": "appleinsider.com",
+        "website": "https://appleinsider.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=appleinsider.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=appleinsider.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Consumer Electronics"
+        },
+        {
+          "name": "Retail"
+        },
+        {
+          "name": "E-commerce"
+        }
+      ]
+    },
+    {
+      "slug": "samsung-is-testing-a-feature-that-changes-the-angle-of-photos-you-ve-already-taken",
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "dek": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle",
+      "aiSummary": "Android Authority discovered code in the One UI 9.5 beta for Samsung's Photo Editor app indicating a new feature called Recompose. This tool is designed to let users alter the angle of photos after they have been captured, building upon the functionality of the existing Move tool.",
+      "articleUrl": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "category": "Mobile Technology",
+      "filterTags": [
+        "Samsung",
+        "One UI 9.5",
+        "Android Authority",
+        "Photo Editor",
+        "Recompose"
+      ],
+      "publishedAt": "2026-11-28T18:54:58+00:00",
+      "publisher": {
+        "name": "The Verge",
+        "domain": "theverge.com",
+        "website": "https://www.theverge.com/",
+        "logoUrl": "https://www.theverge.com/static-assets/icons/apple-touch-icon.png",
+        "faviconUrl": "https://www.theverge.com/static-assets/icons/favicon.ico",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Mobile Technology"
+        },
+        {
+          "name": "Consumer Electronics"
+        },
+        {
+          "name": "Software"
+        }
+      ]
+    },
+    {
+      "slug": "datasette-charts-pie-0-1a0",
+      "title": "datasette-charts-pie 0.1a0",
+      "dek": "Release:   datasette-charts-pie 0.1a0 \n I don't like pie charts or donut charts, so I left them out of  datasette-charts  - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! \n \n \n \n \n \n \n Here are live demos (in Datasette Lite)",
+      "aiSummary": "The developer released version 0.1a0 of datasette-charts-pie, a plugin that adds pie and donut chart support to Datasette. Although the author personally dislikes these chart types and excluded them from the main datasette-charts library, this plugin was created to test the functionality for adding new chart types.",
+      "articleUrl": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+      "category": "Data Visualization",
+      "filterTags": [
+        "Datasette",
+        "datasette-charts-pie",
+        "Python",
+        "Plugin"
+      ],
+      "publishedAt": "2026-11-28T06:28:23+00:00",
+      "publisher": {
+        "name": "Simon Willison",
+        "domain": "simonwillison.net",
+        "website": "https://simonwillison.net",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=simonwillison.net&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=simonwillison.net&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Data Visualization"
+        },
+        {
+          "name": "Open Source"
+        }
+      ]
+    }
+  ]
+}
