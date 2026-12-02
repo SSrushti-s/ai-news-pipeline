@@ -1,0 +1,1747 @@
+{
+  "news": [
+    {
+      "slug": "delete-the-paper-beat-the-authors-introducing-frontiercs-2",
+      "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+      "dek": "We took 48 published CS papers, deleted each one's key contribution from its own repository, and asked frontier agents to write it back better than the authors did. The best agent pulls it off on 28 of them. The top three are within a point of each other. \n \n \n Paper  ·\n Leaderbo",
+      "aiSummary": "FrontierCS 2 is a benchmark that removes the primary contribution from 48 published computer science papers and challenges frontier AI agents to reconstruct them. The top-performing agent successfully rewrote the contributions better than the authors in 28 cases, with the leading three agents showing very similar performance levels.",
+      "articleUrl": "http://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+      "category": "AI",
+      "filterTags": [
+        "FrontierCS 2",
+        "AI Agents",
+        "Computer Science",
+        "Benchmark"
+      ],
+      "publishedAt": "2026-12-02T09:00:00+00:00",
+      "publisher": {
+        "name": "UC Berkeley",
+        "domain": "berkeley.edu",
+        "website": "https://bair.berkeley.edu/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=berkeley.edu&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=berkeley.edu&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Research"
+        },
+        {
+          "name": "Evaluation"
+        }
+      ]
+    },
+    {
+      "slug": "lego-is-finally-letting-people-buy-extra-smart-bricks-for-30-each",
+      "title": "Lego is finally letting people buy extra Smart Bricks for $30 each",
+      "dek": "There's also a new $40 All-in-One Activator set that's not tied to Lego's existing Star Wars and Pokemon collabs.",
+      "aiSummary": "Lego has begun selling extra Smart Bricks to consumers at a price of $30 each. Additionally, the company has released a new $40 All-in-One Activator set that is independent of their current Star Wars and Pokemon collaborations.",
+      "articleUrl": "https://www.engadget.com/2332979/lego-is-finally-letting-people-buy-extra-smart-bricks-for-30-each/",
+      "category": "Consumer Electronics",
+      "filterTags": [
+        "Lego",
+        "Smart Bricks",
+        "Star Wars",
+        "Pokemon"
+      ],
+      "publishedAt": "2026-12-02T09:00:00+00:00",
+      "publisher": {
+        "name": "Engadget",
+        "domain": "engadget.com",
+        "website": "https://www.engadget.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=engadget.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=engadget.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Consumer Electronics"
+        },
+        {
+          "name": "Toys"
+        },
+        {
+          "name": "Hardware"
+        }
+      ]
+    },
+    {
+      "slug": "totalenergies-to-acquire-assets-of-insolvent-german-solar-firm",
+      "title": "TotalEnergies to Acquire Assets of Insolvent German Solar Firm",
+      "dek": "TotalEnergies SE agreed to acquire assets of insolvent German solar farm and battery-storage developer Enerparc AG, further expanding in Europe’s biggest power market as part of its diversification into electricity.",
+      "aiSummary": "TotalEnergies SE has agreed to purchase the assets of Enerparc AG, a German solar farm and battery-storage developer that is currently insolvent. This acquisition allows TotalEnergies to expand its presence in Europe's largest power market while continuing its strategic diversification into electricity generation.",
+      "articleUrl": "https://www.bloomberg.com/news/articles/2026-12-02/totalenergies-to-acquire-assets-of-insolvent-german-solar-firm",
+      "category": "Energy",
+      "filterTags": [
+        "TotalEnergies",
+        "Enerparc",
+        "Solar",
+        "Battery Storage"
+      ],
+      "publishedAt": "2026-12-02T08:47:40+00:00",
+      "publisher": {
+        "name": "Bloomberg",
+        "domain": "bloomberg.com",
+        "website": "https://www.bloomberg.com/technology",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Energy"
+        },
+        {
+          "name": "Renewables"
+        },
+        {
+          "name": "Corporate M&A"
+        }
+      ]
+    },
+    {
+      "slug": "prior-labs-releases-tabpfn-4-a-tabular-foundation-model-that-uses-10m-rows-as-context-in-one-forward-pass",
+      "title": "Prior Labs Releases TabPFN-4: A Tabular Foundation Model That Uses 10M Rows as Context in One Forward Pass",
+      "dek": "Prior Labs released TabPFN-4, a tabular foundation model that uses up to 10 million rows as context in a single forward pass. It is live through the Prior Labs API, with open weights planned for 2027. \n The post  Prior Labs Releases TabPFN-4: A Tabular Foundation Model That Uses ",
+      "aiSummary": "Prior Labs has released TabPFN-4, a tabular foundation model capable of using up to 10 million rows as context in a single forward pass. The model is currently available via the Prior Labs API, with open weights scheduled for release in 2027.",
+      "articleUrl": "https://www.marktechpost.com/2026/12/02/prior-labs-tabpfn-4-tabular-foundation-model-10-million-rows/",
+      "category": "AI",
+      "filterTags": [
+        "Prior Labs",
+        "TabPFN-4",
+        "Tabular Data",
+        "Foundation Model"
+      ],
+      "publishedAt": "2026-12-02T08:38:21+00:00",
+      "publisher": {
+        "name": "MarkTechPost",
+        "domain": "marktechpost.com",
+        "website": "https://www.marktechpost.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=marktechpost.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=marktechpost.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Machine Learning"
+        }
+      ]
+    },
+    {
+      "slug": "kkr-backed-data-center-firm-s-2-4-billion-loan-sale-faces-delay",
+      "title": "KKR-Backed Data Center Firm’s $2.4 Billion Loan Sale Faces Delay",
+      "dek": "The syndication of a S$3.1 billion ($2.4 billion) loan for Singapore-based data center operator STT GDC Pte. is taking longer than expected to close, people familiar with the matter said, as banks more closely scrutinize AI financing deals.",
+      "aiSummary": "The syndication of a S$3.1 billion loan for Singapore-based data center operator STT GDC Pte. is facing delays as banks increase their scrutiny of AI-related financing deals. The transaction, backed by KKR, is taking longer than anticipated to close due to this heightened review process.",
+      "articleUrl": "https://www.bloomberg.com/news/articles/2026-12-02/kkr-backed-data-center-firm-s-2-4-billion-loan-sale-faces-delay",
+      "category": "Finance",
+      "filterTags": [
+        "KKR",
+        "STT GDC",
+        "Data Centers",
+        "AI Financing"
+      ],
+      "publishedAt": "2026-12-02T08:19:48+00:00",
+      "publisher": {
+        "name": "Bloomberg",
+        "domain": "bloomberg.com",
+        "website": "https://www.bloomberg.com/technology",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Finance"
+        },
+        {
+          "name": "Data Centers"
+        },
+        {
+          "name": "AI"
+        }
+      ]
+    },
+    {
+      "slug": "five-takeaways-from-huang-s-11-hour-questioning-in-washington",
+      "title": "Five Takeaways From Huang’s 11-Hour Questioning in Washington",
+      "dek": "Nvidia Corp. Chief Executive Officer Jensen Huang fielded questions over 11 hours from US Congress members about his affair with an alleged Chinese spy and the diversion of coveted AI chips to China. The controversy has sparked geopolitical concerns and roiled global markets.",
+      "aiSummary": "Nvidia CEO Jensen Huang spent 11 hours answering questions from US Congress members regarding an alleged affair with a Chinese spy and the diversion of AI chips to China. This controversy has triggered geopolitical concerns and caused volatility in global markets.",
+      "articleUrl": "https://www.bloomberg.com/news/articles/2026-12-02/five-takeaways-from-huang-s-11-hour-questioning-in-washington",
+      "category": "Geopolitics",
+      "filterTags": [
+        "Nvidia",
+        "Jensen Huang",
+        "US Congress",
+        "AI chips",
+        "China"
+      ],
+      "publishedAt": "2026-12-02T07:58:33+00:00",
+      "publisher": {
+        "name": "Bloomberg",
+        "domain": "bloomberg.com",
+        "website": "https://www.bloomberg.com/technology",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Geopolitics"
+        },
+        {
+          "name": "Semiconductors"
+        },
+        {
+          "name": "Corporate Governance"
+        }
+      ]
+    },
+    {
+      "slug": "institute-unsure-ai-assisted-mathematician-can-claim-1m-prize",
+      "title": "Institute unsure AI-assisted mathematician can claim $1m prize",
+      "dek": "Levent Alpöge cracked one of maths' oldest problems, the Riemann hypothesis - but only with the help of Anthropic's Claude.",
+      "aiSummary": "Levent Alpöge solved the Riemann hypothesis, one of mathematics' oldest problems, with the assistance of Anthropic's Claude. The Institute is currently uncertain if he can claim the $1 million prize due to the use of AI tools.",
+      "articleUrl": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss",
+      "category": "AI",
+      "filterTags": [
+        "Levent Alpöge",
+        "Riemann hypothesis",
+        "Anthropic",
+        "Claude",
+        "AI"
+      ],
+      "publishedAt": "2026-12-02T07:15:18+00:00",
+      "publisher": {
+        "name": "BBC",
+        "domain": "bbc.com",
+        "website": "https://www.bbc.com/news/technology",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=bbc.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=bbc.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Mathematics"
+        },
+        {
+          "name": "Research"
+        }
+      ]
+    },
+    {
+      "slug": "google-deepmind-releases-cellgemma-an-open-model-for-cell-drug-response",
+      "title": "Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response",
+      "dek": "Google DeepMind released CellGemma, an Apache 2.0 model built on Gemma 4 E4B that predicts how human cells respond to drugs, cytokines and CRISPR edits. It beats a mean-shift baseline on all 32 held-out splits. \n The post  Google DeepMind Releases CellGemma, an Open Model for Cel",
+      "aiSummary": "Google DeepMind has released CellGemma, an Apache 2.0 licensed model based on Gemma 4 E4B designed to predict human cell responses to drugs, cytokines, and CRISPR edits. The model demonstrates superior performance compared to a mean-shift baseline across all 32 held-out test splits.",
+      "articleUrl": "https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response/",
+      "category": "AI",
+      "filterTags": [
+        "Google DeepMind",
+        "CellGemma",
+        "Gemma 4 E4B",
+        "CRISPR",
+        "Apache 2.0"
+      ],
+      "publishedAt": "2026-12-02T06:54:35+00:00",
+      "publisher": {
+        "name": "MarkTechPost",
+        "domain": "marktechpost.com",
+        "website": "https://www.marktechpost.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=marktechpost.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=marktechpost.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Biotechnology"
+        },
+        {
+          "name": "Open Source"
+        }
+      ]
+    },
+    {
+      "slug": "amazon-releases-ergo-1-1t-open-weight-moe-model-for-agentic-coding",
+      "title": "Amazon Releases Ergo: 1.1T Open-Weight MoE Model for Agentic Coding",
+      "dek": "Amazon released Ergo, a 1.1T-parameter open-weight MoE model with 55B active parameters and a 1M-token context, built for agentic coding. It scores 74.2% on DeepSWE and runs on Bedrock or self-hosted vLLM and SGLang. \n The post  Amazon Releases Ergo: 1.1T Open-Weight MoE Model fo",
+      "aiSummary": "Amazon has released Ergo, an open-weight Mixture of Experts model featuring 1.1 trillion total parameters and 55 billion active parameters. Designed for agentic coding with a 1 million token context window, the model achieves a 74.2% score on the DeepSWE benchmark and can be deployed via Bedrock or self-hosted using vLLM and SGLang.",
+      "articleUrl": "https://www.marktechpost.com/2026/12/01/amazon-ergo-open-weight-coding-model/",
+      "category": "AI",
+      "filterTags": [
+        "Amazon",
+        "Ergo",
+        "MoE",
+        "vLLM",
+        "SGLang",
+        "Bedrock",
+        "DeepSWE"
+      ],
+      "publishedAt": "2026-12-02T06:25:46+00:00",
+      "publisher": {
+        "name": "MarkTechPost",
+        "domain": "marktechpost.com",
+        "website": "https://www.marktechpost.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=marktechpost.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=marktechpost.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Open Source"
+        },
+        {
+          "name": "Developer Tools"
+        }
+      ]
+    },
+    {
+      "slug": "china-restricts-exports-of-humanoid-robots-and-underlying-tech",
+      "title": "China restricts exports of humanoid robots — and underlying tech",
+      "dek": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
+      "aiSummary": "China has introduced export controls targeting its most advanced humanoid robots and the underlying technologies. The measures are part of a broader effort to prevent the country's high‑tech products from reaching foreign markets.",
+      "articleUrl": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+      "category": "Hardware",
+      "filterTags": [
+        "humanoid robots",
+        "export controls",
+        "China"
+      ],
+      "publishedAt": "2026-12-02T06:18:01+00:00",
+      "publisher": {
+        "name": "CNBC",
+        "domain": "cnbc.com",
+        "website": "https://www.cnbc.com/technology/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Hardware"
+        },
+        {
+          "name": "Regulation"
+        },
+        {
+          "name": "International Trade"
+        }
+      ]
+    },
+    {
+      "slug": "moving-up-the-value-chain-how-docusign-s-cto-measures-ai-impact-and-builds-for-deprecation",
+      "title": "Moving up the value chain: How Docusign’s CTO measures AI impact and builds for deprecation",
+      "dek": "Stack Overflow Director of Platform Engineering Peter O’Connor sits down with Sagnik Nandy, CTO at Docusign. They dive into how engineering leaders can cut through AI hype with a relentless \"so what?\" mindset, why PR counts are a flawed metric in the age of AI-assisted coding, an",
+      "aiSummary": "Sagnik Nandy, CTO of Docusign, discusses how engineering leaders can assess the true impact of AI by adopting a critical 'so what?' mindset to cut through hype. He argues that traditional metrics like pull request counts are no longer reliable indicators of productivity in an era of AI-assisted coding.",
+      "articleUrl": "https://stackoverflow.blog/2026/12/02/how-docusign-s-cto-measures-ai-impact/",
+      "category": "AI",
+      "filterTags": [
+        "Docusign",
+        "AI",
+        "Engineering Leadership",
+        "Productivity Metrics"
+      ],
+      "publishedAt": "2026-12-02T05:40:00+00:00",
+      "publisher": {
+        "name": "Stack Overflow Blog",
+        "domain": "stackoverflow.blog",
+        "website": "https://stackoverflow.blog",
+        "logoUrl": "https://stackoverflow.blog/apple-touch-icon.png",
+        "faviconUrl": "https://stackoverflow.blog/favicon.ico",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Engineering Management"
+        },
+        {
+          "name": "Software Development"
+        }
+      ]
+    },
+    {
+      "slug": "openai-s-nonprofit-becomes-largest-u-s-charity-with-167-billion",
+      "title": "OpenAI’s Nonprofit Becomes Largest U.S. Charity, With $167 Billion",
+      "dek": "A tax filing revealed the most recent value of the OpenAI Foundation’s assets, including its stake in the artificial intelligence lab.",
+      "aiSummary": "A tax filing disclosed that the OpenAI Foundation's assets are valued at $167 billion, making it the largest U.S. charity. The filing also showed the foundation holds a stake in the AI lab.",
+      "articleUrl": "https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html",
+      "category": "Charity",
+      "filterTags": [
+        "OpenAI",
+        "OpenAI Foundation",
+        "Artificial Intelligence"
+      ],
+      "publishedAt": "2026-12-02T05:22:51+00:00",
+      "publisher": {
+        "name": "The New York Times",
+        "domain": "nytimes.com",
+        "website": "https://www.nytimes.com/section/technology",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Charity"
+        },
+        {
+          "name": "Finance"
+        },
+        {
+          "name": "Artificial Intelligence"
+        }
+      ]
+    },
+    {
+      "slug": "god-s-whispers-delivered-by-unicycle",
+      "title": "God’s whispers, delivered by unicycle",
+      "dek": "AI is solving mathematical problems humans have not. Where does the community go from here?",
+      "aiSummary": "Artificial intelligence is now solving mathematical problems that have previously eluded human researchers. The piece questions the future path for the mathematical community in light of these advances.",
+      "articleUrl": "https://www.ft.com/content/96b3b815-0d4b-4525-9161-367bd530b16b?syn-25a6b1a6=1",
+      "category": "Artificial Intelligence",
+      "filterTags": [
+        "AI",
+        "Mathematics"
+      ],
+      "publishedAt": "2026-12-02T05:00:12+00:00",
+      "publisher": {
+        "name": "Financial Times",
+        "domain": "ft.com",
+        "website": "https://www.ft.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=ft.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=ft.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Artificial Intelligence"
+        },
+        {
+          "name": "Mathematics"
+        }
+      ]
+    },
+    {
+      "slug": "awareness-enabled-physics-for-missing-mechanism-discovery-in-battery-ageing-dynamics",
+      "title": "Awareness-Enabled Physics for Missing-Mechanism Discovery in Battery Ageing Dynamics",
+      "dek": "arXiv:2612.00004v1 Announce Type: new \nAbstract: Accurate prediction of battery ageing is limited not only by parameter uncertainty, but also by physical mechanisms that are absent from the governing model and progressively emerge during long-term operation. Existing physics-info",
+      "aiSummary": "The paper discusses how predicting battery aging is hindered by both uncertain parameters and missing physical mechanisms that develop over time. It proposes an awareness-enabled physics approach to identify these missing mechanisms. The study highlights the need for models that adapt to emerging processes during long-term battery use.",
+      "articleUrl": "https://arxiv.org/abs/2612.00004",
+      "category": "Energy Storage",
+      "filterTags": [
+        "battery ageing",
+        "physics-based modeling",
+        "missing mechanisms",
+        "long-term operation"
+      ],
+      "publishedAt": "2026-12-02T05:00:00+00:00",
+      "publisher": {
+        "name": "arXiv cs.AI",
+        "domain": "arxiv.org",
+        "website": "https://arxiv.org/list/cs.AI",
+        "logoUrl": "https://arxiv.org/static/browse/0.3.4/images/icons/apple-touch-icon.png",
+        "faviconUrl": "https://arxiv.org/static/browse/0.3.4/images/icons/apple-touch-icon.png",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Energy Storage"
+        },
+        {
+          "name": "Battery Technology"
+        },
+        {
+          "name": "Modeling"
+        },
+        {
+          "name": "Physics"
+        }
+      ]
+    },
+    {
+      "slug": "when-road-ids-do-not-transfer-road-set-adaptive-trajectory-recovery-across-cities",
+      "title": "When Road IDs Do Not Transfer: Road-Set-Adaptive Trajectory Recovery Across Cities",
+      "dek": "arXiv:2612.00012v1 Announce Type: new \nAbstract: Road-level trajectory recovery reconstructs traversed road segments from sparse GPS observations, supporting location-based Web services. Cross-city recovery remains challenging when the target road network has no reusable road IDs",
+      "aiSummary": "Road-level trajectory recovery reconstructs traversed road segments from sparse GPS data to support location-based web services. The process remains difficult across different cities when the target road network lacks reusable road IDs.",
+      "articleUrl": "https://arxiv.org/abs/2612.00012",
+      "category": "Geospatial",
+      "filterTags": [
+        "GPS",
+        "Trajectory Recovery",
+        "Road Networks",
+        "arXiv"
+      ],
+      "publishedAt": "2026-12-02T05:00:00+00:00",
+      "publisher": {
+        "name": "arXiv cs.AI",
+        "domain": "arxiv.org",
+        "website": "https://arxiv.org/list/cs.AI",
+        "logoUrl": "https://arxiv.org/static/browse/0.3.4/images/icons/apple-touch-icon.png",
+        "faviconUrl": "https://arxiv.org/static/browse/0.3.4/images/icons/apple-touch-icon.png",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Geospatial"
+        },
+        {
+          "name": "Data Science"
+        },
+        {
+          "name": "Web Services"
+        }
+      ]
+    },
+    {
+      "slug": "from-internal-evidence-to-behavioral-commitment-in-embodied-skill-selection",
+      "title": "From Internal Evidence to Behavioral Commitment in Embodied Skill Selection",
+      "dek": "arXiv:2612.00018v1 Announce Type: new \nAbstract: Agent Skills expose a name and a short description for every skill before any procedure is loaded, and an agent selects a skill from this metadata alone. In this study, we examine where skill selection fails. Across three vision la",
+      "aiSummary": "The paper describes how agents expose skill names and brief descriptions before loading procedures, allowing selection from metadata alone. It investigates where this skill selection process fails across three vision tasks.",
+      "articleUrl": "https://arxiv.org/abs/2612.00018",
+      "category": "Artificial Intelligence",
+      "filterTags": [
+        "Agent Skills",
+        "metadata",
+        "vision"
+      ],
+      "publishedAt": "2026-12-02T05:00:00+00:00",
+      "publisher": {
+        "name": "arXiv cs.AI",
+        "domain": "arxiv.org",
+        "website": "https://arxiv.org/list/cs.AI",
+        "logoUrl": "https://arxiv.org/static/browse/0.3.4/images/icons/apple-touch-icon.png",
+        "faviconUrl": "https://arxiv.org/static/browse/0.3.4/images/icons/apple-touch-icon.png",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Artificial Intelligence"
+        },
+        {
+          "name": "Machine Learning"
+        },
+        {
+          "name": "Computer Vision"
+        }
+      ]
+    },
+    {
+      "slug": "republicans-say-jensen-huang-was-evasive-in-hearing-and-had-wilful-blindness-in-chinese-spy-scandal",
+      "title": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
+      "dek": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his short-lived departure from the company.",
+      "aiSummary": "Republican lawmakers criticized Nvidia CEO Jensen Huang for being evasive and displaying 'wilful blindness' regarding a Chinese spy scandal during a hearing. The CEO was questioned by lawmakers for approximately 12 hours concerning events that led to his brief departure from the company.",
+      "articleUrl": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+      "category": "Technology",
+      "filterTags": [
+        "Jensen Huang",
+        "Nvidia",
+        "Chinese spy scandal",
+        "Congressional hearing"
+      ],
+      "publishedAt": "2026-12-02T04:45:43+00:00",
+      "publisher": {
+        "name": "BBC",
+        "domain": "bbc.com",
+        "website": "https://www.bbc.com/news/technology",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=bbc.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=bbc.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Technology"
+        },
+        {
+          "name": "Geopolitics"
+        },
+        {
+          "name": "Corporate Governance"
+        }
+      ]
+    },
+    {
+      "slug": "jensen-huang-tells-us-congress-he-doesn-t-believe-he-gave-sensitive-information-to-alleged-china-spy",
+      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+      "dek": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
+      "aiSummary": "Nvidia CEO Jensen Huang is being questioned by members of two congressional committees on Capitol Hill. He has stated he does not believe he provided sensitive information to an alleged Chinese spy.",
+      "articleUrl": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+      "category": "Politics",
+      "filterTags": [
+        "Nvidia",
+        "Jensen Huang",
+        "US Congress",
+        "China"
+      ],
+      "publishedAt": "2026-12-02T04:40:45+00:00",
+      "publisher": {
+        "name": "BBC",
+        "domain": "bbc.com",
+        "website": "https://www.bbc.com/news/technology",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=bbc.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=bbc.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Politics"
+        },
+        {
+          "name": "Security"
+        },
+        {
+          "name": "Technology"
+        }
+      ]
+    },
+    {
+      "slug": "senate-banking-chair-prepared-to-compel-lutnick-to-testify-on-nvidia-after-he-backs-out",
+      "title": "Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out",
+      "dek": "Lutnick has come under scrutiny over his handling of Nvidia, which is embroiled in controversy over CEO Jensen Huang's relations with a Megaspeed executive.",
+      "aiSummary": "Lutnick is facing scrutiny for his handling of Nvidia. The company is involved in controversy involving CEO Jensen Huang and a Megaspeed executive. The Senate banking chair is prepared to compel Lutnick to testify after he backed out.",
+      "articleUrl": "https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html",
+      "category": "Finance",
+      "filterTags": [
+        "Nvidia",
+        "Megaspeed",
+        "Jensen Huang",
+        "Lutnick"
+      ],
+      "publishedAt": "2026-12-02T04:20:11+00:00",
+      "publisher": {
+        "name": "CNBC",
+        "domain": "cnbc.com",
+        "website": "https://www.cnbc.com/technology/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Finance"
+        },
+        {
+          "name": "Regulation"
+        },
+        {
+          "name": "Technology"
+        }
+      ]
+    },
+    {
+      "slug": "nvidia-s-jensen-huang-says-he-didn-t-believe-alice-huang-was-a-chinese-spy",
+      "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
+      "dek": "Huang's opening statement came before his closed-door testimony before the heads of the House Foreign Affairs and China Select Committees.",
+      "aiSummary": "Nvidia CEO Jensen Huang testified that he did not believe his wife, Alice Huang, was a Chinese spy. This statement was made during his opening remarks prior to closed-door testimony before the heads of the House Foreign Affairs and China Select Committees.",
+      "articleUrl": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+      "category": "Technology",
+      "filterTags": [
+        "Nvidia",
+        "Jensen Huang",
+        "Alice Huang",
+        "House Foreign Affairs Committee",
+        "China Select Committee"
+      ],
+      "publishedAt": "2026-12-02T04:12:42+00:00",
+      "publisher": {
+        "name": "CNBC",
+        "domain": "cnbc.com",
+        "website": "https://www.cnbc.com/technology/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Technology"
+        },
+        {
+          "name": "Geopolitics"
+        },
+        {
+          "name": "Corporate Governance"
+        }
+      ]
+    },
+    {
+      "slug": "how-to-watch-a-charlie-brown-christmas-for-free-in-2026",
+      "title": "How to watch 'A Charlie Brown Christmas' for free in 2026",
+      "dek": "As 2026 fades into the rearview mirror, now is the season for cozying up in front of the TV with your favorite holiday films. Here's how and when you can watch \"A Charlie Brown Christmas\" for free on Apple TV. Image credit: Apple TV For many of us, the \"Peanuts\" gang has become a",
+      "aiSummary": "In 2026, viewers can stream 'A Charlie Brown Christmas' at no cost on Apple TV. The article outlines the steps and timing for accessing the film. It highlights the holiday season as the perfect time to enjoy the classic Peanuts movie.",
+      "articleUrl": "https://appleinsider.com/articles/26/12/02/how-to-watch-a-charlie-brown-christmas-for-free-in-2026?utm_source=rss",
+      "category": "Entertainment",
+      "filterTags": [
+        "Apple TV",
+        "Peanuts"
+      ],
+      "publishedAt": "2026-12-02T03:58:47+00:00",
+      "publisher": {
+        "name": "AppleInsider",
+        "domain": "appleinsider.com",
+        "website": "https://appleinsider.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=appleinsider.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=appleinsider.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Entertainment"
+        },
+        {
+          "name": "Streaming"
+        },
+        {
+          "name": "Holiday"
+        }
+      ]
+    },
+    {
+      "slug": "nvidia-s-jensen-huang-tells-congress-he-doesn-t-think-he-revealed-secrets-during-affair",
+      "title": "Nvidia’s Jensen Huang Tells Congress He Doesn’t Think He Revealed Secrets During Affair",
+      "dek": "Members of Congress emerged from a lengthy interview with the Nvidia chief saying he failed to answer key questions and was willfully blind about his conduct.",
+      "aiSummary": "During a lengthy interview with Congress, Nvidia CEO Jensen Huang was criticized for failing to answer key questions and appearing willfully blind about his conduct. He also said he did not believe he disclosed confidential information during his affair. The remarks came amid scrutiny of his personal conduct.",
+      "articleUrl": "https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html",
+      "category": "Technology",
+      "filterTags": [
+        "Nvidia",
+        "Jensen Huang"
+      ],
+      "publishedAt": "2026-12-02T03:52:13+00:00",
+      "publisher": {
+        "name": "The New York Times",
+        "domain": "nytimes.com",
+        "website": "https://www.nytimes.com/section/technology",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Technology"
+        },
+        {
+          "name": "Corporate Governance"
+        }
+      ]
+    },
+    {
+      "slug": "defenders-are-limited-by-their-own-organizations",
+      "title": "Defenders Are Limited by Their Own Organizations",
+      "dek": "A cutaway stone fortress: defenders are stuck behind gates tied shut with stamped scrolls, a clerk stamps papers and the stairs double back, while an attacker climbs the outer wall on a rope toward a breach/images/defenders-limited-by-organizations.webp/images/defenders-limited-b",
+      "aiSummary": "The article uses a metaphor of a stone fortress to illustrate how defenders are hindered by their own organizations. It depicts security personnel as being stuck behind gates tied shut by bureaucratic processes, such as stamped papers and complex internal procedures, while attackers exploit these internal limitations to breach the outer defenses.",
+      "articleUrl": "https://danielmiessler.com/blog/defenders-limited-by-organizations?utm_source=rss&utm_medium=feed&utm_campaign=website",
+      "category": "Security",
+      "filterTags": [
+        "Security",
+        "Bureaucracy",
+        "Defense"
+      ],
+      "publishedAt": "2026-12-02T03:35:57+00:00",
+      "publisher": {
+        "name": "Daniel Miessler",
+        "domain": "danielmiessler.com",
+        "website": "https://danielmiessler.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=danielmiessler.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=danielmiessler.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Security"
+        },
+        {
+          "name": "Organizational Strategy"
+        }
+      ]
+    },
+    {
+      "slug": "nvidia-ignored-warning-signs-as-chinese-chip-smuggling-fears-rose",
+      "title": "Nvidia Ignored Warning Signs as Chinese Chip Smuggling Fears Rose",
+      "dek": "The Silicon Valley A.I. chip maker favored business as usual over U.S. policies designed to limit China, according to an examination by The New York Times.",
+      "aiSummary": "The New York Times report found that Nvidia prioritized continuing its operations over complying with U.S. policies aimed at limiting China. The company ignored warning signs about potential chip smuggling concerns.",
+      "articleUrl": "https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html",
+      "category": "Hardware",
+      "filterTags": [
+        "Nvidia",
+        "China",
+        "U.S. policies"
+      ],
+      "publishedAt": "2026-12-02T03:01:52+00:00",
+      "publisher": {
+        "name": "The New York Times",
+        "domain": "nytimes.com",
+        "website": "https://www.nytimes.com/section/technology",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Hardware"
+        },
+        {
+          "name": "Security"
+        },
+        {
+          "name": "Geopolitics"
+        }
+      ]
+    },
+    {
+      "slug": "nvidia-s-rev-lebaredian-america-s-factory-comeback-pairs-humans-with-machines",
+      "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+      "dek": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and",
+      "aiSummary": "NVIDIA Vice President Rev Lebaredian stated at GTC Washington, D.C., that the next technology wave is physical rather than digital, focusing on pairing humans with machines in manufacturing. He announced new open models for humanoid robots and navigation, along with a safety-certified robot chip.",
+      "articleUrl": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+      "category": "AI",
+      "filterTags": [
+        "NVIDIA",
+        "Rev Lebaredian",
+        "GTC",
+        "humanoid robots",
+        "physical AI",
+        "robot chip"
+      ],
+      "publishedAt": "2026-12-02T01:19:00+00:00",
+      "publisher": {
+        "name": "NVIDIA",
+        "domain": "nvidia.com",
+        "website": "https://blogs.nvidia.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=nvidia.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=nvidia.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Robotics"
+        },
+        {
+          "name": "Manufacturing"
+        }
+      ]
+    },
+    {
+      "slug": "pop-os-just-became-my-favorite-os-hands-down-here-s-why",
+      "title": "Pop!_OS just became my favorite OS, hands down – here’s why",
+      "dek": "Every Linux fan (and computer user) should give this a try to see how an operating system should be.",
+      "aiSummary": "The author declares Pop!_OS as their favorite operating system and urges Linux enthusiasts to try it. They highlight its features and user experience as exemplary.",
+      "articleUrl": "https://www.zdnet.com/tech/pop_os-26-04-release-favorite-os/",
+      "category": "Operating Systems",
+      "filterTags": [
+        "Pop!_OS",
+        "Linux"
+      ],
+      "publishedAt": "2026-12-02T01:00:00+00:00",
+      "publisher": {
+        "name": "ZDNet",
+        "domain": "zdnet.com",
+        "website": "https://www.zdnet.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=zdnet.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=zdnet.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Operating Systems"
+        },
+        {
+          "name": "Open Source"
+        }
+      ]
+    },
+    {
+      "slug": "waze-vs-google-maps-their-reliability-depends-on-where-you-are",
+      "title": "Waze vs Google Maps: Their reliability depends on where you are",
+      "dek": "Your location could matter as much as the app you choose. See how Google Maps and Waze differ so your next road trip goes a little more smoothly.",
+      "aiSummary": "The article explains that the reliability of navigation apps like Waze and Google Maps can differ based on the user's location. It compares the two services and offers tips for choosing the best app for a smoother road trip.",
+      "articleUrl": "https://www.engadget.com/2329619/waze-vs-google-maps-which-more-reliable-depends-on-user-location/",
+      "category": "Mapping",
+      "filterTags": [
+        "Waze",
+        "Google Maps",
+        "Google"
+      ],
+      "publishedAt": "2026-12-02T01:00:00+00:00",
+      "publisher": {
+        "name": "Engadget",
+        "domain": "engadget.com",
+        "website": "https://www.engadget.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=engadget.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=engadget.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Mapping"
+        },
+        {
+          "name": "Mobile Apps"
+        },
+        {
+          "name": "Technology"
+        }
+      ]
+    },
+    {
+      "slug": "here-s-what-you-should-look-for-before-buying-a-used-anker-power-station",
+      "title": "Here's what you should look for before buying a used Anker power station",
+      "dek": "Thinking about buying a used Anker power station? Check these important details before you hand over your cash so you don't end up with a dud.",
+      "aiSummary": "If you're considering a used Anker power station, the article advises reviewing key details to avoid a faulty unit. It highlights important factors to examine before making the purchase.",
+      "articleUrl": "https://www.engadget.com/2329618/what-to-look-for-before-buying-used-anker-power-station/",
+      "category": "Hardware",
+      "filterTags": [
+        "Anker",
+        "power station"
+      ],
+      "publishedAt": "2026-12-02T00:30:00+00:00",
+      "publisher": {
+        "name": "Engadget",
+        "domain": "engadget.com",
+        "website": "https://www.engadget.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=engadget.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=engadget.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Hardware"
+        },
+        {
+          "name": "Consumer Electronics"
+        },
+        {
+          "name": "Battery Technology"
+        }
+      ]
+    },
+    {
+      "slug": "ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky",
+      "title": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
+      "dek": "December 1, 2026 — Amazon, the open frontier lab?",
+      "aiSummary": "Amazon has released a new open-weight model named Ergo 1.1T-A55B, which is reported to be the leading US open-weight model. The release positions Amazon as a significant player in the open frontier lab space, with the model reportedly outperforming Thinky.",
+      "articleUrl": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+      "category": "AI",
+      "filterTags": [
+        "Amazon",
+        "Ergo 1.1T-A55B",
+        "Open Weights",
+        "Thinky"
+      ],
+      "publishedAt": "2026-12-02T00:02:51+00:00",
+      "publisher": {
+        "name": "Latent Space",
+        "domain": "latent.space",
+        "website": "https://www.latent.space/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=latent.space&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=latent.space&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Open Source"
+        }
+      ]
+    },
+    {
+      "slug": "large-csv-imports-in-datasette-datasette-advent-day-1",
+      "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+      "dek": "Large CSV imports in Datasette (Datasette Advent Day 1) \nMy open source project Datasette has accumulated a  lot  of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Chr",
+      "aiSummary": "The creator of the open-source project Datasette is launching a December advent calendar to showcase the many new features added to the tool over the past year. The first installment focuses on importing large CSV files into the platform.",
+      "articleUrl": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+      "category": "Open Source",
+      "filterTags": [
+        "Datasette",
+        "CSV"
+      ],
+      "publishedAt": "2026-12-01T23:59:01+00:00",
+      "publisher": {
+        "name": "Simon Willison",
+        "domain": "simonwillison.net",
+        "website": "https://simonwillison.net",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=simonwillison.net&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=simonwillison.net&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Open Source"
+        },
+        {
+          "name": "Data Management"
+        },
+        {
+          "name": "Software Development"
+        }
+      ]
+    },
+    {
+      "slug": "the-unfolding-jensen-huang-scandal-a-timeline",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "dek": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+      "aiSummary": "The article provides an updated timeline of events following Nvidia co‑founder and CEO Jensen Huang's resignation and subsequent reinstatement. It outlines key dates and actions taken during the scandal.",
+      "articleUrl": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "category": "Business",
+      "filterTags": [
+        "Nvidia",
+        "Jensen Huang"
+      ],
+      "publishedAt": "2026-12-01T23:45:58+00:00",
+      "publisher": {
+        "name": "TechCrunch",
+        "domain": "techcrunch.com",
+        "website": "https://techcrunch.com/",
+        "logoUrl": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
+        "faviconUrl": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=32",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Business"
+        },
+        {
+          "name": "Technology"
+        }
+      ]
+    },
+    {
+      "slug": "legendary-apple-investor-warren-buffett-dies-at-age-96",
+      "title": "Legendary Apple investor Warren Buffett dies at age 96",
+      "dek": "Bullish Apple investor and former CEO of the Berkshire Hathaway Warren Buffett has passed away at age 96 leaving big shoes to fill in the investment world. Warren Buffett and Tim Cook. Image source: Apple Buffett was one of the richest and most respected investors known for his v",
+      "aiSummary": "Warren Buffett, the former CEO of Berkshire Hathaway and a prominent investor in Apple, has passed away at the age of 96. His death leaves a significant void in the investment world, where he was known as one of the wealthiest and most respected figures.",
+      "articleUrl": "https://appleinsider.com/articles/26/12/01/legendary-apple-investor-warren-buffett-dies-at-age-96?utm_source=rss",
+      "category": "Finance",
+      "filterTags": [
+        "Apple",
+        "Berkshire Hathaway",
+        "Warren Buffett",
+        "Tim Cook"
+      ],
+      "publishedAt": "2026-12-01T23:28:30+00:00",
+      "publisher": {
+        "name": "AppleInsider",
+        "domain": "appleinsider.com",
+        "website": "https://appleinsider.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=appleinsider.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=appleinsider.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Finance"
+        },
+        {
+          "name": "Investing"
+        },
+        {
+          "name": "Business"
+        }
+      ]
+    },
+    {
+      "slug": "you-can-now-use-claude-by-talking-to-your-apple-watch",
+      "title": "You can now use Claude by talking to your Apple Watch",
+      "dek": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+      "aiSummary": "Apple has released a dedicated Claude app for the Apple Watch, allowing users to interact with the chatbot via voice commands. The app enables hands-free conversations, making it easier to access Claude on the go.",
+      "articleUrl": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "category": "AI",
+      "filterTags": [
+        "Claude",
+        "Apple Watch",
+        "Apple"
+      ],
+      "publishedAt": "2026-12-01T23:25:16+00:00",
+      "publisher": {
+        "name": "TechCrunch",
+        "domain": "techcrunch.com",
+        "website": "https://techcrunch.com/",
+        "logoUrl": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
+        "faviconUrl": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=32",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Hardware"
+        },
+        {
+          "name": "Mobile"
+        }
+      ]
+    },
+    {
+      "slug": "nvidia-s-kari-briski-open-models-are-driving-a-fundamental-shift-in-developing-and-building-software",
+      "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+      "dek": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washington, D.C. For almost 30 years now, “developers were programming logic and instr",
+      "aiSummary": "During her opening session at GTC Washington, D.C., NVIDIA Vice President Kari Briski stated that open models are driving a fundamental shift in software development. She contrasted this with nearly 30 years of traditional programming logic.",
+      "articleUrl": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+      "category": "AI",
+      "filterTags": [
+        "NVIDIA",
+        "Kari Briski",
+        "GTC"
+      ],
+      "publishedAt": "2026-12-01T23:13:57+00:00",
+      "publisher": {
+        "name": "NVIDIA",
+        "domain": "nvidia.com",
+        "website": "https://blogs.nvidia.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=nvidia.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=nvidia.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Software Development"
+        }
+      ]
+    },
+    {
+      "slug": "datasette-1-0a46",
+      "title": "datasette 1.0a46",
+      "dek": "Release:   datasette 1.0a46 \n The big new feature in this alpha is large CSV imports, which I demonstrate in  the first video  in a new advent calendar series that I'm planning on running up to Christmas. \n Also in this release: row pages now list incoming many-to-one foreign key",
+      "aiSummary": "The latest alpha release of Datasette introduces support for large CSV imports, a feature demonstrated in a new advent calendar video series. Additionally, row pages now display incoming many-to-one foreign keys.",
+      "articleUrl": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+      "category": "Data Tools",
+      "filterTags": [
+        "Datasette",
+        "CSV",
+        "Foreign Keys"
+      ],
+      "publishedAt": "2026-12-01T23:08:10+00:00",
+      "publisher": {
+        "name": "Simon Willison",
+        "domain": "simonwillison.net",
+        "website": "https://simonwillison.net",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=simonwillison.net&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=simonwillison.net&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Data Tools"
+        },
+        {
+          "name": "Open Source"
+        }
+      ]
+    },
+    {
+      "slug": "apple-car-key-could-soon-make-its-way-to-select-honda-vehicles",
+      "title": "Apple Car Key could soon make its way to select Honda vehicles",
+      "dek": "The  Apple Wallet  app may soon include digital Car Key support for select Honda vehicles, according to newly found backend code. Honda vehicles could soon offer Apple Car Key support. Apple's Car Key feature has allowed  iPhone  and  Apple Watch  owners to  unlock and start  the",
+      "aiSummary": "New backend code suggests that Apple Wallet could soon support digital Car Key for certain Honda models. If implemented, Honda drivers would be able to use their iPhone or Apple Watch to unlock and start the vehicle. The feature is already available for other car brands.",
+      "articleUrl": "https://appleinsider.com/articles/26/12/01/apple-car-key-could-soon-make-its-way-to-select-honda-vehicles?utm_source=rss",
+      "category": "Automotive",
+      "filterTags": [
+        "Apple",
+        "Apple Wallet",
+        "Apple Car Key",
+        "Honda"
+      ],
+      "publishedAt": "2026-12-01T22:58:22+00:00",
+      "publisher": {
+        "name": "AppleInsider",
+        "domain": "appleinsider.com",
+        "website": "https://appleinsider.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=appleinsider.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=appleinsider.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Automotive"
+        },
+        {
+          "name": "Mobile"
+        },
+        {
+          "name": "Security"
+        }
+      ]
+    },
+    {
+      "slug": "nvidia-s-justin-boitano-building-the-technology-foundation-for-safe-secure-agents",
+      "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+      "dek": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C. “Agents are the new ",
+      "aiSummary": "NVIDIA Vice President of Enterprise Justin Boitano stated that deploying AI agents requires secure and trusted infrastructure. He emphasized that NVIDIA is collaborating with partners to build these foundational systems for use across various industries.",
+      "articleUrl": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+      "category": "AI",
+      "filterTags": [
+        "NVIDIA",
+        "AI Agents",
+        "Enterprise",
+        "Security"
+      ],
+      "publishedAt": "2026-12-01T22:23:50+00:00",
+      "publisher": {
+        "name": "NVIDIA",
+        "domain": "nvidia.com",
+        "website": "https://blogs.nvidia.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=nvidia.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=nvidia.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Enterprise Technology"
+        },
+        {
+          "name": "Security"
+        }
+      ]
+    },
+    {
+      "slug": "google-will-allow-you-to-opt-out-of-ai-training-without-losing-your-search-history",
+      "title": "Google will allow you to opt out of AI training without losing your search history",
+      "dek": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search",
+      "aiSummary": "Google has introduced a new setting that allows users to opt out of having their activity used to train AI models while still keeping their search history active. This change reverses a policy from earlier this year that required users to disable search history to opt out. The move follows reports from TechCrunch.",
+      "articleUrl": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "category": "AI",
+      "filterTags": [
+        "Google",
+        "AI",
+        "search history"
+      ],
+      "publishedAt": "2026-12-01T22:15:33+00:00",
+      "publisher": {
+        "name": "The Verge",
+        "domain": "theverge.com",
+        "website": "https://www.theverge.com/",
+        "logoUrl": "https://www.theverge.com/static-assets/icons/apple-touch-icon.png",
+        "faviconUrl": "https://www.theverge.com/static-assets/icons/favicon.ico",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Privacy"
+        },
+        {
+          "name": "Search"
+        }
+      ]
+    },
+    {
+      "slug": "blackrock-turns-bullish-on-us-stocks-following-tech-sell-off",
+      "title": "BlackRock turns bullish on US stocks following tech sell-off",
+      "dek": "World’s biggest investment group downgraded its view in October but now thinks broader adoption of AI has boosted appeal",
+      "aiSummary": "BlackRock has shifted its stance to become bullish on US equities following a recent tech sell-off. The investment group, which previously lowered its outlook in October, believes that the wider implementation of artificial intelligence has increased their attractiveness.",
+      "articleUrl": "https://www.ft.com/content/de7565ef-fda3-454b-9ca0-894ae2c43bda?syn-25a6b1a6=1",
+      "category": "Finance",
+      "filterTags": [
+        "BlackRock"
+      ],
+      "publishedAt": "2026-12-01T22:06:28+00:00",
+      "publisher": {
+        "name": "Financial Times",
+        "domain": "ft.com",
+        "website": "https://www.ft.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=ft.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=ft.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Finance"
+        },
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Markets"
+        }
+      ]
+    },
+    {
+      "slug": "ty-1-0",
+      "title": "ty 1.0",
+      "dek": "ty 1.0 \nAstral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". \n \n ty  is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty res",
+      "aiSummary": "Astral's fast Python type checker, ty, has reached version 1.0 and is now recommended for production use. It has become the default and most widely deployed type checker at OpenAI, covering millions of lines of critical Python code.",
+      "articleUrl": "https://simonwillison.net/2026/Dec/1/ty/",
+      "category": "Developer Tools",
+      "filterTags": [
+        "ty",
+        "Astral",
+        "Python",
+        "OpenAI",
+        "type checker"
+      ],
+      "publishedAt": "2026-12-01T21:53:09+00:00",
+      "publisher": {
+        "name": "Simon Willison",
+        "domain": "simonwillison.net",
+        "website": "https://simonwillison.net",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=simonwillison.net&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=simonwillison.net&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Developer Tools"
+        },
+        {
+          "name": "Python"
+        },
+        {
+          "name": "AI"
+        }
+      ]
+    },
+    {
+      "slug": "a-new-form-of-memory-helps-robots-learn-complex-skills",
+      "title": "A new form of memory helps robots learn complex skills",
+      "dek": "The method uses large vision-language models to teach smaller models how to remember key details about a robot’s surroundings, making the machines more reactive and resourceful.",
+      "aiSummary": "Researchers developed a method that uses large vision‑language models to train smaller models to retain key details about a robot’s environment. This new memory approach makes robots more reactive and resourceful.",
+      "articleUrl": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
+      "category": "AI",
+      "filterTags": [
+        "Vision-language models",
+        "Robotics",
+        "Machine learning"
+      ],
+      "publishedAt": "2026-12-01T21:35:00+00:00",
+      "publisher": {
+        "name": "MIT CSAIL",
+        "domain": "mit.edu",
+        "website": "https://www.csail.mit.edu/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=mit.edu&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=mit.edu&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Robotics"
+        },
+        {
+          "name": "Computer Vision"
+        }
+      ]
+    },
+    {
+      "slug": "spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year",
+      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "dek": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+      "aiSummary": "SpaceX and Nvidia have disclosed the chip configuration for Elon Musk's upcoming Starmind constellation. The plan involves launching $19 billion worth of chips into space every year.",
+      "articleUrl": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+      "category": "Space",
+      "filterTags": [
+        "SpaceX",
+        "Nvidia",
+        "Starmind",
+        "Elon Musk"
+      ],
+      "publishedAt": "2026-12-01T21:31:12+00:00",
+      "publisher": {
+        "name": "TechCrunch",
+        "domain": "techcrunch.com",
+        "website": "https://techcrunch.com/",
+        "logoUrl": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
+        "faviconUrl": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=32",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Space"
+        },
+        {
+          "name": "Hardware"
+        },
+        {
+          "name": "Telecommunications"
+        }
+      ]
+    },
+    {
+      "slug": "youtube-recap-is-back-and-goes-all-the-way-to-2020-how-to-see-yours",
+      "title": "YouTube Recap is back, and goes all the way to 2020 – how to see yours",
+      "dek": "YouTube Recap now includes music, videos, podcasts, Shorts, and more. We break down how to find yours.",
+      "aiSummary": "YouTube is bringing back its Recap feature, allowing users to view their viewing history and habits across music, videos, podcasts, and Shorts dating all the way back to 2020. The article provides instructions on how users can locate and access their personalized retrospective.",
+      "articleUrl": "https://www.zdnet.com/tech/youtube-recap-2026/",
+      "category": "Streaming",
+      "filterTags": [
+        "YouTube",
+        "YouTube Recap"
+      ],
+      "publishedAt": "2026-12-01T21:19:30+00:00",
+      "publisher": {
+        "name": "ZDNet",
+        "domain": "zdnet.com",
+        "website": "https://www.zdnet.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=zdnet.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=zdnet.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Streaming"
+        },
+        {
+          "name": "Social Media"
+        },
+        {
+          "name": "Entertainment"
+        }
+      ]
+    },
+    {
+      "slug": "anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+      "title": "Anthropic seemed poised to end privacy — then its research dropped",
+      "dek": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital",
+      "aiSummary": "Rumors circulated in the AI community that an internal Anthropic model had successfully cracked 2048-bit RSA encryption, threatening internet privacy. These concerns subsided following the release of new research from the company.",
+      "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+      "category": "AI",
+      "filterTags": [
+        "Anthropic",
+        "RSA",
+        "Encryption",
+        "AI"
+      ],
+      "publishedAt": "2026-12-01T21:07:43+00:00",
+      "publisher": {
+        "name": "The Verge",
+        "domain": "theverge.com",
+        "website": "https://www.theverge.com/",
+        "logoUrl": "https://www.theverge.com/static-assets/icons/apple-touch-icon.png",
+        "faviconUrl": "https://www.theverge.com/static-assets/icons/favicon.ico",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Security"
+        }
+      ]
+    },
+    {
+      "slug": "google-reportedly-plans-to-fundamentally-shift-search-with-ai",
+      "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+      "dek": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid reportedly says she wan",
+      "aiSummary": "Google plans to transform Search into a personal knowledge agent that understands users’ interests and can act on their behalf. The initiative is part of an internal roadmap for 2027 and beyond, with Search head Liz Reid involved.",
+      "articleUrl": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+      "category": "AI",
+      "filterTags": [
+        "Google",
+        "AI",
+        "Search",
+        "personal knowledge agent"
+      ],
+      "publishedAt": "2026-12-01T20:45:10+00:00",
+      "publisher": {
+        "name": "The Verge",
+        "domain": "theverge.com",
+        "website": "https://www.theverge.com/",
+        "logoUrl": "https://www.theverge.com/static-assets/icons/apple-touch-icon.png",
+        "faviconUrl": "https://www.theverge.com/static-assets/icons/favicon.ico",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Search"
+        },
+        {
+          "name": "Product Development"
+        }
+      ]
+    },
+    {
+      "slug": "elon-musk-s-neuralink-widens-its-lead-in-the-brain-implant-race",
+      "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
+      "dek": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization.",
+      "aiSummary": "Neuralink has secured FDA approval to begin the first pivotal clinical trial in the United States for its implantable brain-computer interface. This milestone marks a significant step forward as the company moves closer to commercializing its technology.",
+      "articleUrl": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
+      "category": "Biotech",
+      "filterTags": [
+        "Neuralink",
+        "FDA"
+      ],
+      "publishedAt": "2026-12-01T20:42:45+00:00",
+      "publisher": {
+        "name": "WIRED",
+        "domain": "wired.com",
+        "website": "https://www.wired.com/",
+        "logoUrl": "https://www.wired.com/verso/static/wired-us/assets/favicon.ico",
+        "faviconUrl": "https://www.wired.com/verso/static/wired-us/assets/favicon.ico",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Biotech"
+        },
+        {
+          "name": "Healthcare"
+        },
+        {
+          "name": "Technology"
+        }
+      ]
+    },
+    {
+      "slug": "how-gemini-4-put-google-deepmind-back-at-the-frontier-melvin-johnson-omar-sanseviero",
+      "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
+      "dek": "Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work. If you can watch, see the annotated video on YouTube ( https://youtu.be/RxhG9QCs7bI ) for the demos, slides, an...",
+      "aiSummary": "Melvin Johnson and Omar Sanseviero from Google DeepMind presented at AI Engineer CODE on how Gemini 4 is designed to perform real engineering tasks. The session included demonstrations and slides illustrating the model's capabilities in practical engineering work.",
+      "articleUrl": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/",
+      "category": "AI",
+      "filterTags": [
+        "Gemini 4",
+        "Google DeepMind",
+        "AI Engineer CODE",
+        "Melvin Johnson",
+        "Omar Sanseviero"
+      ],
+      "publishedAt": "2026-12-01T20:18:12+00:00",
+      "publisher": {
+        "name": "Latent Space",
+        "domain": "latent.space",
+        "website": "https://www.latent.space/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=latent.space&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=latent.space&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Machine Learning"
+        },
+        {
+          "name": "Engineering"
+        }
+      ]
+    },
+    {
+      "slug": "forget-the-hyperbole-here-s-what-anthropic-s-encryption-paper-really-means",
+      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+      "dek": "New algorithm is wildly impractical. Here's why it matters anyway.",
+      "aiSummary": "The article discusses Anthropic's new encryption algorithm, noting that it is highly impractical. Despite its limitations, the author explains why the approach still holds significance.",
+      "articleUrl": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+      "category": "Security",
+      "filterTags": [
+        "Anthropic",
+        "encryption",
+        "algorithm"
+      ],
+      "publishedAt": "2026-12-01T19:17:08+00:00",
+      "publisher": {
+        "name": "Ars Technica",
+        "domain": "arstechnica.com",
+        "website": "https://arstechnica.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=arstechnica.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=arstechnica.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Security"
+        },
+        {
+          "name": "AI"
+        }
+      ]
+    },
+    {
+      "slug": "enterprise-rag-advent-calendar-24-days-to-shape-a-perfect-pipeline",
+      "title": "Enterprise RAG Advent Calendar: 24 Days to Shape a Perfect Pipeline",
+      "dek": "A 24-day calendar for AI engineers covering parsing, retrieval, validated generation, and controlled agents, starting with the case for keyword search. \n The post  Enterprise RAG Advent Calendar: 24 Days to Shape a Perfect Pipeline  appeared first on  Towards Data Science .",
+      "aiSummary": "An upcoming 24-day calendar designed for AI engineers focuses on various aspects of retrieval-augmented generation, including parsing, retrieval, validated generation, and controlled agents. The series kicks off by examining the practical application of keyword search.",
+      "articleUrl": "https://towardsdatascience.com/enterprise-rag-advent-calendar-24-days-to-shape-a-perfect-pipeline/",
+      "category": "Artificial Intelligence",
+      "filterTags": [
+        "RAG",
+        "AI",
+        "Towards Data Science"
+      ],
+      "publishedAt": "2026-12-01T18:54:46+00:00",
+      "publisher": {
+        "name": "Medium",
+        "domain": "towardsdatascience.com",
+        "website": "https://towardsdatascience.com/",
+        "logoUrl": "https://towardsdatascience.com/apple-touch-icon.png",
+        "faviconUrl": "https://towardsdatascience.com/favicon.ico",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Artificial Intelligence"
+        },
+        {
+          "name": "Software Development"
+        },
+        {
+          "name": "Data Science"
+        }
+      ]
+    },
+    {
+      "slug": "move-over-garmin-strava-report-suggests-users-are-buying-cheaper-smartwatches",
+      "title": "Move over, Garmin: Strava report suggests users are buying cheaper smartwatches",
+      "dek": "These two watches displaced Garmin in this year’s report.",
+      "aiSummary": "A report from Strava suggests that users are increasingly purchasing cheaper smartwatches instead of Garmin devices. Two specific watch models have displaced Garmin in this year's findings.",
+      "articleUrl": "https://www.zdnet.com/tech/strava-report-fastest-growing-smartwatches-fitness-data/",
+      "category": "Wearables",
+      "filterTags": [
+        "Strava",
+        "Garmin",
+        "smartwatches"
+      ],
+      "publishedAt": "2026-12-01T18:41:56+00:00",
+      "publisher": {
+        "name": "ZDNet",
+        "domain": "zdnet.com",
+        "website": "https://www.zdnet.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=zdnet.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=zdnet.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Wearables"
+        },
+        {
+          "name": "Consumer Tech"
+        }
+      ]
+    }
+  ]
+}
