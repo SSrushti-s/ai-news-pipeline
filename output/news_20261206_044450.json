@@ -1,0 +1,510 @@
+{
+  "news": [
+    {
+      "slug": "amazon-releases-chronos-3-a-1-5b-time-series-model-steered-by-text",
+      "title": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
+      "dek": "Amazon released Chronos-3, an Apache 2.0 time series foundation model family from 25M to 1.5B parameters. It forecasts zero-shot with 32K context and can be steered with plain-text notes about holidays or launches. \n The post  Amazon Releases Chronos-3, a 1.5B Time Series Model S",
+      "aiSummary": "Amazon has released Chronos-3, a family of time series foundation models ranging from 25 million to 1.5 billion parameters under the Apache 2.0 license. The model supports zero-shot forecasting with a 32K context window and allows users to steer predictions using plain-text notes regarding events like holidays or product launches.",
+      "articleUrl": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/",
+      "category": "AI",
+      "filterTags": [
+        "Amazon",
+        "Chronos-3",
+        "Time Series",
+        "Apache 2.0",
+        "Zero-shot"
+      ],
+      "publishedAt": "2026-12-06T04:15:25+00:00",
+      "publisher": {
+        "name": "MarkTechPost",
+        "domain": "marktechpost.com",
+        "website": "https://www.marktechpost.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=marktechpost.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=marktechpost.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Machine Learning"
+        },
+        {
+          "name": "Forecasting"
+        }
+      ]
+    },
+    {
+      "slug": "standard-chartered-suffers-widespread-digital-banking-outage",
+      "title": "Standard Chartered Suffers Widespread Digital Banking Outage",
+      "dek": "Standard Chartered Plc’s digital banking services have suffered hours-long outages affecting customers across Asia and Africa.",
+      "aiSummary": "Standard Chartered Plc faced hours-long outages in its digital banking services. The disruption impacted customers located across Asia and Africa.",
+      "articleUrl": "https://www.bloomberg.com/news/articles/2026-12-06/standard-chartered-suffers-widespread-digital-banking-outage",
+      "category": "Banking",
+      "filterTags": [
+        "Standard Chartered",
+        "Digital Banking"
+      ],
+      "publishedAt": "2026-12-06T01:57:10+00:00",
+      "publisher": {
+        "name": "Bloomberg",
+        "domain": "bloomberg.com",
+        "website": "https://www.bloomberg.com/technology",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Banking"
+        },
+        {
+          "name": "Technology"
+        }
+      ]
+    },
+    {
+      "slug": "how-to-rename-a-bluetooth-device-on-your-iphone-ipad-and-mac",
+      "title": "How to rename a Bluetooth device on your iPhone, iPad and Mac",
+      "dek": "Long and confusing Bluetooth device names don't help anyone. Rename your devices on Apple hardware to keep track of what's connected.",
+      "aiSummary": "The article explains how to rename Bluetooth devices on iPhones, iPads, and Macs. This process helps users manage connections by replacing long or confusing default names with clearer identifiers.",
+      "articleUrl": "https://www.engadget.com/2333440/how-to-rename-bluetooth-device-on-iphone-ipad-mac/",
+      "category": "Consumer Electronics",
+      "filterTags": [
+        "Bluetooth",
+        "iPhone",
+        "iPad",
+        "Mac",
+        "Apple"
+      ],
+      "publishedAt": "2026-12-06T01:30:00+00:00",
+      "publisher": {
+        "name": "Engadget",
+        "domain": "engadget.com",
+        "website": "https://www.engadget.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=engadget.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=engadget.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Consumer Electronics"
+        },
+        {
+          "name": "Mobile Technology"
+        }
+      ]
+    },
+    {
+      "slug": "how-long-do-solar-batteries-usually-last",
+      "title": "How long do solar batteries usually last?",
+      "dek": "How many years can you really expect from a solar battery? Get the lowdown on lifespan, warranties and the signs it's time for a replacement.",
+      "aiSummary": "Solar batteries typically last a certain number of years, with warranties covering that period. The article explains expected lifespan, warranty details, and indicators that a battery needs replacement.",
+      "articleUrl": "https://www.engadget.com/2332945/how-long-solar-batteries-last/",
+      "category": "Energy",
+      "filterTags": [
+        "Solar battery",
+        "Warranty",
+        "Replacement",
+        "Lifespan"
+      ],
+      "publishedAt": "2026-12-06T01:00:00+00:00",
+      "publisher": {
+        "name": "Engadget",
+        "domain": "engadget.com",
+        "website": "https://www.engadget.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=engadget.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=engadget.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Energy"
+        },
+        {
+          "name": "Renewable Energy"
+        },
+        {
+          "name": "Hardware"
+        }
+      ]
+    },
+    {
+      "slug": "common-problems-with-fitbit-devices-and-how-to-fix-them",
+      "title": "Common problems with Fitbit devices and how to fix them",
+      "dek": "Your Fitbit can hit snags at the worst possible moment. Learn about the most common trouble spots and what to try before you call it quits for good.",
+      "aiSummary": "Fitbit devices often experience technical difficulties that can be frustrating for users. The article outlines the most frequent problems encountered with these wearables and provides troubleshooting steps to resolve them before considering a replacement.",
+      "articleUrl": "https://www.engadget.com/2333051/fitbit-common-problems-how-to-fix-them/",
+      "category": "Consumer Electronics",
+      "filterTags": [
+        "Fitbit",
+        "Wearables",
+        "Troubleshooting"
+      ],
+      "publishedAt": "2026-12-06T00:45:00+00:00",
+      "publisher": {
+        "name": "Engadget",
+        "domain": "engadget.com",
+        "website": "https://www.engadget.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=engadget.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=engadget.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Consumer Electronics"
+        },
+        {
+          "name": "Wearables"
+        }
+      ]
+    },
+    {
+      "slug": "hits-misses-and-hidden-gems-the-games-that-made-2026",
+      "title": "Hits, misses and hidden gems - the games that made 2026",
+      "dek": "These are the games that caught our attention, and what they told us about the wider video game industry.",
+      "aiSummary": "The article reviews the video games that gained attention in 2026, categorizing them into hits, misses, and hidden gems. It analyzes how these specific titles reflect broader trends within the video game industry.",
+      "articleUrl": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
+      "category": "Gaming",
+      "filterTags": [
+        "Video Games",
+        "2026"
+      ],
+      "publishedAt": "2026-12-06T00:37:46+00:00",
+      "publisher": {
+        "name": "BBC",
+        "domain": "bbc.com",
+        "website": "https://www.bbc.com/news/technology",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=bbc.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=bbc.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Gaming"
+        },
+        {
+          "name": "Entertainment"
+        }
+      ]
+    },
+    {
+      "slug": "datasette-agent-an-ai-assistant-for-analyzing-data-in-sqlite-datasette-advent-day-4",
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "dek": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) \nA video introduction to  Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. \n This demo also shows Datasette Agent's integratio",
+      "aiSummary": "Datasette Agent is an AI assistant designed to help users analyze and explore data within SQLite databases. The tool is introduced through a video demonstration that highlights its capabilities and integrations.",
+      "articleUrl": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "category": "Data",
+      "filterTags": [
+        "Datasette",
+        "SQLite",
+        "AI"
+      ],
+      "publishedAt": "2026-12-05T23:57:34+00:00",
+      "publisher": {
+        "name": "Simon Willison",
+        "domain": "simonwillison.net",
+        "website": "https://simonwillison.net",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=simonwillison.net&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=simonwillison.net&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Data"
+        },
+        {
+          "name": "AI"
+        }
+      ]
+    },
+    {
+      "slug": "datasette-llm-0-2a0",
+      "title": "datasette-llm 0.2a0",
+      "dek": "Release:   datasette-llm 0.2a0 \n Installing Datasette Agent always pulls in the  datasette-llm  dependency, which itself pulls in  LLM . \n datasette-llm  now adds a  datasette llm  sub-command to Datasette which makes all of the standard LLM commands available. This means that yo",
+      "aiSummary": "The release of datasette-llm 0.2a0 introduces a new 'datasette llm' sub-command to Datasette. This update makes standard LLM commands accessible within the Datasette environment, which is a dependency of the Datasette Agent.",
+      "articleUrl": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "category": "AI",
+      "filterTags": [
+        "datasette-llm",
+        "Datasette",
+        "LLM",
+        "Datasette Agent"
+      ],
+      "publishedAt": "2026-12-05T23:12:52+00:00",
+      "publisher": {
+        "name": "Simon Willison",
+        "domain": "simonwillison.net",
+        "website": "https://simonwillison.net",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=simonwillison.net&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=simonwillison.net&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Open Source"
+        }
+      ]
+    },
+    {
+      "slug": "brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "dek": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to canc",
+      "aiSummary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, has issued an apology after facing intense backlash for hosting a Palantir holiday party. Dozens of artists, including resident DJ Haram, have publicly criticized the venue's decision to host the event.",
+      "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "category": "Arts",
+      "filterTags": [
+        "Pioneer Works",
+        "Palantir",
+        "DJ Haram"
+      ],
+      "publishedAt": "2026-12-05T22:46:47+00:00",
+      "publisher": {
+        "name": "The Verge",
+        "domain": "theverge.com",
+        "website": "https://www.theverge.com/",
+        "logoUrl": "https://www.theverge.com/static-assets/icons/apple-touch-icon.png",
+        "faviconUrl": "https://www.theverge.com/static-assets/icons/favicon.ico",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Arts"
+        },
+        {
+          "name": "Corporate Relations"
+        },
+        {
+          "name": "Community"
+        }
+      ]
+    },
+    {
+      "slug": "nvidia-s-10-q-delay-adds-to-investor-anxiety-over-huang-testimony",
+      "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
+      "dek": "Investors are anxious to see whether Nvidia CEO Jensen Huang's congressional testimony lines up with the official accounting.",
+      "aiSummary": "Investors are growing anxious due to a delay in Nvidia's 10-Q filing. This delay has heightened concerns about whether CEO Jensen Huang's congressional testimony will align with the company's official accounting records.",
+      "articleUrl": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
+      "category": "Technology",
+      "filterTags": [
+        "Nvidia",
+        "Jensen Huang",
+        "10-Q",
+        "Congressional Testimony"
+      ],
+      "publishedAt": "2026-12-05T21:18:36+00:00",
+      "publisher": {
+        "name": "CNBC",
+        "domain": "cnbc.com",
+        "website": "https://www.cnbc.com/technology/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Technology"
+        },
+        {
+          "name": "Finance"
+        },
+        {
+          "name": "Corporate Governance"
+        }
+      ]
+    },
+    {
+      "slug": "openai-and-anthropic-say-their-discovery-prompted-us-encryption-warning",
+      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+      "dek": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
+      "aiSummary": "OpenAI and Anthropic announced that they discovered vulnerabilities in security systems and reported these issues to the National Security Agency. The companies indicated that this disclosure was the direct cause of a recent US encryption warning.",
+      "articleUrl": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+      "category": "AI",
+      "filterTags": [
+        "OpenAI",
+        "Anthropic",
+        "NSA",
+        "Encryption",
+        "Security"
+      ],
+      "publishedAt": "2026-12-05T20:56:26+00:00",
+      "publisher": {
+        "name": "BBC",
+        "domain": "bbc.com",
+        "website": "https://www.bbc.com/news/technology",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=bbc.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=bbc.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Security"
+        },
+        {
+          "name": "Cybersecurity"
+        }
+      ]
+    },
+    {
+      "slug": "openai-and-anthropic-say-newfound-cryptography-vulnerabilities-aren-t-an-immediate-threat",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "dek": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "aiSummary": "OpenAI and Anthropic issued a joint statement addressing recent research on cryptography vulnerabilities. The companies asserted that these findings do not represent an immediate threat, despite the research causing concern among federal security agencies.",
+      "articleUrl": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "category": "AI",
+      "filterTags": [
+        "OpenAI",
+        "Anthropic",
+        "cryptography"
+      ],
+      "publishedAt": "2026-12-05T20:22:40+00:00",
+      "publisher": {
+        "name": "TechCrunch",
+        "domain": "techcrunch.com",
+        "website": "https://techcrunch.com/",
+        "logoUrl": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
+        "faviconUrl": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=32",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Security"
+        }
+      ]
+    },
+    {
+      "slug": "openai-and-anthropic-found-weaknesses-in-internet-cryptography",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "dek": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed the",
+      "aiSummary": "OpenAI and Anthropic announced that they independently identified fundamental weaknesses in the mathematical foundations of current internet cryptography. The companies stated that they immediately disclosed these flaws to address the security risks.",
+      "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "category": "Security",
+      "filterTags": [
+        "OpenAI",
+        "Anthropic",
+        "Cryptography",
+        "Internet Security"
+      ],
+      "publishedAt": "2026-12-05T19:49:32+00:00",
+      "publisher": {
+        "name": "The Verge",
+        "domain": "theverge.com",
+        "website": "https://www.theverge.com/",
+        "logoUrl": "https://www.theverge.com/static-assets/icons/apple-touch-icon.png",
+        "faviconUrl": "https://www.theverge.com/static-assets/icons/favicon.ico",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Security"
+        },
+        {
+          "name": "AI"
+        }
+      ]
+    },
+    {
+      "slug": "openai-and-anthropic-accelerate-plans-to-overhaul-encryption-systems",
+      "title": "OpenAI and Anthropic accelerate plans to overhaul encryption systems",
+      "dek": "Switch to post-quantum cryptography by ‘first half of 2027’ comes after creators of ChatGPT and Claude warned of weaknesses in existing systems",
+      "aiSummary": "OpenAI and Anthropic plan to switch to post-quantum cryptography by the first half of 2027. This move follows warnings from the creators of ChatGPT and Claude about weaknesses in current encryption systems.",
+      "articleUrl": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1",
+      "category": "Security",
+      "filterTags": [
+        "OpenAI",
+        "Anthropic",
+        "post-quantum cryptography"
+      ],
+      "publishedAt": "2026-12-05T19:33:59+00:00",
+      "publisher": {
+        "name": "Financial Times",
+        "domain": "ft.com",
+        "website": "https://www.ft.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=ft.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=ft.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Security"
+        },
+        {
+          "name": "Artificial Intelligence"
+        },
+        {
+          "name": "Cryptography"
+        }
+      ]
+    },
+    {
+      "slug": "china-s-new-high-speed-train-clears-tests-at-400-km-per-hour",
+      "title": "China’s New High-Speed Train Clears Tests at 400 Km per Hour",
+      "dek": "China has finalized its next-generation CR450 high-speed train, which is designed to operate commercially at 400 kilometers (249 miles) per hour, China Central Television reported on Saturday, citing the country’s railway operator.",
+      "aiSummary": "China has completed the development of its next-generation CR450 high-speed train, which is designed for commercial operation at 400 kilometers per hour. This announcement was reported by China Central Television, citing the country's railway operator.",
+      "articleUrl": "https://www.bloomberg.com/news/articles/2026-12-05/china-s-new-high-speed-train-clears-tests-at-400-km-per-hour",
+      "category": "Transportation",
+      "filterTags": [
+        "CR450",
+        "China Central Television",
+        "High-Speed Rail"
+      ],
+      "publishedAt": "2026-12-05T09:12:15+00:00",
+      "publisher": {
+        "name": "Bloomberg",
+        "domain": "bloomberg.com",
+        "website": "https://www.bloomberg.com/technology",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Transportation"
+        },
+        {
+          "name": "Infrastructure"
+        }
+      ]
+    }
+  ]
+}
