@@ -1,0 +1,742 @@
+{
+  "news": [
+    {
+      "slug": "why-personalized-llm-agents-fail-at-implicit-preference-updates",
+      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+      "dek": "arXiv:2612.06323v1 Announce Type: new \nAbstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts through life events rather than explicit declarations. Whether a preference revis",
+      "aiSummary": "The paper argues that alignment between users and personalized assistants is dynamic, as users often signal preference changes through life events rather than explicit statements. It examines the challenges personalized LLM agents face in detecting and updating these implicit preference shifts.",
+      "articleUrl": "https://arxiv.org/abs/2612.06323",
+      "category": "AI",
+      "filterTags": [
+        "LLM",
+        "Personalized Agents",
+        "arXiv",
+        "User Alignment"
+      ],
+      "publishedAt": "2026-12-07T05:00:00+00:00",
+      "publisher": {
+        "name": "arXiv cs.AI",
+        "domain": "arxiv.org",
+        "website": "https://arxiv.org/list/cs.AI",
+        "logoUrl": "https://arxiv.org/static/browse/0.3.4/images/icons/apple-touch-icon.png",
+        "faviconUrl": "https://arxiv.org/static/browse/0.3.4/images/icons/apple-touch-icon.png",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "NLP"
+        },
+        {
+          "name": "Research"
+        }
+      ]
+    },
+    {
+      "slug": "how-large-language-models-can-autonomously-perform-decision-analysis-where-the-boundary-lies-on-a-classical-influence-di",
+      "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
+      "dek": "arXiv:2612.06327v1 Announce Type: new \nAbstract: Can a large language model autonomously perform decision analysis correctly? We test seven models from four providers on the Oil Wildcatter influence diagram, a classical problem with a known correct answer. The answer depends on w",
+      "aiSummary": "The study evaluates the ability of seven large language models from four providers to autonomously perform decision analysis. The models were tested on the Oil Wildcatter influence diagram, a classical problem with a known correct solution, to determine the boundaries of their analytical capabilities.",
+      "articleUrl": "https://arxiv.org/abs/2612.06327",
+      "category": "AI",
+      "filterTags": [
+        "Large Language Models",
+        "Decision Analysis",
+        "Influence Diagrams",
+        "Oil Wildcatter"
+      ],
+      "publishedAt": "2026-12-07T05:00:00+00:00",
+      "publisher": {
+        "name": "arXiv cs.AI",
+        "domain": "arxiv.org",
+        "website": "https://arxiv.org/list/cs.AI",
+        "logoUrl": "https://arxiv.org/static/browse/0.3.4/images/icons/apple-touch-icon.png",
+        "faviconUrl": "https://arxiv.org/static/browse/0.3.4/images/icons/apple-touch-icon.png",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Machine Learning"
+        },
+        {
+          "name": "Decision Science"
+        }
+      ]
+    },
+    {
+      "slug": "swo-structured-workflow-optimization-for-self-improving-ai-agents",
+      "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+      "dek": "arXiv:2612.06334v1 Announce Type: new \nAbstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow component, and repeatedly re-evaluate the system. This challenge becomes more sever",
+      "aiSummary": "The paper introduces SWO, a structured workflow optimization technique designed to reduce the human effort required to maintain AI agents. It addresses the difficulty of manually inspecting failures and modifying workflow components by enabling agents to self-improve.",
+      "articleUrl": "https://arxiv.org/abs/2612.06334",
+      "category": "AI",
+      "filterTags": [
+        "SWO",
+        "AI Agents",
+        "arXiv"
+      ],
+      "publishedAt": "2026-12-07T05:00:00+00:00",
+      "publisher": {
+        "name": "arXiv cs.AI",
+        "domain": "arxiv.org",
+        "website": "https://arxiv.org/list/cs.AI",
+        "logoUrl": "https://arxiv.org/static/browse/0.3.4/images/icons/apple-touch-icon.png",
+        "faviconUrl": "https://arxiv.org/static/browse/0.3.4/images/icons/apple-touch-icon.png",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Automation"
+        }
+      ]
+    },
+    {
+      "slug": "japan-s-biggest-ipo-of-year-shelved-because-of-data-leak",
+      "title": "Japan’s Biggest IPO of Year Shelved Because of Data Leak",
+      "dek": "WHI Holdings Co. postponed what was set to be Japan’s biggest initial public offering of the year after a data leak derailed the ¥105 billion ($652 million) listing plan backed by Bain Capital and Singapore’s GIC Pte.",
+      "aiSummary": "WHI Holdings Co. has postponed its planned initial public offering, which was expected to be Japan's largest of the year, following a data leak. The listing, valued at approximately $652 million, was backed by investors including Bain Capital and Singapore's GIC Pte.",
+      "articleUrl": "https://www.bloomberg.com/news/articles/2026-12-07/japan-s-biggest-ipo-of-year-shelved-because-of-data-leak",
+      "category": "Finance",
+      "filterTags": [
+        "WHI Holdings",
+        "Bain Capital",
+        "GIC Pte",
+        "IPO",
+        "Data Leak"
+      ],
+      "publishedAt": "2026-12-07T04:32:21+00:00",
+      "publisher": {
+        "name": "Bloomberg",
+        "domain": "bloomberg.com",
+        "website": "https://www.bloomberg.com/technology",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Finance"
+        },
+        {
+          "name": "Cybersecurity"
+        }
+      ]
+    },
+    {
+      "slug": "doj-investigates-alice-huang-over-potential-foreign-agent-violations-cbs-says",
+      "title": "DOJ investigates Alice Huang over potential foreign-agent violations, CBS says",
+      "dek": "The U.S. Justice Department is investigating former Megaspeed executive Alice Huang over possible foreign-agent violations, CBS reported.",
+      "aiSummary": "The U.S. Justice Department has launched an investigation into former Megaspeed executive Alice Huang. CBS reported that the inquiry focuses on potential violations of foreign-agent regulations.",
+      "articleUrl": "https://www.cnbc.com/2026/12/07/doj-alice-huang-nvidia-ai-security.html",
+      "category": "Legal",
+      "filterTags": [
+        "DOJ",
+        "Alice Huang",
+        "Megaspeed",
+        "CBS"
+      ],
+      "publishedAt": "2026-12-07T03:54:38+00:00",
+      "publisher": {
+        "name": "CNBC",
+        "domain": "cnbc.com",
+        "website": "https://www.cnbc.com/technology/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Legal"
+        },
+        {
+          "name": "Government"
+        }
+      ]
+    },
+    {
+      "slug": "lg-suspends-global-battery-output-after-cyberattack",
+      "title": "LG Suspends Global Battery Output After Cyberattack",
+      "dek": "South Korean battery maker LG Energy Solution suspended production across its global manufacturing facilities after detecting a cyberattack over the weekend, sending its shares lower. (Source: Bloomberg)",
+      "aiSummary": "LG Energy Solution has halted production at its global manufacturing sites after identifying a cyberattack that occurred over the weekend. The incident has caused the company's stock price to decline.",
+      "articleUrl": "https://www.bloomberg.com/news/videos/2026-12-07/lg-suspends-global-battery-output-after-cyberattack-video",
+      "category": "Manufacturing",
+      "filterTags": [
+        "LG Energy Solution",
+        "Cyberattack",
+        "Bloomberg"
+      ],
+      "publishedAt": "2026-12-07T03:26:59+00:00",
+      "publisher": {
+        "name": "Bloomberg",
+        "domain": "bloomberg.com",
+        "website": "https://www.bloomberg.com/technology",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Manufacturing"
+        },
+        {
+          "name": "Cybersecurity"
+        },
+        {
+          "name": "Energy"
+        }
+      ]
+    },
+    {
+      "slug": "wise-looks-to-crowded-middle-east-payments-market-for-growth",
+      "title": "Wise Looks to Crowded Middle East Payments Market for Growth",
+      "dek": "Wise Group Plc is rolling out multicurrency accounts in the United Arab Emirates, as the fintech is pushing for a larger presence in the Middle East and to take advantage of large volumes of money movement in the country.",
+      "aiSummary": "Wise Group Plc is launching multicurrency accounts in the United Arab Emirates to increase its presence in the Middle East. The move aims to capitalize on the high volume of money transfers occurring in the region.",
+      "articleUrl": "https://www.bloomberg.com/news/articles/2026-12-07/wise-looks-to-crowded-middle-east-payments-market-for-growth",
+      "category": "Fintech",
+      "filterTags": [
+        "Wise",
+        "multicurrency accounts",
+        "United Arab Emirates",
+        "fintech"
+      ],
+      "publishedAt": "2026-12-07T03:00:00+00:00",
+      "publisher": {
+        "name": "Bloomberg",
+        "domain": "bloomberg.com",
+        "website": "https://www.bloomberg.com/technology",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Fintech"
+        },
+        {
+          "name": "Payments"
+        },
+        {
+          "name": "Middle East"
+        }
+      ]
+    },
+    {
+      "slug": "carnegie-mellon-at-neurips-2026",
+      "title": "Carnegie Mellon at NeurIPS 2026",
+      "dek": "CMU researchers are presenting 246 papers at the Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS 2026), held from December 6-12 at the International Convention Centre in Sydney, Australia. Here is a quick overview of the areas our researchers are work",
+      "aiSummary": "Carnegie Mellon University researchers will present 246 papers at the Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS 2026). The event is scheduled to take place from December 6 to 12 at the International Convention Centre in Sydney, Australia.",
+      "articleUrl": "https://blog.ml.cmu.edu/2026/12/06/carnegie-mellon-at-neurips-2026/",
+      "category": "AI",
+      "filterTags": [
+        "Carnegie Mellon University",
+        "NeurIPS 2026",
+        "Sydney"
+      ],
+      "publishedAt": "2026-12-07T02:54:52+00:00",
+      "publisher": {
+        "name": "Carnegie Mellon University",
+        "domain": "cmu.edu",
+        "website": "https://www.cmu.edu/",
+        "logoUrl": "https://www.cmu.edu/themes/custom/cmu_base/favicon.ico",
+        "faviconUrl": "https://www.cmu.edu/themes/custom/cmu_base/favicon.ico",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Academic Research"
+        }
+      ]
+    },
+    {
+      "slug": "musk-says-spacex-shares-could-reach-trump-accounts-within-a-week",
+      "title": "Musk says SpaceX shares could reach Trump Accounts within a week",
+      "dek": "SpaceX could begin distributing shares to Trump Accounts within a week, CEO Elon Musk said Sunday.",
+      "aiSummary": "SpaceX CEO Elon Musk announced on Sunday that the company may start distributing shares to Trump Accounts within a week. This statement indicates a potential near-term integration of SpaceX equity into these specific financial accounts.",
+      "articleUrl": "https://www.cnbc.com/2026/12/07/spacex-shares-trump-accounts.html",
+      "category": "Finance",
+      "filterTags": [
+        "SpaceX",
+        "Elon Musk",
+        "Trump Accounts"
+      ],
+      "publishedAt": "2026-12-07T02:20:00+00:00",
+      "publisher": {
+        "name": "CNBC",
+        "domain": "cnbc.com",
+        "website": "https://www.cnbc.com/technology/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Finance"
+        },
+        {
+          "name": "Space Industry"
+        }
+      ]
+    },
+    {
+      "slug": "from-specifying-actions-to-specifying-what-we-want",
+      "title": "From Specifying Actions to Specifying What We Want",
+      "dek": "A small person stands on the open palm of a giant crouching purple machine and holds up a model bridge, while the machine leans in to study it with a trowel in its other hand./images/specifying-what-we-want-header.webp/images/specifying-what-we-want-header.webp The biggest thing ",
+      "aiSummary": "The article discusses the shift from specifying actions to specifying desired outcomes. It features an illustration of a small person holding a model bridge on the palm of a giant purple machine.",
+      "articleUrl": "https://danielmiessler.com/blog/specifying-what-we-want?utm_source=rss&utm_medium=feed&utm_campaign=website",
+      "category": "AI",
+      "filterTags": [],
+      "publishedAt": "2026-12-07T02:00:00+00:00",
+      "publisher": {
+        "name": "Daniel Miessler",
+        "domain": "danielmiessler.com",
+        "website": "https://danielmiessler.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=danielmiessler.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=danielmiessler.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Design"
+        }
+      ]
+    },
+    {
+      "slug": "why-it-s-important-to-change-your-pc-s-thermal-paste-and-how-to-know-it-s-time",
+      "title": "Why it's important to change your PC's thermal paste (and how to know it's time)",
+      "dek": "One of your PC's most overlooked maintenance tasks can have a bigger impact than you might think, leading to costly repairs and a lot of headache if ignored.",
+      "aiSummary": "The article explains that replacing a computer's thermal paste is often neglected but can significantly affect performance and longevity. It warns that failing to change paste can lead to overheating, costly repairs, and frustration. Readers are advised to monitor signs of paste degradation and replace it when necessary.",
+      "articleUrl": "https://www.engadget.com/2335099/why-its-important-to-change-pc-thermal-paste/",
+      "category": "Hardware",
+      "filterTags": [
+        "PC",
+        "thermal paste"
+      ],
+      "publishedAt": "2026-12-07T01:30:00+00:00",
+      "publisher": {
+        "name": "Engadget",
+        "domain": "engadget.com",
+        "website": "https://www.engadget.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=engadget.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=engadget.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Hardware"
+        },
+        {
+          "name": "Maintenance"
+        }
+      ]
+    },
+    {
+      "slug": "what-is-screen-discoloration-and-can-it-be-fixed",
+      "title": "What is screen discoloration and can it be fixed?",
+      "dek": "Tired of looking at a screen that's tinted yellow or pink? It's time to run some diagnostics to see if it's the display or something in your system's settings.",
+      "aiSummary": "Screen discoloration, such as yellow or pink tints, can be addressed by running diagnostics. These tests help determine whether the issue stems from the physical display hardware or from the system's software settings.",
+      "articleUrl": "https://www.engadget.com/2335037/what-is-screen-discoloration-fixes/",
+      "category": "Hardware",
+      "filterTags": [
+        "screen discoloration",
+        "diagnostics",
+        "display",
+        "system settings"
+      ],
+      "publishedAt": "2026-12-07T01:00:00+00:00",
+      "publisher": {
+        "name": "Engadget",
+        "domain": "engadget.com",
+        "website": "https://www.engadget.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=engadget.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=engadget.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Hardware"
+        },
+        {
+          "name": "Consumer Electronics"
+        }
+      ]
+    },
+    {
+      "slug": "the-one-pc-part-you-should-never-buy-used-or-refurbished",
+      "title": "The one PC part you should never buy used or refurbished",
+      "dek": "There is one PC part you should never buy used or refurbished because the risk is not worth the discount and it may cause long-term damage to your device.",
+      "aiSummary": "The article identifies a specific PC part that should never be bought used or refurbished. It argues that the potential risks and long-term damage to the device outweigh the financial savings of buying a discounted unit.",
+      "articleUrl": "https://www.engadget.com/2334902/never-buy-used-refurbished-psu-pc-part/",
+      "category": "Hardware",
+      "filterTags": [
+        "PC",
+        "Hardware",
+        "Refurbished"
+      ],
+      "publishedAt": "2026-12-07T00:45:00+00:00",
+      "publisher": {
+        "name": "Engadget",
+        "domain": "engadget.com",
+        "website": "https://www.engadget.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=engadget.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=engadget.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Hardware"
+        },
+        {
+          "name": "Consumer Tech"
+        }
+      ]
+    },
+    {
+      "slug": "india-wants-to-be-a-chip-powerhouse-what-s-standing-in-its-way",
+      "title": "India wants to be a chip powerhouse. What's standing in its way?",
+      "dek": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
+      "aiSummary": "India is pushing to become a major chip producer, but experts say it will take time to catch up with Taiwan and South Korea. The government is actively promoting semiconductor development.",
+      "articleUrl": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+      "category": "Semiconductors",
+      "filterTags": [
+        "India",
+        "Taiwan",
+        "South Korea"
+      ],
+      "publishedAt": "2026-12-07T00:28:13+00:00",
+      "publisher": {
+        "name": "BBC",
+        "domain": "bbc.com",
+        "website": "https://www.bbc.com/news/technology",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=bbc.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=bbc.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Semiconductors"
+        },
+        {
+          "name": "Technology Policy"
+        },
+        {
+          "name": "Emerging Markets"
+        }
+      ]
+    },
+    {
+      "slug": "the-case-for-ai-systems-engineering",
+      "title": "The Case for AI Systems Engineering",
+      "dek": "A systems thinking approach to AI Engineering",
+      "aiSummary": "The article argues for applying a systems thinking approach to AI engineering. It suggests that treating AI development through the lens of systems engineering is a necessary case for the field.",
+      "articleUrl": "https://latent.space/p/aisys/",
+      "category": "AI",
+      "filterTags": [
+        "AI",
+        "Systems Engineering"
+      ],
+      "publishedAt": "2026-12-06T21:52:58+00:00",
+      "publisher": {
+        "name": "Latent Space",
+        "domain": "latent.space",
+        "website": "https://www.latent.space/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=latent.space&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=latent.space&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Engineering"
+        }
+      ]
+    },
+    {
+      "slug": "vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "dek": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "aiSummary": "Anything, a startup that had previously reached a $100 million valuation, has shut down its AI app builder. The company is now advising its customers to move to the competitor Replit.",
+      "articleUrl": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "category": "Startups",
+      "filterTags": [
+        "Anything",
+        "Replit",
+        "AI app builder"
+      ],
+      "publishedAt": "2026-12-06T21:42:49+00:00",
+      "publisher": {
+        "name": "TechCrunch",
+        "domain": "techcrunch.com",
+        "website": "https://techcrunch.com/",
+        "logoUrl": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
+        "faviconUrl": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=32",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Startups"
+        },
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Software Development"
+        }
+      ]
+    },
+    {
+      "slug": "datasette-apps-build-custom-html-js-apps-against-your-data-in-datasette-datasette-advent-day-6",
+      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "dek": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) \nDatasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases. \n In ",
+      "aiSummary": "Datasette Apps are HTML and JavaScript applications that operate within Datasette. They run in a sandbox environment that provides controlled access to execute queries against attached databases.",
+      "articleUrl": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "category": "Data Visualization",
+      "filterTags": [
+        "Datasette",
+        "HTML",
+        "JavaScript"
+      ],
+      "publishedAt": "2026-12-06T21:40:29+00:00",
+      "publisher": {
+        "name": "Simon Willison",
+        "domain": "simonwillison.net",
+        "website": "https://simonwillison.net",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=simonwillison.net&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=simonwillison.net&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Data Visualization"
+        },
+        {
+          "name": "Web Development"
+        }
+      ]
+    },
+    {
+      "slug": "kv-cache-memory-management",
+      "title": "KV Cache Memory Management",
+      "dek": "Overview This post is divided into five parts; they are: • Estimating Cache Capacity • Contiguous and Paged Allocation • Configuring the KV Cache in vLLM • A Block Allocator with Copy-on-Write • Reclamation, Offload, and Measurement Estimating Cache Capacity For a full-attention ",
+      "aiSummary": "The article outlines five key aspects of KV cache memory management, including estimating cache capacity and comparing contiguous versus paged allocation strategies. It also details how to configure the KV cache in vLLM, implement a block allocator with copy-on-write, and handle reclamation, offloading, and measurement.",
+      "articleUrl": "https://machinelearningmastery.com/kv-cache-memory-management/",
+      "category": "AI Infrastructure",
+      "filterTags": [
+        "KV Cache",
+        "vLLM",
+        "Memory Management",
+        "Copy-on-Write",
+        "Paged Allocation"
+      ],
+      "publishedAt": "2026-12-06T21:06:59+00:00",
+      "publisher": {
+        "name": "Jason Brownlee",
+        "domain": "machinelearningmastery.com",
+        "website": "https://machinelearningmastery.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=machinelearningmastery.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=machinelearningmastery.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI Infrastructure"
+        },
+        {
+          "name": "LLM Optimization"
+        },
+        {
+          "name": "Systems Programming"
+        }
+      ]
+    },
+    {
+      "slug": "snl-lampoons-the-bipartisan-whoopass-of-jensen-huang-s-senate-hearing",
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "dek": "This was probably inevitable.",
+      "aiSummary": "Saturday Night Live (SNL) featured a sketch mocking the bipartisan backlash, described as a 'whoopass,' directed at NVIDIA CEO Jensen Huang during his Senate hearing. The article notes that this comedic take was likely inevitable given the political climate surrounding the event.",
+      "articleUrl": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "category": "Entertainment",
+      "filterTags": [
+        "SNL",
+        "Jensen Huang",
+        "NVIDIA",
+        "Senate"
+      ],
+      "publishedAt": "2026-12-06T21:03:40+00:00",
+      "publisher": {
+        "name": "TechCrunch",
+        "domain": "techcrunch.com",
+        "website": "https://techcrunch.com/",
+        "logoUrl": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
+        "faviconUrl": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=32",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Entertainment"
+        },
+        {
+          "name": "Politics"
+        },
+        {
+          "name": "Technology"
+        }
+      ]
+    },
+    {
+      "slug": "sunday-reboot-encryption-ai-and-the-heat-death-of-the-universe",
+      "title": "Sunday Reboot: Encryption, AI, and the heat death of the universe",
+      "dek": "In this week's Sunday Reboot, encryption is under threat. One is real and should be dealt with, while the other is insignificant. Encryption may be threatened by AI. Though \"threat\" could be a stretch in some cases.  Sunday Reboot  is a weekly column covering some of the lighter ",
+      "aiSummary": "The column notes that encryption faces two threats—one real and one minor—and that AI could pose a risk, though the threat may be overstated. It also mentions the heat death of the universe as a lighter topic. Sunday Reboot is a weekly column covering lighter subjects.",
+      "articleUrl": "https://appleinsider.com/articles/26/12/06/sunday-reboot-encryption-ai-and-the-heat-death-of-the-universe?utm_source=rss",
+      "category": "Security",
+      "filterTags": [
+        "Encryption",
+        "AI"
+      ],
+      "publishedAt": "2026-12-06T20:36:12+00:00",
+      "publisher": {
+        "name": "AppleInsider",
+        "domain": "appleinsider.com",
+        "website": "https://appleinsider.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=appleinsider.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=appleinsider.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Security"
+        },
+        {
+          "name": "Artificial Intelligence"
+        },
+        {
+          "name": "Science"
+        }
+      ]
+    },
+    {
+      "slug": "attorney-general-todd-blanche-doesn-t-think-nvidia-committed-any-crimes",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "dek": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "aiSummary": "U.S. Attorney General Todd Blanche defended Nvidia by stating that the company did not commit any crimes. He made these remarks while appearing on several Sunday news programs.",
+      "articleUrl": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "category": "Legal",
+      "filterTags": [
+        "Nvidia",
+        "Todd Blanche",
+        "U.S. Attorney General"
+      ],
+      "publishedAt": "2026-12-06T20:29:22+00:00",
+      "publisher": {
+        "name": "TechCrunch",
+        "domain": "techcrunch.com",
+        "website": "https://techcrunch.com/",
+        "logoUrl": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
+        "faviconUrl": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=32",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Legal"
+        },
+        {
+          "name": "Technology"
+        },
+        {
+          "name": "Government"
+        }
+      ]
+    },
+    {
+      "slug": "no-evidence-huang-nvidia-committed-a-crime-but-investigation-continues-attorney-general-todd-blanche-says",
+      "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
+      "dek": "Prosecutors are investigating Nvidia, but to date the chipmaker has been a good corporate citizen, Blanche said.",
+      "aiSummary": "Attorney General Todd Blanche stated that prosecutors are investigating Nvidia, but so far the company has behaved as a good corporate citizen. He said there is no evidence that CEO Jensen Huang or Nvidia committed a crime, though the investigation remains ongoing.",
+      "articleUrl": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
+      "category": "Legal",
+      "filterTags": [
+        "Nvidia"
+      ],
+      "publishedAt": "2026-12-06T20:23:06+00:00",
+      "publisher": {
+        "name": "CNBC",
+        "domain": "cnbc.com",
+        "website": "https://www.cnbc.com/technology/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Legal"
+        },
+        {
+          "name": "Technology"
+        },
+        {
+          "name": "Corporate Governance"
+        }
+      ]
+    }
+  ]
+}
