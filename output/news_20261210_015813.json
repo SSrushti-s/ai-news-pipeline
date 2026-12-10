@@ -1,0 +1,1768 @@
+{
+  "news": [
+    {
+      "slug": "github-availability-report-november-2026",
+      "title": "GitHub availability report: November 2026",
+      "dek": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. \n The post  GitHub availability report: November 2026  appeared first on  The GitHub Blog .",
+      "aiSummary": "GitHub experienced five incidents in November 2026 that caused degraded performance across its services. The company has published an availability report detailing these events.",
+      "articleUrl": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+      "category": "DevOps",
+      "filterTags": [
+        "GitHub"
+      ],
+      "publishedAt": "2026-12-10T01:36:41+00:00",
+      "publisher": {
+        "name": "GitHub Blog",
+        "domain": "github.blog",
+        "website": "https://github.blog",
+        "logoUrl": "https://github.blog/wp-content/uploads/2019/01/cropped-github-favicon-512.png?fit=180%2C180",
+        "faviconUrl": "https://github.githubassets.com/favicon.ico",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "DevOps"
+        },
+        {
+          "name": "Platform Reliability"
+        }
+      ]
+    },
+    {
+      "slug": "australia-s-corporate-giants-make-juicy-targets-for-hackers",
+      "title": "Australia’s Corporate Giants Make Juicy Targets for Hackers",
+      "dek": "Woolworths Group Ltd. has something hackers want even more than groceries: the personal details of around half of all Australians.",
+      "aiSummary": "Woolworths Group Ltd. is a prime target for hackers because it holds the personal details of approximately half of all Australians. This data is considered more valuable to cybercriminals than the company's grocery inventory.",
+      "articleUrl": "https://www.bloomberg.com/news/articles/2026-12-10/australia-s-corporate-giants-make-juicy-targets-for-hackers",
+      "category": "Security",
+      "filterTags": [
+        "Woolworths Group Ltd.",
+        "Cybersecurity",
+        "Data Breach"
+      ],
+      "publishedAt": "2026-12-10T01:28:54+00:00",
+      "publisher": {
+        "name": "Bloomberg",
+        "domain": "bloomberg.com",
+        "website": "https://www.bloomberg.com/technology",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Security"
+        },
+        {
+          "name": "Retail"
+        }
+      ]
+    },
+    {
+      "slug": "nvidia-cuts-jensen-huang-s-salary-to-1-and-warns-of-potential-fines-after-alleged-china-spy-scandal",
+      "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
+      "dek": "Huang's conduct has led to several investigations into Nvidia's operations.",
+      "aiSummary": "Nvidia has lowered CEO Jensen Huang's salary to $1 and issued a warning about potential fines due to an alleged spy scandal in China. The company stated that Huang's actions have triggered multiple investigations into its business operations.",
+      "articleUrl": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+      "category": "Corporate Governance",
+      "filterTags": [
+        "Nvidia",
+        "Jensen Huang",
+        "China"
+      ],
+      "publishedAt": "2026-12-10T01:27:14+00:00",
+      "publisher": {
+        "name": "BBC",
+        "domain": "bbc.com",
+        "website": "https://www.bbc.com/news/technology",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=bbc.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=bbc.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Corporate Governance"
+        },
+        {
+          "name": "Geopolitics"
+        },
+        {
+          "name": "Technology"
+        }
+      ]
+    },
+    {
+      "slug": "china-executive-charged-by-us-sold-underwear-before-nvidia-chips",
+      "title": "China Executive Charged by US Sold Underwear Before Nvidia Chips",
+      "dek": "The executive accused by the US on Tuesday of smuggling Nvidia Corp. chips into China sold underwear before pivoting his family business to artificial intelligence.",
+      "aiSummary": "A Chinese executive was charged by the United States on Tuesday with smuggling Nvidia chips into China. Before shifting his family business to focus on artificial intelligence, the accused individual was involved in selling underwear.",
+      "articleUrl": "https://www.bloomberg.com/news/articles/2026-12-10/china-executive-charged-by-us-sold-underwear-before-nvidia-chips",
+      "category": "Geopolitics",
+      "filterTags": [
+        "Nvidia",
+        "China",
+        "US",
+        "AI"
+      ],
+      "publishedAt": "2026-12-10T00:44:13+00:00",
+      "publisher": {
+        "name": "Bloomberg",
+        "domain": "bloomberg.com",
+        "website": "https://www.bloomberg.com/technology",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Geopolitics"
+        },
+        {
+          "name": "Semiconductors"
+        },
+        {
+          "name": "AI"
+        }
+      ]
+    },
+    {
+      "slug": "nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business",
+      "title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "dek": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+      "aiSummary": "Nvidia's recent 10-Q filing contains numerous warnings and admissions about various business challenges. These issues include export compliance concerns, difficulties with sales in China, and problems related to neocloud operations.",
+      "articleUrl": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "category": "Semiconductors",
+      "filterTags": [
+        "Nvidia",
+        "10-Q",
+        "Export Compliance",
+        "China",
+        "Neocloud"
+      ],
+      "publishedAt": "2026-12-10T00:38:14+00:00",
+      "publisher": {
+        "name": "TechCrunch",
+        "domain": "techcrunch.com",
+        "website": "https://techcrunch.com/",
+        "logoUrl": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
+        "faviconUrl": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=32",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Semiconductors"
+        },
+        {
+          "name": "Corporate Governance"
+        },
+        {
+          "name": "Geopolitics"
+        }
+      ]
+    },
+    {
+      "slug": "house-votes-to-ban-sales-of-chinese-cars-in-the-u-s",
+      "title": "House Votes to Ban Sales of Chinese Cars in the U.S.",
+      "dek": "Critics warn that the protectionist legislation, which now moves to the Senate, could hinder American automakers’ ability to compete internationally.",
+      "aiSummary": "The House has voted to prohibit the sale of Chinese cars in the U.S., sending the protectionist legislation to the Senate for further consideration. Critics argue that this move could negatively impact the international competitiveness of American automakers.",
+      "articleUrl": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
+      "category": "Trade Policy",
+      "filterTags": [
+        "Chinese Cars",
+        "U.S. House",
+        "Senate",
+        "American Automakers"
+      ],
+      "publishedAt": "2026-12-10T00:23:25+00:00",
+      "publisher": {
+        "name": "The New York Times",
+        "domain": "nytimes.com",
+        "website": "https://www.nytimes.com/section/technology",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Trade Policy"
+        },
+        {
+          "name": "Automotive Industry"
+        },
+        {
+          "name": "Legislation"
+        }
+      ]
+    },
+    {
+      "slug": "more-australian-kids-on-instagram-tiktok-after-social-media-ban",
+      "title": "More Australian Kids on Instagram, Tiktok After Social Media Ban",
+      "dek": "More Australian children are using Tiktok and Meta Platforms Inc.-owned Instagram and Facebook than before the country’s social media ban for under-16s was introduced, underscoring growing concerns about Big Tech’s compliance with the legislation and the law’s effectiveness.",
+      "aiSummary": "The number of Australian children using TikTok, Instagram, and Facebook has risen since the implementation of a social media ban for those under 16. This trend highlights increasing concerns regarding the effectiveness of the legislation and Big Tech's compliance with the new rules.",
+      "articleUrl": "https://www.bloomberg.com/news/articles/2026-12-10/more-australian-kids-on-instagram-tiktok-after-social-media-ban",
+      "category": "Regulation",
+      "filterTags": [
+        "TikTok",
+        "Instagram",
+        "Facebook",
+        "Meta Platforms Inc.",
+        "Social Media Ban"
+      ],
+      "publishedAt": "2026-12-10T00:23:05+00:00",
+      "publisher": {
+        "name": "Bloomberg",
+        "domain": "bloomberg.com",
+        "website": "https://www.bloomberg.com/technology",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Regulation"
+        },
+        {
+          "name": "Social Media"
+        },
+        {
+          "name": "Technology Policy"
+        }
+      ]
+    },
+    {
+      "slug": "apple-s-ex-employee-ordered-to-review-600-files-in-openai-trade-secrets-case",
+      "title": "Apple's ex-employee ordered to review 600 files in OpenAI trade secrets case",
+      "dek": "Apple's former employee, who allegedly used his personal  MacBook Air  to steal trade secrets, must now explain why he accessed each Apple file he retained after leaving. Apple says a former employee stole company data through his personal MacBook Air. Apple claims its former emp",
+      "aiSummary": "A former Apple employee is required to review 600 files as part of a trade secrets lawsuit involving OpenAI. Apple alleges that the individual used a personal MacBook Air to steal company data and must now justify his access to each retained file.",
+      "articleUrl": "https://appleinsider.com/articles/26/12/10/apples-ex-employee-ordered-to-review-600-files-in-openai-trade-secrets-case?utm_source=rss",
+      "category": "Legal",
+      "filterTags": [
+        "Apple",
+        "OpenAI",
+        "MacBook Air",
+        "Trade Secrets"
+      ],
+      "publishedAt": "2026-12-10T00:13:33+00:00",
+      "publisher": {
+        "name": "AppleInsider",
+        "domain": "appleinsider.com",
+        "website": "https://appleinsider.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=appleinsider.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=appleinsider.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Legal"
+        },
+        {
+          "name": "Corporate Security"
+        },
+        {
+          "name": "Technology"
+        }
+      ]
+    },
+    {
+      "slug": "safety-nudges-supporting-user-judgment-in-the-age-of-ai-chatbots",
+      "title": "Safety Nudges: Supporting User Judgment in the Age of AI Chatbots",
+      "dek": "Figure 1: Safety Nudges user interface. Image 1 shows an example conversation with a nudge, highlighting an inline “evidence span” that grounds the identified issue (A); the Issues detected chip appended to the most recent assistant message (B); and the nudge panel that opens whe",
+      "aiSummary": "The article introduces 'Safety Nudges,' a user interface feature designed to support user judgment in interactions with AI chatbots. The system highlights specific 'evidence spans' within conversations to ground identified issues and displays an 'Issues detected' chip on assistant messages, which opens a nudge panel for further review.",
+      "articleUrl": "https://blog.ml.cmu.edu/2026/12/09/safety-nudges-supporting-user-judgment-in-the-age-of-ai-chatbots/",
+      "category": "AI",
+      "filterTags": [
+        "AI Chatbots",
+        "Safety Nudges",
+        "User Interface",
+        "Evidence Span"
+      ],
+      "publishedAt": "2026-12-10T00:07:59+00:00",
+      "publisher": {
+        "name": "Carnegie Mellon University",
+        "domain": "cmu.edu",
+        "website": "https://www.cmu.edu/",
+        "logoUrl": "https://www.cmu.edu/themes/custom/cmu_base/favicon.ico",
+        "faviconUrl": "https://www.cmu.edu/themes/custom/cmu_base/favicon.ico",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "User Experience"
+        },
+        {
+          "name": "Safety"
+        }
+      ]
+    },
+    {
+      "slug": "running-local-llms-like-qwen-inside-datasette-to-analyze-data-and-build-custom-apps-advent-day-9",
+      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+      "dek": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) \n datasette-llama-server  is a brand new plugin for Datasette that uses a  llama-server  subprocess (from  llama.cpp ) to serve local models that can then be prompted through  Datas",
+      "aiSummary": "The datasette-llama-server plugin enables Datasette to run local large language models by utilizing a llama-server subprocess from llama.cpp. This setup allows users to prompt these local models directly through Datasette for data analysis and custom application development.",
+      "articleUrl": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+      "category": "AI",
+      "filterTags": [
+        "Datasette",
+        "Qwen",
+        "llama.cpp",
+        "llama-server",
+        "datasette-llama-server"
+      ],
+      "publishedAt": "2026-12-09T23:56:27+00:00",
+      "publisher": {
+        "name": "Simon Willison",
+        "domain": "simonwillison.net",
+        "website": "https://simonwillison.net",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=simonwillison.net&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=simonwillison.net&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Data Engineering"
+        },
+        {
+          "name": "Open Source"
+        }
+      ]
+    },
+    {
+      "slug": "nvidia-says-it-was-subpoenaed-over-megaspeed-in-delayed-financial-filing",
+      "title": "Nvidia says it was subpoenaed over Megaspeed in delayed financial filing",
+      "dek": "Chip giant missed 10-Q filing deadline after flagging ‘material weaknesses’ following revelations of its CEO’s affairs",
+      "aiSummary": "Nvidia missed its 10-Q filing deadline after identifying material weaknesses in its internal controls. The company revealed that it was subpoenaed in connection with Megaspeed, a matter that emerged alongside disclosures regarding its CEO's personal affairs.",
+      "articleUrl": "https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1",
+      "category": "Corporate Governance",
+      "filterTags": [
+        "Nvidia",
+        "Megaspeed",
+        "10-Q",
+        "Subpoena"
+      ],
+      "publishedAt": "2026-12-09T23:56:21+00:00",
+      "publisher": {
+        "name": "Financial Times",
+        "domain": "ft.com",
+        "website": "https://www.ft.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=ft.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=ft.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Corporate Governance"
+        },
+        {
+          "name": "Finance"
+        },
+        {
+          "name": "Legal"
+        }
+      ]
+    },
+    {
+      "slug": "nvidia-says-in-delayed-10-q-that-sec-doj-and-commerce-are-investigating-matters-related-to-megaspeed-and-others",
+      "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+      "dek": "The Nvidia finance team was working overnight to meet the filing deadline, according to a person familiar with the matter.",
+      "aiSummary": "Nvidia’s finance team worked overnight to file a delayed 10‑Q. The filing disclosed that the SEC, DOJ, and Commerce are investigating matters related to Megaspeed and other items.",
+      "articleUrl": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+      "category": "Regulatory",
+      "filterTags": [
+        "Nvidia",
+        "SEC",
+        "DOJ",
+        "Commerce",
+        "Megaspeed"
+      ],
+      "publishedAt": "2026-12-09T23:53:13+00:00",
+      "publisher": {
+        "name": "CNBC",
+        "domain": "cnbc.com",
+        "website": "https://www.cnbc.com/technology/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Regulatory"
+        },
+        {
+          "name": "Finance"
+        },
+        {
+          "name": "Technology"
+        }
+      ]
+    },
+    {
+      "slug": "nvidia-outlines-new-risks-to-its-business-in-filing",
+      "title": "Nvidia Outlines New Risks to Its Business in Filing",
+      "dek": "The A.I. chip maker, which has been under scrutiny over U.S. national security and chip smuggling to China, said “additional matters may come to light” as it reviews its business.",
+      "aiSummary": "Nvidia disclosed new business risks in a recent filing, noting that further issues may emerge as it reviews its operations. The company has faced increased scrutiny regarding U.S. national security concerns and allegations of chip smuggling to China.",
+      "articleUrl": "https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html",
+      "category": "Semiconductors",
+      "filterTags": [
+        "Nvidia",
+        "AI chips",
+        "China",
+        "National Security"
+      ],
+      "publishedAt": "2026-12-09T23:46:06+00:00",
+      "publisher": {
+        "name": "The New York Times",
+        "domain": "nytimes.com",
+        "website": "https://www.nytimes.com/section/technology",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Semiconductors"
+        },
+        {
+          "name": "Geopolitics"
+        },
+        {
+          "name": "Corporate Governance"
+        }
+      ]
+    },
+    {
+      "slug": "cohere-releases-transcribe-2-0-and-a-450m-nano-speech-recognition-model",
+      "title": "Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recognition Model",
+      "dek": "Cohere Transcribe 2.0 is a 2B open-weight speech recognition model with word timestamps, 14 languages and an Apache 2.0 license. A 450M Nano variant targets consumer devices and runs 8,120x real time on 1 H100. \n The post  Cohere Releases Transcribe 2.0 and a 450M Nano Speech Rec",
+      "aiSummary": "Cohere has released Transcribe 2.0, a 2B open-weight speech recognition model that supports 14 languages and includes word timestamps under an Apache 2.0 license. The company also introduced a 450M Nano variant optimized for consumer devices, which achieves 8,120x real-time performance on a single H100 GPU.",
+      "articleUrl": "https://www.marktechpost.com/2026/12/09/cohere-transcribe-2-0-open-speech-recognition-model/",
+      "category": "AI",
+      "filterTags": [
+        "Cohere",
+        "Transcribe 2.0",
+        "Speech Recognition",
+        "H100",
+        "Apache 2.0"
+      ],
+      "publishedAt": "2026-12-09T23:43:06+00:00",
+      "publisher": {
+        "name": "MarkTechPost",
+        "domain": "marktechpost.com",
+        "website": "https://www.marktechpost.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=marktechpost.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=marktechpost.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Open Source"
+        },
+        {
+          "name": "Natural Language Processing"
+        }
+      ]
+    },
+    {
+      "slug": "these-are-the-best-apple-deals-you-can-get-by-christmas",
+      "title": "These are the best Apple deals you can get by Christmas",
+      "dek": "From the Apple Watch Series 12 for $299 to $400 off a 1TB M5 MacBook Air, these are the deals you'll want to grab for holiday gift-giving. Grab Apple deals with delivery by Christmas - Image credit: Apple Time is running out to grab gifts for the Apple fan on your holiday shoppin",
+      "aiSummary": "The article lists Apple deals such as the Apple Watch Series 12 for $299 and a $400 discount on a 1TB M5 MacBook Air. These offers are aimed at holiday gift-giving and promise delivery by Christmas. The piece urges readers to act quickly to secure the discounts.",
+      "articleUrl": "https://appleinsider.com/articles/26/12/09/these-are-the-best-apple-deals-you-can-get-by-christmas?utm_source=rss",
+      "category": "Consumer Electronics",
+      "filterTags": [
+        "Apple",
+        "Apple Watch Series 12",
+        "MacBook Air",
+        "M5",
+        "1TB"
+      ],
+      "publishedAt": "2026-12-09T23:27:18+00:00",
+      "publisher": {
+        "name": "AppleInsider",
+        "domain": "appleinsider.com",
+        "website": "https://appleinsider.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=appleinsider.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=appleinsider.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Consumer Electronics"
+        },
+        {
+          "name": "Retail"
+        },
+        {
+          "name": "Holiday Shopping"
+        }
+      ]
+    },
+    {
+      "slug": "missouri-senator-proposes-a-one-year-moratorium-on-ai-data-center-construction",
+      "title": "Missouri senator proposes a one-year moratorium on AI data center construction",
+      "dek": "It's the first Republican-led federal proposal to limit new data center builds.",
+      "aiSummary": "A Missouri senator has introduced a federal proposal to impose a one-year moratorium on the construction of new AI data centers. This measure represents the first Republican-led federal effort to restrict the expansion of data center infrastructure.",
+      "articleUrl": "https://www.engadget.com/2341643/missouri-senator-proposes-a-one-year-moratorium-on-ai-data-center-construction/",
+      "category": "AI",
+      "filterTags": [
+        "AI",
+        "Data Centers",
+        "Missouri",
+        "Federal Legislation"
+      ],
+      "publishedAt": "2026-12-09T23:21:50+00:00",
+      "publisher": {
+        "name": "Engadget",
+        "domain": "engadget.com",
+        "website": "https://www.engadget.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=engadget.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=engadget.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Policy"
+        },
+        {
+          "name": "Infrastructure"
+        }
+      ]
+    },
+    {
+      "slug": "openai-says-chatgpt-has-new-interventions-for-conversations-involving-a-risk-of-violence-to-others",
+      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "dek": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protecti",
+      "aiSummary": "OpenAI has added safeguards to ChatGPT that trigger when a user shows a persistent interest in violence. The system can issue warnings, terminate the chat, or temporarily suspend the user’s account. In tests, accounts with these protections logged fewer violent exchanges.",
+      "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "category": "Artificial Intelligence",
+      "filterTags": [
+        "OpenAI",
+        "ChatGPT",
+        "AI safety"
+      ],
+      "publishedAt": "2026-12-09T23:19:04+00:00",
+      "publisher": {
+        "name": "The Verge",
+        "domain": "theverge.com",
+        "website": "https://www.theverge.com/",
+        "logoUrl": "https://www.theverge.com/static-assets/icons/apple-touch-icon.png",
+        "faviconUrl": "https://www.theverge.com/static-assets/icons/favicon.ico",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Artificial Intelligence"
+        },
+        {
+          "name": "Security"
+        },
+        {
+          "name": "Ethics"
+        }
+      ]
+    },
+    {
+      "slug": "broadcom-beats-on-earnings-and-issues-strong-guidance-as-ai-chip-sales-soar-245",
+      "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+      "dek": "Broadcom's earnings report lands as AI buildout concerns continue to spark an extended selloff.",
+      "aiSummary": "Broadcom exceeded earnings expectations and provided strong guidance, driven by a 245% surge in AI chip sales. This positive report arrives while concerns over AI infrastructure spending continue to trigger a broader market selloff.",
+      "articleUrl": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+      "category": "Semiconductors",
+      "filterTags": [
+        "Broadcom",
+        "AI chips",
+        "earnings"
+      ],
+      "publishedAt": "2026-12-09T23:12:12+00:00",
+      "publisher": {
+        "name": "CNBC",
+        "domain": "cnbc.com",
+        "website": "https://www.cnbc.com/technology/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Semiconductors"
+        },
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Finance"
+        }
+      ]
+    },
+    {
+      "slug": "apple-maps-look-around-expands-to-rest-of-uk",
+      "title": "Apple Maps Look Around expands to rest of UK",
+      "dek": "Apple Maps  users in Scotland, Wales, and Northern Ireland report that the Look Around feature has arrived in their areas. It was previously available in London, but is now rolling out across the rest of the UK. Look Around is Apple's answer to Google Maps Street View. Users can ",
+      "aiSummary": "Apple Maps' Look Around feature, which lets users view street-level imagery, has expanded beyond London to cover Scotland, Wales, and Northern Ireland. The rollout is part of a broader UK-wide deployment. Look Around serves as Apple's alternative to Google Maps Street View.",
+      "articleUrl": "https://appleinsider.com/articles/26/12/09/apple-maps-look-around-expands-to-rest-of-uk?utm_source=rss",
+      "category": "Mapping",
+      "filterTags": [
+        "Apple Maps",
+        "Look Around",
+        "Google Maps Street View"
+      ],
+      "publishedAt": "2026-12-09T23:02:25+00:00",
+      "publisher": {
+        "name": "AppleInsider",
+        "domain": "appleinsider.com",
+        "website": "https://appleinsider.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=appleinsider.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=appleinsider.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Mapping"
+        },
+        {
+          "name": "Geospatial"
+        },
+        {
+          "name": "Consumer Technology"
+        }
+      ]
+    },
+    {
+      "slug": "datasette-llama-server-mac-1-1-1a0",
+      "title": "datasette-llama-server-mac 1.1.1a0",
+      "dek": "Release:   datasette-llama-server-mac 1.1.1a0 \n A cheeky little plugin that bundles the latest complied macOS binary of  llama-server  from  llama.cpp  - I built this so I could include this  uvx  one-liner in my  demo video  and have it start a working Datasette + Datasette Agen",
+      "aiSummary": "The plugin datasette-llama-server-mac version 1.1.1a0 has been released. It bundles the latest compiled macOS binary of llama-server from llama.cpp, enabling the author to use a uvx one-liner in a demo video to launch a working Datasette and Datasette Agent.",
+      "articleUrl": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+      "category": "Open Source",
+      "filterTags": [
+        "Datasette",
+        "llama-server",
+        "llama.cpp",
+        "uvx",
+        "macOS"
+      ],
+      "publishedAt": "2026-12-09T22:58:54+00:00",
+      "publisher": {
+        "name": "Simon Willison",
+        "domain": "simonwillison.net",
+        "website": "https://simonwillison.net",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=simonwillison.net&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=simonwillison.net&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Open Source"
+        },
+        {
+          "name": "Data"
+        },
+        {
+          "name": "AI"
+        }
+      ]
+    },
+    {
+      "slug": "datasette-llama-server-0-1a0",
+      "title": "datasette-llama-server 0.1a0",
+      "dek": "Release:   datasette-llama-server 0.1a0 \n The  llama-server  binary from the  llama.cpp  project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variations) and a neat JavaScript UI as well. \n The server a",
+      "aiSummary": "The datasette-llama-server 0.1a0 release integrates the llama-server binary from the llama.cpp project. This tool allows users to serve GGUF models from Hugging Face using an OpenAI-compatible API and includes a JavaScript user interface.",
+      "articleUrl": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+      "category": "AI",
+      "filterTags": [
+        "datasette-llama-server",
+        "llama.cpp",
+        "GGUF",
+        "Hugging Face",
+        "OpenAI-compatible API"
+      ],
+      "publishedAt": "2026-12-09T22:49:53+00:00",
+      "publisher": {
+        "name": "Simon Willison",
+        "domain": "simonwillison.net",
+        "website": "https://simonwillison.net",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=simonwillison.net&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=simonwillison.net&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Open Source"
+        },
+        {
+          "name": "Developer Tools"
+        }
+      ]
+    },
+    {
+      "slug": "nvidia-warns-investors-of-potential-financial-fallout-from-jensen-huang-scandal",
+      "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
+      "dek": "In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO.",
+      "aiSummary": "Nvidia's delayed earnings report revealed additional information about ongoing government investigations and the White House's involvement in reinstating CEO Jensen Huang. The filing also warned investors about potential financial fallout from the scandal.",
+      "articleUrl": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+      "category": "Technology",
+      "filterTags": [
+        "Nvidia",
+        "Jensen Huang",
+        "White House",
+        "government investigations"
+      ],
+      "publishedAt": "2026-12-09T22:45:59+00:00",
+      "publisher": {
+        "name": "WIRED",
+        "domain": "wired.com",
+        "website": "https://www.wired.com/",
+        "logoUrl": "https://www.wired.com/verso/static/wired-us/assets/favicon.ico",
+        "faviconUrl": "https://www.wired.com/verso/static/wired-us/assets/favicon.ico",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Technology"
+        },
+        {
+          "name": "Corporate Governance"
+        },
+        {
+          "name": "Regulatory Affairs"
+        }
+      ]
+    },
+    {
+      "slug": "apple-takes-its-2-billion-eu-fine-to-court",
+      "title": "Apple takes its $2 billion EU fine to court",
+      "dek": "Apple's lawyer argued streaming services like Spotify are \"thriving\" under its rules.",
+      "aiSummary": "Apple has filed a lawsuit to contest a $2 billion fine imposed by the European Union. During the proceedings, Apple's legal representative contended that streaming platforms such as Spotify are successfully operating under the company's current regulations.",
+      "articleUrl": "https://www.engadget.com/2341609/apple-takes-its-2-billion-eu-fine-to-court/",
+      "category": "Legal",
+      "filterTags": [
+        "Apple",
+        "EU",
+        "Spotify"
+      ],
+      "publishedAt": "2026-12-09T22:30:07+00:00",
+      "publisher": {
+        "name": "Engadget",
+        "domain": "engadget.com",
+        "website": "https://www.engadget.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=engadget.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=engadget.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Legal"
+        },
+        {
+          "name": "Technology"
+        },
+        {
+          "name": "Regulation"
+        }
+      ]
+    },
+    {
+      "slug": "former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil",
+      "title": "Former product chief at X launches trust infrastructure startup called Foil",
+      "dek": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+      "aiSummary": "The startup, Foil, aims to help companies distinguish between helpful and harmful bots as AI agents become more integrated into digital life. It was founded by a former product chief at X.",
+      "articleUrl": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+      "category": "AI",
+      "filterTags": [
+        "X",
+        "Foil",
+        "bots"
+      ],
+      "publishedAt": "2026-12-09T22:26:39+00:00",
+      "publisher": {
+        "name": "TechCrunch",
+        "domain": "techcrunch.com",
+        "website": "https://techcrunch.com/",
+        "logoUrl": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
+        "faviconUrl": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=32",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Security"
+        },
+        {
+          "name": "Startups"
+        }
+      ]
+    },
+    {
+      "slug": "ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z",
+      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "dek": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+      "aiSummary": "Valkai, a nearly two‑year‑old AI drug discovery startup led by 29‑year‑old Vignesh Rajendran, secured a Series B funding round that values the company at $1.5 billion. The investment came from prominent venture capital firms Sequoia, Index Ventures, and Andreessen Horowitz (a16z).",
+      "articleUrl": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+      "category": "Artificial Intelligence",
+      "filterTags": [
+        "Valkai",
+        "Sequoia",
+        "Index Ventures",
+        "Andreessen Horowitz",
+        "AI drug discovery"
+      ],
+      "publishedAt": "2026-12-09T22:19:32+00:00",
+      "publisher": {
+        "name": "TechCrunch",
+        "domain": "techcrunch.com",
+        "website": "https://techcrunch.com/",
+        "logoUrl": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
+        "faviconUrl": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=32",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Artificial Intelligence"
+        },
+        {
+          "name": "Biotechnology"
+        },
+        {
+          "name": "Venture Capital"
+        }
+      ]
+    },
+    {
+      "slug": "openai-announces-chatgpt-interventions-to-limit-potentially-harmful-situations",
+      "title": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
+      "dek": "OpenAI developed its new interventions alongside Moonshot, a company that builds technology to identify and disrupt forms of abuse and violence.",
+      "aiSummary": "OpenAI has introduced new interventions for ChatGPT to limit potentially harmful situations. The company worked with Moonshot, which specializes in detecting and stopping abuse and violence. These interventions aim to reduce risky interactions.",
+      "articleUrl": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html",
+      "category": "Artificial Intelligence",
+      "filterTags": [
+        "OpenAI",
+        "ChatGPT",
+        "Moonshot"
+      ],
+      "publishedAt": "2026-12-09T21:40:03+00:00",
+      "publisher": {
+        "name": "CNBC",
+        "domain": "cnbc.com",
+        "website": "https://www.cnbc.com/technology/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Artificial Intelligence"
+        },
+        {
+          "name": "Safety"
+        },
+        {
+          "name": "Technology Partnerships"
+        }
+      ]
+    },
+    {
+      "slug": "unsealed-texts-show-alice-huang-s-alleged-role-in-smuggling-nvidia-chips-to-china",
+      "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+      "dek": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
+      "aiSummary": "Unsealed texts indicate that Alice Huang played an alleged role in smuggling Nvidia chips to China. The first US charges against these smugglers reportedly avoid detailing the missteps of Jensen Huang.",
+      "articleUrl": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+      "category": "Semiconductors",
+      "filterTags": [
+        "Nvidia",
+        "Alice Huang",
+        "Jensen Huang",
+        "China",
+        "Chip Smuggling"
+      ],
+      "publishedAt": "2026-12-09T21:15:28+00:00",
+      "publisher": {
+        "name": "Ars Technica",
+        "domain": "arstechnica.com",
+        "website": "https://arstechnica.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=arstechnica.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=arstechnica.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Semiconductors"
+        },
+        {
+          "name": "Geopolitics"
+        },
+        {
+          "name": "Legal"
+        }
+      ]
+    },
+    {
+      "slug": "meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp",
+      "title": "Meta faces UK antitrust investigation over blocking third-party AI agents from WhatsApp",
+      "dek": "The CMA might force the company to let rival AI agents run on the app at least until the investigation wraps up.",
+      "aiSummary": "The UK Competition and Markets Authority (CMA) has launched an antitrust investigation into Meta regarding its decision to block third-party AI agents from accessing WhatsApp. The regulator may require Meta to allow rival AI agents to operate on the platform during the course of the inquiry.",
+      "articleUrl": "https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp/",
+      "category": "Regulation",
+      "filterTags": [
+        "Meta",
+        "WhatsApp",
+        "CMA",
+        "AI agents",
+        "Antitrust"
+      ],
+      "publishedAt": "2026-12-09T21:08:46+00:00",
+      "publisher": {
+        "name": "Engadget",
+        "domain": "engadget.com",
+        "website": "https://www.engadget.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=engadget.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=engadget.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Regulation"
+        },
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Big Tech"
+        }
+      ]
+    },
+    {
+      "slug": "openai-power-users-are-driving-up-water-and-energy-use",
+      "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
+      "dek": "A new report reveals the resource cost of individual queries, but the company still hasn’t disclosed its overall water or energy use.",
+      "aiSummary": "A recent report shows how much water and energy each OpenAI query consumes. However, OpenAI has not released its total water or energy usage figures.",
+      "articleUrl": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
+      "category": "AI",
+      "filterTags": [
+        "OpenAI"
+      ],
+      "publishedAt": "2026-12-09T21:00:00+00:00",
+      "publisher": {
+        "name": "WIRED",
+        "domain": "wired.com",
+        "website": "https://www.wired.com/",
+        "logoUrl": "https://www.wired.com/verso/static/wired-us/assets/favicon.ico",
+        "faviconUrl": "https://www.wired.com/verso/static/wired-us/assets/favicon.ico",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Environment"
+        },
+        {
+          "name": "Energy"
+        }
+      ]
+    },
+    {
+      "slug": "how-anthropic-s-ai-discovery-ignited-a-race-to-protect-the-internet",
+      "title": "How Anthropic’s AI Discovery Ignited a Race to Protect the Internet",
+      "dek": "Anthropic hosted a small group of technologists at its headquarters last week to share an alarming discovery that has upended digital security.",
+      "aiSummary": "Anthropic recently hosted a small group of technologists at its headquarters to reveal a significant discovery that has disrupted digital security. This alarming finding has sparked a race among various parties to protect the internet.",
+      "articleUrl": "https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html",
+      "category": "AI",
+      "filterTags": [
+        "Anthropic",
+        "AI",
+        "Digital Security"
+      ],
+      "publishedAt": "2026-12-09T20:08:15+00:00",
+      "publisher": {
+        "name": "The New York Times",
+        "domain": "nytimes.com",
+        "website": "https://www.nytimes.com/section/technology",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Security"
+        }
+      ]
+    },
+    {
+      "slug": "claude-can-manage-your-business-s-quickbooks-now-but-here-s-why-i-ll-wait",
+      "title": "Claude can manage your business’s QuickBooks now – but here’s why I’ll wait",
+      "dek": "The new plugin can categorize transactions, reconcile bank accounts, and manage bills – but as a long-time Claude and QuickBooks user, I have concerns.",
+      "aiSummary": "A new Claude plugin can categorize transactions, reconcile bank accounts, and manage bills in QuickBooks. The author, a long-time user of both Claude and QuickBooks, expresses concerns about using it.",
+      "articleUrl": "https://www.zdnet.com/business/claude-quickbooks-integration-small-business/",
+      "category": "AI",
+      "filterTags": [
+        "Claude",
+        "QuickBooks"
+      ],
+      "publishedAt": "2026-12-09T19:58:53+00:00",
+      "publisher": {
+        "name": "ZDNet",
+        "domain": "zdnet.com",
+        "website": "https://www.zdnet.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=zdnet.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=zdnet.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Accounting"
+        }
+      ]
+    },
+    {
+      "slug": "the-guy-behind-siri-wants-to-make-online-shopping-less-scammy",
+      "title": "The Guy Behind Siri Wants to Make Online Shopping Less Scammy",
+      "dek": "AI agents like Meta’s Muse and OpenAI’s Dots are buying a whole bunch of stuff this holiday season. Tom Gruber wants to make sure they’re acting in our best interests.",
+      "aiSummary": "AI agents such as Meta's Muse and OpenAI's Dots are increasingly purchasing items during the holiday season. Tom Gruber, the developer behind Siri, is focused on ensuring these autonomous agents act in the best interests of users to prevent scams.",
+      "articleUrl": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
+      "category": "AI",
+      "filterTags": [
+        "Siri",
+        "Meta",
+        "OpenAI",
+        "Muse",
+        "Dots",
+        "Tom Gruber",
+        "AI agents"
+      ],
+      "publishedAt": "2026-12-09T19:45:00+00:00",
+      "publisher": {
+        "name": "WIRED",
+        "domain": "wired.com",
+        "website": "https://www.wired.com/",
+        "logoUrl": "https://www.wired.com/verso/static/wired-us/assets/favicon.ico",
+        "faviconUrl": "https://www.wired.com/verso/static/wired-us/assets/favicon.ico",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "E-commerce"
+        },
+        {
+          "name": "Security"
+        }
+      ]
+    },
+    {
+      "slug": "ni-numbers-and-account-information-stolen-in-hargreaves-lansdown-cyber-attack",
+      "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
+      "dek": "Other personal information including names and dates of birth was compromised in the incident.",
+      "aiSummary": "A cyber-attack on Hargreaves Lansdown exposed customers' National Insurance numbers and account information. The breach also compromised additional personal data such as names and dates of birth.",
+      "articleUrl": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
+      "category": "Security",
+      "filterTags": [
+        "Hargreaves Lansdown",
+        "National Insurance",
+        "cyber-attack"
+      ],
+      "publishedAt": "2026-12-09T19:19:54+00:00",
+      "publisher": {
+        "name": "BBC",
+        "domain": "bbc.com",
+        "website": "https://www.bbc.com/news/technology",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=bbc.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=bbc.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Security"
+        },
+        {
+          "name": "Finance"
+        }
+      ]
+    },
+    {
+      "slug": "what-you-can-build-in-24-hours-with-small-language-models-on-a-lenovo-thinkstation-pgx-nvidia-gb10",
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "dek": "You can create projects in a day using small language models on a Lenovo ThinkStation PGX with NVIDIA GB10.",
+      "aiSummary": "The article is not available.\nNo further details are provided.",
+      "articleUrl": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "category": "Hardware",
+      "filterTags": [
+        "Lenovo",
+        "ThinkStation PGX",
+        "NVIDIA GB10",
+        "Small Language Models"
+      ],
+      "publishedAt": "2026-12-09T19:14:53+00:00",
+      "publisher": {
+        "name": "Hugging Face",
+        "domain": "huggingface.co",
+        "website": "https://huggingface.co/",
+        "logoUrl": "https://huggingface.co/front/thumbnails/v2-2.png",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=huggingface.co&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Hardware"
+        },
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Machine Learning"
+        }
+      ]
+    },
+    {
+      "slug": "businesses-told-to-patch-systems-over-vulnerability-in-microsoft-software",
+      "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+      "dek": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
+      "aiSummary": "The National Cyber Security Centre (NCSC) warns that a vulnerability in Microsoft software could let attackers run code remotely on affected computers. Businesses have been instructed to patch their systems to mitigate the risk.",
+      "articleUrl": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
+      "category": "Security",
+      "filterTags": [
+        "Microsoft",
+        "NCSC"
+      ],
+      "publishedAt": "2026-12-09T19:05:08+00:00",
+      "publisher": {
+        "name": "BBC",
+        "domain": "bbc.com",
+        "website": "https://www.bbc.com/news/technology",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=bbc.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=bbc.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Security"
+        },
+        {
+          "name": "Software"
+        }
+      ]
+    },
+    {
+      "slug": "how-claude-s-new-artifacts-hub-lets-you-explore-coworkers-tools",
+      "title": "How Claude’s new artifacts hub lets you explore coworkers’ tools",
+      "dek": "Anthropic’s goal is to centralize existing tools and reduce the need to build artifacts from scratch.",
+      "aiSummary": "Anthropic has introduced a new artifacts hub for Claude that centralizes existing tools. This feature aims to reduce the need for users to build artifacts from scratch by allowing them to explore tools created by coworkers.",
+      "articleUrl": "https://www.zdnet.com/business/claude-artifacts-hub-share-coworkers/",
+      "category": "AI",
+      "filterTags": [
+        "Anthropic",
+        "Claude",
+        "Artifacts"
+      ],
+      "publishedAt": "2026-12-09T19:00:00+00:00",
+      "publisher": {
+        "name": "ZDNet",
+        "domain": "zdnet.com",
+        "website": "https://www.zdnet.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=zdnet.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=zdnet.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Productivity"
+        }
+      ]
+    },
+    {
+      "slug": "creative-coding-from-algoraves-to-quantum-computing",
+      "title": "Creative coding from algoraves to quantum computing",
+      "dek": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself. \n The post  Creative coding from algoraves to quantum computing  appeared first on  The GitHub Blog .",
+      "aiSummary": "Computational artist and developer Char Stiles discusses the importance of continuous learning without self-imposed limitations. The interview covers his creative coding journey, ranging from algoraves to quantum computing.",
+      "articleUrl": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+      "category": "Art",
+      "filterTags": [
+        "Char Stiles",
+        "GitHub",
+        "Creative Coding",
+        "Quantum Computing",
+        "Algoraves"
+      ],
+      "publishedAt": "2026-12-09T18:29:37+00:00",
+      "publisher": {
+        "name": "GitHub Blog",
+        "domain": "github.blog",
+        "website": "https://github.blog",
+        "logoUrl": "https://github.blog/wp-content/uploads/2019/01/cropped-github-favicon-512.png?fit=180%2C180",
+        "faviconUrl": "https://github.githubassets.com/favicon.ico",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Art"
+        },
+        {
+          "name": "Education"
+        },
+        {
+          "name": "Software Development"
+        }
+      ]
+    },
+    {
+      "slug": "two-new-android-auto-and-carplay-adapters-pack-wi-fi-6-they-re-tiny-and-under-70",
+      "title": "Two new Android Auto and CarPlay adapters pack Wi-Fi 6 – they’re tiny and under $70",
+      "dek": "AAWireless just launched the Nano and Nexus adapters. Here’s what to know.",
+      "aiSummary": "AAWireless has launched the Nano and Nexus adapters. They are tiny, under $70, and support Wi‑Fi 6 for Android Auto and CarPlay.",
+      "articleUrl": "https://www.zdnet.com/tech/aawireless-nano-nexus-wireless-adapters-android-auto-carplay/",
+      "category": "Hardware",
+      "filterTags": [
+        "AAWireless",
+        "Android Auto",
+        "CarPlay",
+        "Wi‑Fi 6",
+        "Nano",
+        "Nexus"
+      ],
+      "publishedAt": "2026-12-09T18:26:01+00:00",
+      "publisher": {
+        "name": "ZDNet",
+        "domain": "zdnet.com",
+        "website": "https://www.zdnet.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=zdnet.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=zdnet.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Hardware"
+        },
+        {
+          "name": "Connectivity"
+        },
+        {
+          "name": "Mobile"
+        }
+      ]
+    },
+    {
+      "slug": "matthew-prince-s-security-warning-has-turned-x-into-crypto-vs-cloudflare",
+      "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+      "dek": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusing them of being naive and fai",
+      "aiSummary": "Cloudflare CEO Matthew Prince triggered a backlash from the crypto community on X after vaguely suggesting security flaws in Bitcoin. The controversy began when Prince quote-posted a user who criticized Bitcoin holders for being naive, leading to a heated exchange between the crypto sector and Cloudflare.",
+      "articleUrl": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+      "category": "Security",
+      "filterTags": [
+        "Cloudflare",
+        "Matthew Prince",
+        "Bitcoin",
+        "X",
+        "Sami Ferahi"
+      ],
+      "publishedAt": "2026-12-09T18:20:18+00:00",
+      "publisher": {
+        "name": "The Verge",
+        "domain": "theverge.com",
+        "website": "https://www.theverge.com/",
+        "logoUrl": "https://www.theverge.com/static-assets/icons/apple-touch-icon.png",
+        "faviconUrl": "https://www.theverge.com/static-assets/icons/favicon.ico",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Security"
+        },
+        {
+          "name": "Cryptocurrency"
+        },
+        {
+          "name": "Technology Leadership"
+        }
+      ]
+    },
+    {
+      "slug": "openai-and-moonshot-partner-to-introduce-earlier-interventions-to-help-prevent-violence-related-harm",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "dek": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "aiSummary": "OpenAI and Moonshot are enhancing ChatGPT's safety by adding in-chat warnings and temporary account pauses. These measures aim to reduce violence-related harm.",
+      "articleUrl": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "category": "AI",
+      "filterTags": [
+        "OpenAI",
+        "Moonshot",
+        "ChatGPT"
+      ],
+      "publishedAt": "2026-12-09T18:00:00+00:00",
+      "publisher": {
+        "name": "OpenAI",
+        "domain": "openai.com",
+        "website": "https://openai.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=openai.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=openai.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Security"
+        },
+        {
+          "name": "Ethics"
+        }
+      ]
+    },
+    {
+      "slug": "enable-safe-agentic-payments-through-your-agent-with-agentcore-payments",
+      "title": "Enable safe agentic payments through your agent with AgentCore payments",
+      "dek": "Amazon Bedrock AgentCore payments brings agentic checkout to your shopping agent. Add payments across Stripe, PayPal, and Amazon Pay through one API, with hosted buyer approval, signed mandates, and built-in observability, so your agent can complete a purchase in the same convers",
+      "aiSummary": "Amazon Bedrock's AgentCore payments lets a shopping agent process payments across Stripe, PayPal, and Amazon Pay through a single API. It includes hosted buyer approval, signed mandates, and built-in observability, enabling the agent to finish a purchase within the same conversation.",
+      "articleUrl": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/",
+      "category": "AI",
+      "filterTags": [
+        "Amazon Bedrock",
+        "AgentCore",
+        "Stripe",
+        "PayPal",
+        "Amazon Pay"
+      ],
+      "publishedAt": "2026-12-09T17:59:42+00:00",
+      "publisher": {
+        "name": "Amazon Web Services",
+        "domain": "aws.amazon.com",
+        "website": "https://aws.amazon.com/",
+        "logoUrl": "https://a0.awsstatic.com/libra-css/images/site/touch-icon-iphone-114-smile.png",
+        "faviconUrl": "https://a0.awsstatic.com/libra-css/images/site/fav/favicon.ico",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Payments"
+        },
+        {
+          "name": "E-commerce"
+        }
+      ]
+    },
+    {
+      "slug": "agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay",
+      "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
+      "dek": "AgentCore payments, a capability of Amazon Bedrock AgentCore, now supports agentic commerce. Merchants can build shopping agents that complete a sale inside a chat window, with Stripe, PayPal, and Amazon Pay at launch, while the buyer approves every charge.",
+      "aiSummary": "Amazon Bedrock AgentCore has introduced support for agentic commerce, enabling merchants to create shopping agents that can complete sales within chat interfaces. At launch, the system integrates with Stripe, PayPal, and Amazon Pay, requiring buyer approval for every transaction.",
+      "articleUrl": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
+      "category": "AI",
+      "filterTags": [
+        "Amazon Bedrock",
+        "AgentCore",
+        "Stripe",
+        "PayPal",
+        "Amazon Pay",
+        "Agentic Commerce"
+      ],
+      "publishedAt": "2026-12-09T17:59:36+00:00",
+      "publisher": {
+        "name": "Amazon Web Services",
+        "domain": "aws.amazon.com",
+        "website": "https://aws.amazon.com/",
+        "logoUrl": "https://a0.awsstatic.com/libra-css/images/site/touch-icon-iphone-114-smile.png",
+        "faviconUrl": "https://a0.awsstatic.com/libra-css/images/site/fav/favicon.ico",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "E-commerce"
+        },
+        {
+          "name": "Cloud Computing"
+        }
+      ]
+    },
+    {
+      "slug": "apollo-chief-warns-nvidia-turmoil-could-undermine-ai-investment-boom",
+      "title": "Apollo chief warns Nvidia turmoil could undermine AI investment boom",
+      "dek": "Marc Rowan highlights risks of Silicon Valley’s dependence on the chipmaker for capital as well as computing power",
+      "aiSummary": "Marc Rowan, head of Apollo, warned that Nvidia's potential turmoil could threaten the AI investment boom. He pointed out that Silicon Valley's heavy reliance on Nvidia for both funding and computing power makes the sector vulnerable. The concerns suggest that instability at the chipmaker could ripple through the AI ecosystem.",
+      "articleUrl": "https://www.ft.com/content/0f42eb03-5976-4137-b98b-f53c0b0d8b93?syn-25a6b1a6=1",
+      "category": "Finance",
+      "filterTags": [
+        "Apollo",
+        "Nvidia",
+        "Silicon Valley",
+        "AI"
+      ],
+      "publishedAt": "2026-12-09T17:39:41+00:00",
+      "publisher": {
+        "name": "Financial Times",
+        "domain": "ft.com",
+        "website": "https://www.ft.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=ft.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=ft.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Finance"
+        },
+        {
+          "name": "Technology"
+        },
+        {
+          "name": "Artificial Intelligence"
+        }
+      ]
+    },
+    {
+      "slug": "the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+      "title": "The transition to post-quantum cryptography is urgent but confusing",
+      "dek": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to \"immediately accelerate the transition to post-quantum cryptography\" and the world's tech giants sound",
+      "aiSummary": "The security of the internet relies on mathematical problems that are currently difficult to solve, but the NSA has urged an immediate acceleration toward post-quantum cryptography. This transition is described as urgent but confusing, with major tech companies also weighing in on the matter.",
+      "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+      "category": "Security",
+      "filterTags": [
+        "NSA",
+        "post-quantum cryptography"
+      ],
+      "publishedAt": "2026-12-09T17:34:17+00:00",
+      "publisher": {
+        "name": "The Verge",
+        "domain": "theverge.com",
+        "website": "https://www.theverge.com/",
+        "logoUrl": "https://www.theverge.com/static-assets/icons/apple-touch-icon.png",
+        "faviconUrl": "https://www.theverge.com/static-assets/icons/favicon.ico",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Security"
+        },
+        {
+          "name": "Cryptography"
+        }
+      ]
+    },
+    {
+      "slug": "agents-that-wake-up-how-cuga-listens-acts-and-reports-back",
+      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "dek": "How the CUGA system monitors, responds, and provides updates.",
+      "aiSummary": "The article describes the operational cycle of CUGA, an agent-based system. It details how CUGA listens for inputs, takes action, and reports back on its activities.",
+      "articleUrl": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "category": "AI",
+      "filterTags": [
+        "CUGA",
+        "Agents"
+      ],
+      "publishedAt": "2026-12-09T17:04:49+00:00",
+      "publisher": {
+        "name": "Hugging Face",
+        "domain": "huggingface.co",
+        "website": "https://huggingface.co/",
+        "logoUrl": "https://huggingface.co/front/thumbnails/v2-2.png",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=huggingface.co&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Automation"
+        }
+      ]
+    },
+    {
+      "slug": "12-years-of-the-github-security-bug-bounty-program",
+      "title": "12 years of the GitHub Security Bug Bounty program",
+      "dek": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together. \n The post  12 years of the GitHub Security Bug Bounty program  appear",
+      "aiSummary": "In 2026, GitHub’s bug bounty program underwent significant changes, including its highest bounty payout ever and a restructuring that centers on its most frequent researchers. The post reviews the program’s 12‑year history and the milestones achieved together.",
+      "articleUrl": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
+      "category": "Security",
+      "filterTags": [
+        "GitHub",
+        "Bug Bounty",
+        "Security"
+      ],
+      "publishedAt": "2026-12-09T17:01:50+00:00",
+      "publisher": {
+        "name": "GitHub Blog",
+        "domain": "github.blog",
+        "website": "https://github.blog",
+        "logoUrl": "https://github.blog/wp-content/uploads/2019/01/cropped-github-favicon-512.png?fit=180%2C180",
+        "faviconUrl": "https://github.githubassets.com/favicon.ico",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Security"
+        },
+        {
+          "name": "Open Source"
+        },
+        {
+          "name": "Software Development"
+        }
+      ]
+    },
+    {
+      "slug": "moving-from-ai-pilot-purgatory-to-organisational-transformation",
+      "title": "Moving from AI ‘pilot purgatory’ to organisational transformation",
+      "dek": "2027 will be a year of ‘massive’ change, says one workplace expert",
+      "aiSummary": "A workplace expert predicts that 2027 will bring massive changes to organizations. This period is expected to mark a transition away from the stagnation of AI pilots toward genuine organizational transformation.",
+      "articleUrl": "https://www.ft.com/content/51b606fc-2d02-483b-9a31-d8f76270a6bb?syn-25a6b1a6=1",
+      "category": "AI",
+      "filterTags": [
+        "AI",
+        "Organizational Transformation",
+        "Workplace"
+      ],
+      "publishedAt": "2026-12-09T17:00:03+00:00",
+      "publisher": {
+        "name": "Financial Times",
+        "domain": "ft.com",
+        "website": "https://www.ft.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=ft.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=ft.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Business Strategy"
+        }
+      ]
+    },
+    {
+      "slug": "how-spotify-used-portal-to-reduce-claude-code-tokens-by-90",
+      "title": "How Spotify Used Portal to Reduce Claude Code Tokens by 90%",
+      "dek": "In this article, we’ll look at how Spotify built Portal to handle this.",
+      "aiSummary": "The article explains how Spotify built Portal to reduce Claude code tokens by 90%. It describes the development and implementation of Portal to manage token usage.",
+      "articleUrl": "https://blog.bytebytego.com/p/how-spotify-used-portal-to-reduce",
+      "category": "AI",
+      "filterTags": [
+        "Spotify",
+        "Portal",
+        "Claude"
+      ],
+      "publishedAt": "2026-12-09T16:31:01+00:00",
+      "publisher": {
+        "name": "ByteByteGo",
+        "domain": "bytebytego.com",
+        "website": "https://bytebytego.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=bytebytego.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=bytebytego.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Software Engineering"
+        },
+        {
+          "name": "Productivity Tools"
+        }
+      ]
+    },
+    {
+      "slug": "building-a-bare-metal-cloud-provider-with-48-people-railway",
+      "title": "Building a bare-metal cloud provider with 48 people: Railway",
+      "dek": "Railway founder Jake Cooper explains how a team of fewer than 50 built a bare-metal cloud, runs it remotely, and gives engineers room to work with AI.",
+      "aiSummary": "Railway founder Jake Cooper describes how a team of fewer than 50 people constructed and operates a bare-metal cloud infrastructure remotely. The company also provides engineers with the flexibility to integrate AI into their workflows.",
+      "articleUrl": "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider",
+      "category": "Cloud Computing",
+      "filterTags": [
+        "Railway",
+        "Jake Cooper",
+        "bare-metal",
+        "cloud infrastructure",
+        "AI"
+      ],
+      "publishedAt": "2026-12-09T16:27:02+00:00",
+      "publisher": {
+        "name": "Pragmatic Engineer",
+        "domain": "newsletter.pragmaticengineer.com",
+        "website": "https://newsletter.pragmaticengineer.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=newsletter.pragmaticengineer.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=newsletter.pragmaticengineer.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Cloud Computing"
+        },
+        {
+          "name": "Infrastructure"
+        },
+        {
+          "name": "AI"
+        }
+      ]
+    },
+    {
+      "slug": "an-ai-sensor-can-tell-from-thin-air-when-someone-is-taking-an-antidepressant",
+      "title": "An AI sensor can tell from thin air when someone is taking an antidepressant",
+      "dek": "An AI model from MIT CSAIL detects signs of antidepressant use from breathing during sleep, which could help clinicians spot a lapse in treatment before symptoms return.",
+      "aiSummary": "MIT CSAIL's AI model can recognize signs of antidepressant consumption by analyzing breathing patterns during sleep. This could help clinicians spot when patients stop taking medication before symptoms return.",
+      "articleUrl": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
+      "category": "Healthcare",
+      "filterTags": [
+        "MIT CSAIL",
+        "AI",
+        "breathing",
+        "sleep",
+        "antidepressant"
+      ],
+      "publishedAt": "2026-12-09T16:25:00+00:00",
+      "publisher": {
+        "name": "MIT CSAIL",
+        "domain": "mit.edu",
+        "website": "https://www.csail.mit.edu/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=mit.edu&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=mit.edu&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Healthcare"
+        },
+        {
+          "name": "Artificial Intelligence"
+        },
+        {
+          "name": "Sleep Medicine"
+        }
+      ]
+    }
+  ]
+}
