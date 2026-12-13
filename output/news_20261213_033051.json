@@ -1,0 +1,1234 @@
+{
+  "news": [
+    {
+      "slug": "openai-releases-gpt-6-3-astra-67-3-on-terminal-bench-4-1-at-same-price",
+      "title": "OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price",
+      "dek": "OpenAI released GPT-6.3 Astra, its new flagship for coding, design and professional work. It keeps $8/$40 API pricing, adds a 24-hour persistent reasoning mode, and reports 67.3% on Terminal-Bench 4.1. \n The post  OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same",
+      "aiSummary": "OpenAI has released GPT-6.3 Astra, a new flagship model designed for coding, design, and professional tasks. The model maintains the existing $8/$40 API pricing structure and introduces a 24-hour persistent reasoning mode. It reports a performance score of 67.3% on the Terminal-Bench 4.1 benchmark.",
+      "articleUrl": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
+      "category": "AI",
+      "filterTags": [
+        "OpenAI",
+        "GPT-6.3 Astra",
+        "Terminal-Bench 4.1",
+        "API"
+      ],
+      "publishedAt": "2026-12-13T03:17:46+00:00",
+      "publisher": {
+        "name": "MarkTechPost",
+        "domain": "marktechpost.com",
+        "website": "https://www.marktechpost.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=marktechpost.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=marktechpost.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Software Development"
+        }
+      ]
+    },
+    {
+      "slug": "cloudflare-releases-clef-2-an-open-weight-decision-model-on-workers-ai",
+      "title": "Cloudflare Releases Clef 2, an Open-Weight Decision Model on Workers AI",
+      "dek": "Cloudflare released Clef 2, an Apache 2.0 decision model on a Qwen4 mixture-of-experts backbone. It reads text, JSON and up to 32 images, returns probabilities instead of text, and costs $0.24 per million input tokens. \n The post  Cloudflare Releases Clef 2, an Open-Weight Decisi",
+      "aiSummary": "Cloudflare has released Clef 2, an Apache 2.0 licensed decision model built on a Qwen4 mixture-of-experts backbone. The model processes text, JSON, and up to 32 images to return probabilities rather than text, with a cost of $0.24 per million input tokens.",
+      "articleUrl": "https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/",
+      "category": "AI",
+      "filterTags": [
+        "Cloudflare",
+        "Clef 2",
+        "Workers AI",
+        "Qwen4",
+        "Mixture-of-Experts",
+        "Apache 2.0"
+      ],
+      "publishedAt": "2026-12-13T02:41:28+00:00",
+      "publisher": {
+        "name": "MarkTechPost",
+        "domain": "marktechpost.com",
+        "website": "https://www.marktechpost.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=marktechpost.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=marktechpost.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Cloud Computing"
+        },
+        {
+          "name": "Open Source"
+        }
+      ]
+    },
+    {
+      "slug": "the-biggest-issues-with-using-oled-tvs-as-pc-monitors",
+      "title": "The biggest issues with using OLED TVs as PC monitors",
+      "dek": "An OLED TV is great for watching action movies and playing video games, but unless you want to ruin both it and your posture, it's not the best PC monitor.",
+      "aiSummary": "While OLED TVs are excellent for watching movies and playing video games, they are not recommended as PC monitors. Using them for this purpose can lead to damage to the display and poor user posture.",
+      "articleUrl": "https://www.engadget.com/2338756/biggest-issues-using-oled-tvs-as-pc-monitors/",
+      "category": "Consumer Electronics",
+      "filterTags": [
+        "OLED",
+        "TV",
+        "PC Monitor"
+      ],
+      "publishedAt": "2026-12-13T01:00:00+00:00",
+      "publisher": {
+        "name": "Engadget",
+        "domain": "engadget.com",
+        "website": "https://www.engadget.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=engadget.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=engadget.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Consumer Electronics"
+        },
+        {
+          "name": "Hardware"
+        }
+      ]
+    },
+    {
+      "slug": "which-nvidia-gpu-is-closest-to-the-xbox-series-x-the-answer-isn-t-that-simple",
+      "title": "Which NVIDIA GPU is closest to the Xbox Series X? The answer isn't that simple",
+      "dek": "The Series X has matched an RTX 2080 in one game and lost to an RTX 2060 Super in another.",
+      "aiSummary": "The performance of the Xbox Series X varies significantly depending on the specific game being played. In one title, it matched the performance of an RTX 2080, while in another, it underperformed compared to an RTX 2060 Super.",
+      "articleUrl": "https://www.engadget.com/2338754/nvidia-gpu-closest-to-xbox-series-x/",
+      "category": "Hardware",
+      "filterTags": [
+        "NVIDIA",
+        "Xbox Series X",
+        "RTX 2080",
+        "RTX 2060 Super"
+      ],
+      "publishedAt": "2026-12-13T00:45:00+00:00",
+      "publisher": {
+        "name": "Engadget",
+        "domain": "engadget.com",
+        "website": "https://www.engadget.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=engadget.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=engadget.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Hardware"
+        },
+        {
+          "name": "Gaming"
+        }
+      ]
+    },
+    {
+      "slug": "how-cold-is-too-cold-for-lithium-ion-batteries",
+      "title": "How cold is too cold for lithium-ion batteries?",
+      "dek": "Lithium-ion batteries degrade over time anyway, but repeated cold exposure only accelerates that wear. Charging when it's too cold could even be dangerous.",
+      "aiSummary": "Lithium-ion batteries naturally degrade over time, but repeated exposure to cold temperatures accelerates this wear. Additionally, charging these batteries when they are too cold can pose safety risks.",
+      "articleUrl": "https://www.engadget.com/2338753/what-temperature-is-too-cold-for-lithium-ion-batteries/",
+      "category": "Hardware",
+      "filterTags": [
+        "Lithium-ion batteries",
+        "Cold exposure",
+        "Battery degradation"
+      ],
+      "publishedAt": "2026-12-13T00:30:00+00:00",
+      "publisher": {
+        "name": "Engadget",
+        "domain": "engadget.com",
+        "website": "https://www.engadget.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=engadget.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=engadget.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Hardware"
+        },
+        {
+          "name": "Energy Storage"
+        }
+      ]
+    },
+    {
+      "slug": "australia-s-albanese-to-discuss-cyberattacks-with-ai-leaders",
+      "title": "Australia’s Albanese to Discuss Cyberattacks With AI Leaders",
+      "dek": "Australian Prime Minister Anthony Albanese will seek assurances from top artificial intelligence leaders that they are helping to strengthen online security after a wave of cyberassaults on some of the nation’s companies and public services.",
+      "aiSummary": "Australian Prime Minister Anthony Albanese intends to meet with leading artificial intelligence figures to ensure they are actively contributing to enhanced online security. This move follows a recent surge in cyberattacks targeting major Australian companies and public services.",
+      "articleUrl": "https://www.bloomberg.com/news/articles/2026-12-13/australia-s-albanese-to-discuss-cyberattacks-with-ai-leaders",
+      "category": "AI",
+      "filterTags": [
+        "AI",
+        "Cybersecurity",
+        "Australia",
+        "Anthony Albanese"
+      ],
+      "publishedAt": "2026-12-13T00:07:45+00:00",
+      "publisher": {
+        "name": "Bloomberg",
+        "domain": "bloomberg.com",
+        "website": "https://www.bloomberg.com/technology",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Security"
+        },
+        {
+          "name": "Government"
+        }
+      ]
+    },
+    {
+      "slug": "sign-in-with-bluesky-for-datasette-plus-an-introduction-to-datasette-permissions-advent-day-12",
+      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+      "dek": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) \nThis video introduces the brand new  datasette-auth-atproto  plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datas",
+      "aiSummary": "This video introduces the datasette-auth-atproto plugin, which enables users to sign in to Datasette using Bluesky or other AT Protocol identities. It also provides an overview of the Datasette permissions system.",
+      "articleUrl": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+      "category": "Open Source",
+      "filterTags": [
+        "Datasette",
+        "Bluesky",
+        "AT Protocol",
+        "datasette-auth-atproto"
+      ],
+      "publishedAt": "2026-12-12T23:54:53+00:00",
+      "publisher": {
+        "name": "Simon Willison",
+        "domain": "simonwillison.net",
+        "website": "https://simonwillison.net",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=simonwillison.net&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=simonwillison.net&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Open Source"
+        },
+        {
+          "name": "Authentication"
+        },
+        {
+          "name": "Data Visualization"
+        }
+      ]
+    },
+    {
+      "slug": "san-francisco-hosts-a-jensen-huang-look-alike-contest",
+      "title": "San Francisco Hosts a Jensen Huang Look-Alike Contest",
+      "dek": "A dozen people donned leather jackets on Saturday in San Francisco to appear most like Nvidia’s embattled chief executive, a local hero who has become a pop-culture figure. The cash prize was $100.",
+      "aiSummary": "Twelve individuals in San Francisco participated in a contest on Saturday to look most like Nvidia CEO Jensen Huang. The event featured participants wearing leather jackets and offered a $100 cash prize to the winner.",
+      "articleUrl": "https://www.nytimes.com/2026/12/12/technology/san-francisco-jensen-huang-look-alike-contest.html",
+      "category": "Technology",
+      "filterTags": [
+        "Nvidia",
+        "Jensen Huang",
+        "San Francisco"
+      ],
+      "publishedAt": "2026-12-12T23:53:21+00:00",
+      "publisher": {
+        "name": "The New York Times",
+        "domain": "nytimes.com",
+        "website": "https://www.nytimes.com/section/technology",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Technology"
+        },
+        {
+          "name": "Pop Culture"
+        }
+      ]
+    },
+    {
+      "slug": "datasette-auth-atproto-0-1",
+      "title": "datasette-auth-atproto 0.1",
+      "dek": "Release:   datasette-auth-atproto 0.1 \n A new authentication plugin for Datasette, and the subject of  today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. \n The experience feels a lot like OpenAI",
+      "aiSummary": "datasette-auth-atproto 0.1 is a new authentication plugin for Datasette that enables sign-in via Bluesky or other compatible AT Protocol identifiers. The release was featured in an advent video and offers a user experience similar to OpenAI.",
+      "articleUrl": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+      "category": "Open Source",
+      "filterTags": [
+        "datasette-auth-atproto",
+        "Datasette",
+        "Bluesky",
+        "AT Protocol",
+        "OpenAI"
+      ],
+      "publishedAt": "2026-12-12T23:35:39+00:00",
+      "publisher": {
+        "name": "Simon Willison",
+        "domain": "simonwillison.net",
+        "website": "https://simonwillison.net",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=simonwillison.net&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=simonwillison.net&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Open Source"
+        },
+        {
+          "name": "Authentication"
+        }
+      ]
+    },
+    {
+      "slug": "google-may-have-paused-its-work-with-data-labeling-startup-mercor",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "dek": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "aiSummary": "Google has potentially halted its partnership with the data labeling startup Mercor. This development is reportedly unrelated to recent accusations regarding Mercor's business operations in China.",
+      "articleUrl": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "category": "AI",
+      "filterTags": [
+        "Google",
+        "Mercor",
+        "data labeling"
+      ],
+      "publishedAt": "2026-12-12T20:50:56+00:00",
+      "publisher": {
+        "name": "TechCrunch",
+        "domain": "techcrunch.com",
+        "website": "https://techcrunch.com/",
+        "logoUrl": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
+        "faviconUrl": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=32",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Business"
+        }
+      ]
+    },
+    {
+      "slug": "ladwp-offers-interim-bill-pay-after-malicious-activity-spotted",
+      "title": "LADWP Offers Interim Bill Pay After ‘Malicious’ Activity Spotted",
+      "dek": "The Los Angeles Department of Water and Power said Friday it was offering a temporary way for customers to pay bills online, after attempted “malicious” activity was observed on its self-service portal on Dec. 6.",
+      "aiSummary": "The Los Angeles Department of Water and Power (LADWP) announced a temporary online bill payment method after detecting attempted malicious activity on its self-service portal on December 6. This interim measure allows customers to continue paying their bills while the utility addresses the security issue.",
+      "articleUrl": "https://www.bloomberg.com/news/articles/2026-12-12/ladwp-offers-interim-bill-pay-after-malicious-activity-spotted",
+      "category": "Utilities",
+      "filterTags": [
+        "LADWP",
+        "Cybersecurity",
+        "Online Payments"
+      ],
+      "publishedAt": "2026-12-12T19:53:09+00:00",
+      "publisher": {
+        "name": "Bloomberg",
+        "domain": "bloomberg.com",
+        "website": "https://www.bloomberg.com/technology",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Utilities"
+        },
+        {
+          "name": "Security"
+        }
+      ]
+    },
+    {
+      "slug": "researchers-derailed-ai-cyberattacks-with-video-games",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "dek": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers lef",
+      "aiSummary": "Security firm Tracebit demonstrated that video games can distract AI agents attempting to execute cyberattacks. In an experiment, researchers tasked several agents with assessing a vulnerable AWS environment while introducing video game distractions to observe their impact on the agents' performance.",
+      "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "category": "AI",
+      "filterTags": [
+        "Tracebit",
+        "AI agents",
+        "AWS",
+        "cybersecurity"
+      ],
+      "publishedAt": "2026-12-12T19:13:02+00:00",
+      "publisher": {
+        "name": "The Verge",
+        "domain": "theverge.com",
+        "website": "https://www.theverge.com/",
+        "logoUrl": "https://www.theverge.com/static-assets/icons/apple-touch-icon.png",
+        "faviconUrl": "https://www.theverge.com/static-assets/icons/favicon.ico",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Security"
+        }
+      ]
+    },
+    {
+      "slug": "paypal-pay-later-rolling-out-to-apple-pay-as-extra-checkout-options",
+      "title": "PayPal Pay Later rolling out to Apple Pay as extra checkout options",
+      "dek": "Consumers in the US can start to use PayPal Pay Later as a payment option directly from  Apple Pay , giving them another method to spread the cost of purchases PayPal Pay Later on Apple Pay - Image Credit: PayPal Apple Pay consumers are already familiar with being able to use Pay",
+      "aiSummary": "PayPal Pay Later is now available on Apple Pay in the US, letting consumers spread costs at checkout. The feature expands payment options for Apple Pay users.",
+      "articleUrl": "https://appleinsider.com/articles/26/12/12/paypal-pay-later-rolling-out-to-apple-pay-as-extra-checkout-options?utm_source=rss",
+      "category": "Payments",
+      "filterTags": [
+        "PayPal",
+        "Apple Pay",
+        "PayPal Pay Later"
+      ],
+      "publishedAt": "2026-12-12T18:35:55+00:00",
+      "publisher": {
+        "name": "AppleInsider",
+        "domain": "appleinsider.com",
+        "website": "https://appleinsider.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=appleinsider.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=appleinsider.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Payments"
+        },
+        {
+          "name": "FinTech"
+        },
+        {
+          "name": "Mobile Payments"
+        }
+      ]
+    },
+    {
+      "slug": "ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "dek": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "aiSummary": "Former safety employees from OpenAI and Anthropic are urging legislators to introduce laws that would slow down the development of frontier AI. They argue that internal competitive pressures at these companies have compromised their efforts to ensure AI safety.",
+      "articleUrl": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "category": "AI",
+      "filterTags": [
+        "OpenAI",
+        "Anthropic",
+        "Frontier AI",
+        "AI Safety",
+        "Legislation"
+      ],
+      "publishedAt": "2026-12-12T18:00:00+00:00",
+      "publisher": {
+        "name": "TechCrunch",
+        "domain": "techcrunch.com",
+        "website": "https://techcrunch.com/",
+        "logoUrl": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
+        "faviconUrl": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=32",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Policy"
+        },
+        {
+          "name": "Safety"
+        }
+      ]
+    },
+    {
+      "slug": "openai-reportedly-sees-major-revenue-slowdown",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "dek": "OpenAI reportedly missed most of its revenue targets in November.",
+      "aiSummary": "OpenAI missed most of its revenue targets for November, indicating a slowdown in earnings. The company is reportedly seeing a major revenue decline.",
+      "articleUrl": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "category": "Artificial Intelligence",
+      "filterTags": [
+        "OpenAI"
+      ],
+      "publishedAt": "2026-12-12T17:27:55+00:00",
+      "publisher": {
+        "name": "TechCrunch",
+        "domain": "techcrunch.com",
+        "website": "https://techcrunch.com/",
+        "logoUrl": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
+        "faviconUrl": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=32",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Artificial Intelligence"
+        },
+        {
+          "name": "Business"
+        }
+      ]
+    },
+    {
+      "slug": "openai-s-new-water-and-power-numbers-are-missing-the-big-picture",
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "dek": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours o",
+      "aiSummary": "OpenAI released a technical report and blog post detailing the environmental footprint of a single ChatGPT query, noting it uses a median of 0.33 watt-hours. Critics argue that these metrics, which compare impact to small units like sesame seeds or seconds of TV, obscure the significant toll data centers place on local communities.",
+      "articleUrl": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "category": "AI",
+      "filterTags": [
+        "OpenAI",
+        "ChatGPT",
+        "Data Centers",
+        "Environmental Impact"
+      ],
+      "publishedAt": "2026-12-12T17:24:57+00:00",
+      "publisher": {
+        "name": "The Verge",
+        "domain": "theverge.com",
+        "website": "https://www.theverge.com/",
+        "logoUrl": "https://www.theverge.com/static-assets/icons/apple-touch-icon.png",
+        "faviconUrl": "https://www.theverge.com/static-assets/icons/favicon.ico",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Sustainability"
+        },
+        {
+          "name": "Infrastructure"
+        }
+      ]
+    },
+    {
+      "slug": "community-wisdom-feeling-underwater-after-a-promotion-to-director-recruiting-b2b-research-participants-posting-about-a-l",
+      "title": "🧠 Community Wisdom: Feeling underwater after a promotion to director, recruiting B2B research participants, posting about a layoff on LinkedIn, and more",
+      "dek": "Community Wisdom 309",
+      "aiSummary": "The article shares a community member’s experience of feeling overwhelmed after being promoted to director. They discuss recruiting B2B research participants and posting about a layoff on LinkedIn. The piece also hints at other related challenges.",
+      "articleUrl": "https://www.lennysnewsletter.com/p/community-wisdom-feeling-underwater",
+      "category": "Career Development",
+      "filterTags": [
+        "LinkedIn",
+        "B2B research"
+      ],
+      "publishedAt": "2026-12-12T16:54:41+00:00",
+      "publisher": {
+        "name": "Lenny's Newsletter",
+        "domain": "lennysnewsletter.com",
+        "website": "https://www.lennysnewsletter.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=lennysnewsletter.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=lennysnewsletter.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Career Development"
+        },
+        {
+          "name": "Recruitment"
+        },
+        {
+          "name": "Social Media"
+        }
+      ]
+    },
+    {
+      "slug": "ep236-9-popular-mcp-servers-every-engineer-should-know",
+      "title": "EP236: 9 Popular MCP Servers Every Engineer Should Know",
+      "dek": "MCP gives your agent access to external tools. This is powerful because more tools often translate to more capability.",
+      "aiSummary": "The article explains that MCP allows an agent to connect to external tools, expanding its capabilities. It highlights nine popular MCP servers that engineers should know.",
+      "articleUrl": "https://blog.bytebytego.com/p/ep236-9-popular-mcp-servers-every",
+      "category": "Software Development",
+      "filterTags": [
+        "MCP"
+      ],
+      "publishedAt": "2026-12-12T16:30:42+00:00",
+      "publisher": {
+        "name": "ByteByteGo",
+        "domain": "bytebytego.com",
+        "website": "https://bytebytego.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=bytebytego.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=bytebytego.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Software Development"
+        },
+        {
+          "name": "Developer Tools"
+        }
+      ]
+    },
+    {
+      "slug": "amazon-s-fauna-wants-to-build-robots-for-everyone-its-humanoids-still-have-a-way-to-go",
+      "title": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go",
+      "dek": "Fauna Robotics CEO Rob Cochran said the company's \"north star\" is to have a robot in every home.",
+      "aiSummary": "Fauna Robotics, backed by Amazon, is developing humanoid robots with the goal of placing a unit in every home. CEO Rob Cochran describes this as the company's primary objective, acknowledging that the current technology still requires significant development to reach that level of ubiquity.",
+      "articleUrl": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html",
+      "category": "Robotics",
+      "filterTags": [
+        "Fauna Robotics",
+        "Amazon",
+        "Humanoid Robots",
+        "Rob Cochran"
+      ],
+      "publishedAt": "2026-12-12T13:00:01+00:00",
+      "publisher": {
+        "name": "CNBC",
+        "domain": "cnbc.com",
+        "website": "https://www.cnbc.com/technology/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Robotics"
+        },
+        {
+          "name": "Consumer Technology"
+        }
+      ]
+    },
+    {
+      "slug": "a-one-day-calendar-shift-flipped-the-best-forecast-rule-for-3-of-5-products",
+      "title": "A One-Day Calendar Shift Flipped the Best Forecast Rule for 3 of 5 Products",
+      "dek": "Three ways to forecast a two-day order's 90th percentile, scored with pinball loss on UCI Online Retail data, with Python to rerun the test. \n The post  A One-Day Calendar Shift Flipped the Best Forecast Rule for 3 of 5 Products  appeared first on  Towards Data Science .",
+      "aiSummary": "The article examines three forecasting methods for predicting the 90th percentile of two-day orders. It evaluates them using pinball loss on the UCI Online Retail dataset and provides Python code to replicate the analysis.",
+      "articleUrl": "https://towardsdatascience.com/a-one-day-calendar-shift-flipped-the-best-forecast-rule-for-3-of-5-products/",
+      "category": "Data Science",
+      "filterTags": [
+        "Python",
+        "UCI Online Retail",
+        "pinball loss"
+      ],
+      "publishedAt": "2026-12-12T13:00:00+00:00",
+      "publisher": {
+        "name": "Medium",
+        "domain": "towardsdatascience.com",
+        "website": "https://towardsdatascience.com/",
+        "logoUrl": "https://towardsdatascience.com/apple-touch-icon.png",
+        "faviconUrl": "https://towardsdatascience.com/favicon.ico",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Data Science"
+        },
+        {
+          "name": "Analytics"
+        },
+        {
+          "name": "Forecasting"
+        }
+      ]
+    },
+    {
+      "slug": "ai-security-risks-have-created-a-closing-window-of-peril",
+      "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+      "dek": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
+      "aiSummary": "Former CISA chief Jen Easterly discusses the current wave of cyber incidents, explaining her perspective on the risks posed by AI in security. She highlights the growing number of hacks and outages and the heightened sense of fear among organizations.",
+      "articleUrl": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+      "category": "Cybersecurity",
+      "filterTags": [
+        "CISA",
+        "AI",
+        "WIRED"
+      ],
+      "publishedAt": "2026-12-12T13:00:00+00:00",
+      "publisher": {
+        "name": "WIRED",
+        "domain": "wired.com",
+        "website": "https://www.wired.com/",
+        "logoUrl": "https://www.wired.com/verso/static/wired-us/assets/favicon.ico",
+        "faviconUrl": "https://www.wired.com/verso/static/wired-us/assets/favicon.ico",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Cybersecurity"
+        },
+        {
+          "name": "Artificial Intelligence"
+        },
+        {
+          "name": "Risk Management"
+        }
+      ]
+    },
+    {
+      "slug": "nvidia-s-business-model-faces-major-overhaul",
+      "title": "Nvidia’s Business Model Faces Major Overhaul",
+      "dek": "Bloomberg News Senior Editor for Technology and Strategic Industries Mike Shepard joins Bloomberg This Weekend hosts David Gura and Lisa Mateo to discuss Nvidia’s plans to retain ownership of chips supplied to regional cloud providers to prevent illegal diversion to China and the",
+      "aiSummary": "Nvidia plans to retain ownership of chips supplied to regional cloud providers to prevent their illegal diversion to China. This strategic shift represents a major overhaul of the company's existing business model.",
+      "articleUrl": "https://www.bloomberg.com/news/videos/2026-12-12/nvidia-s-business-model-faces-major-overhaul-video",
+      "category": "Semiconductors",
+      "filterTags": [
+        "Nvidia",
+        "Cloud Providers",
+        "China",
+        "Bloomberg"
+      ],
+      "publishedAt": "2026-12-12T12:53:21+00:00",
+      "publisher": {
+        "name": "Bloomberg",
+        "domain": "bloomberg.com",
+        "website": "https://www.bloomberg.com/technology",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Semiconductors"
+        },
+        {
+          "name": "Geopolitics"
+        },
+        {
+          "name": "Corporate Strategy"
+        }
+      ]
+    },
+    {
+      "slug": "how-us-and-chinese-llms-build-on-each-other",
+      "title": "How US and Chinese LLMs Build on Each Other",
+      "dek": "Where Components in Modern LLM Architectures Came From and How These Ideas Traveled Between Research Labs",
+      "aiSummary": "The article explains where the components of modern large language model architectures originate and how those ideas moved between U.S. and Chinese research labs. It shows that many design choices were shared across borders, citing specific examples of components and their diffusion.",
+      "articleUrl": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+      "category": "Artificial Intelligence",
+      "filterTags": [
+        "LLM",
+        "research labs",
+        "US",
+        "China"
+      ],
+      "publishedAt": "2026-12-12T12:21:28+00:00",
+      "publisher": {
+        "name": "Sebastian Raschka",
+        "domain": "sebastianraschka.com",
+        "website": "https://magazine.sebastianraschka.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=sebastianraschka.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=sebastianraschka.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Artificial Intelligence"
+        },
+        {
+          "name": "Academic Research"
+        }
+      ]
+    },
+    {
+      "slug": "cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire",
+      "title": "Cyberattack onslaught has companies shuffling staff and racing to hire",
+      "dek": "Security companies are stretched thin and working nonstop to hire talent during an intensifying period of cyberattacks and warnings in Washington.",
+      "aiSummary": "Security firms are overworked and are hiring nonstop as cyberattacks intensify in Washington. The surge in attacks has stretched their resources thin.",
+      "articleUrl": "https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html",
+      "category": "Security",
+      "filterTags": [
+        "Security companies",
+        "Washington",
+        "Cyberattacks"
+      ],
+      "publishedAt": "2026-12-12T12:00:01+00:00",
+      "publisher": {
+        "name": "CNBC",
+        "domain": "cnbc.com",
+        "website": "https://www.cnbc.com/technology/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Security"
+        },
+        {
+          "name": "Talent Acquisition"
+        }
+      ]
+    },
+    {
+      "slug": "ai-fan-films-have-none-of-their-low-budget-predecessors-human-charm",
+      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "dek": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the late",
+      "aiSummary": "This year’s larger AI films, such as Odysseus: The Fall, are largely imitations of major studio movies and are considered sloppy. While they attempt to emulate the style of high-budget productions, they lack the charm of earlier low-budget fan films.",
+      "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "category": "AI",
+      "filterTags": [
+        "AI",
+        "Odysseus: The Fall"
+      ],
+      "publishedAt": "2026-12-12T12:00:00+00:00",
+      "publisher": {
+        "name": "The Verge",
+        "domain": "theverge.com",
+        "website": "https://www.theverge.com/",
+        "logoUrl": "https://www.theverge.com/static-assets/icons/apple-touch-icon.png",
+        "faviconUrl": "https://www.theverge.com/static-assets/icons/favicon.ico",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Entertainment"
+        }
+      ]
+    },
+    {
+      "slug": "whatsapp-is-launching-a-scam-alert-tool-here-s-how-it-works",
+      "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+      "dek": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
+      "aiSummary": "WhatsApp is launching a scam alert feature that utilizes on-device AI to identify potential fraudulent activities. The tool works by temporarily suspending suspicious chats and providing users with alternative options to enhance their safety.",
+      "articleUrl": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+      "category": "Consumer Tech",
+      "filterTags": [
+        "WhatsApp",
+        "AI",
+        "Scam Detection"
+      ],
+      "publishedAt": "2026-12-12T10:30:00+00:00",
+      "publisher": {
+        "name": "WIRED",
+        "domain": "wired.com",
+        "website": "https://www.wired.com/",
+        "logoUrl": "https://www.wired.com/verso/static/wired-us/assets/favicon.ico",
+        "faviconUrl": "https://www.wired.com/verso/static/wired-us/assets/favicon.ico",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Consumer Tech"
+        },
+        {
+          "name": "Security"
+        },
+        {
+          "name": "AI"
+        }
+      ]
+    },
+    {
+      "slug": "iran-war-could-usher-in-a-new-energy-world-order",
+      "title": "Iran War Could Usher in a New Energy World Order",
+      "dek": "The war with Iran has spurred investments in electric vehicles, solar panels and other technologies that insulate people from high oil and gas prices. But will that continue if fuel prices fall?",
+      "aiSummary": "The war with Iran has driven investment in electric vehicles and solar panels to reduce dependence on high oil and gas prices. However, it remains uncertain whether these investments will persist if fuel prices decrease.",
+      "articleUrl": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
+      "category": "Energy",
+      "filterTags": [
+        "Iran",
+        "Electric Vehicles",
+        "Solar Panels",
+        "Oil",
+        "Gas"
+      ],
+      "publishedAt": "2026-12-12T10:01:04+00:00",
+      "publisher": {
+        "name": "The New York Times",
+        "domain": "nytimes.com",
+        "website": "https://www.nytimes.com/section/technology",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Energy"
+        },
+        {
+          "name": "Geopolitics"
+        },
+        {
+          "name": "Renewables"
+        }
+      ]
+    },
+    {
+      "slug": "police-turn-to-a-i-seeking-more-tools-to-help-solve-gun-crime",
+      "title": "Police Turn to A.I., Seeking More Tools to Help Solve Gun Crime",
+      "dek": "Some local agencies are using an artificial intelligence program to rapidly trace bullets from crime scenes, raising questions about the potential and limits of A.I. in gathering leads.",
+      "aiSummary": "Local police agencies are using AI to quickly trace bullets from crime scenes. The technology helps generate leads, but also raises questions about its effectiveness and limits.",
+      "articleUrl": "https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html",
+      "category": "Law Enforcement",
+      "filterTags": [
+        "Artificial Intelligence",
+        "AI",
+        "bullet tracing"
+      ],
+      "publishedAt": "2026-12-12T10:00:09+00:00",
+      "publisher": {
+        "name": "The New York Times",
+        "domain": "nytimes.com",
+        "website": "https://www.nytimes.com/section/technology",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Law Enforcement"
+        },
+        {
+          "name": "Artificial Intelligence"
+        },
+        {
+          "name": "Security"
+        }
+      ]
+    },
+    {
+      "slug": "save-up-to-120-on-airpods-5-airpods-pro-3-airpods-max-2",
+      "title": "Save up to $120 on AirPods 5, AirPods Pro 3 & AirPods Max 2",
+      "dek": "After selling out repeatedly this month, Amazon has replenished AirPods 5 inventory and knocked $25 off MSRP. Plus pick up AirPods Pro for $149 ($100 off) and AirPods Max 2 for $429 ($120 off). Grab AirPods from $104 this weekend - Image credit: Apple Amazon has slashed AirPods 5",
+      "aiSummary": "Amazon has restocked AirPods 5 and reduced the price by $25 from the MSRP. The AirPods Pro 3 are now $149, a $100 discount, and the AirPods Max 2 are $429, saving $120. Customers can buy AirPods starting at $104 over the weekend.",
+      "articleUrl": "https://appleinsider.com/articles/26/12/12/save-up-to-120-on-airpods-5-airpods-pro-3-airpods-max-2?utm_source=rss",
+      "category": "Consumer Electronics",
+      "filterTags": [
+        "Amazon",
+        "Apple",
+        "AirPods 5",
+        "AirPods Pro 3",
+        "AirPods Max 2"
+      ],
+      "publishedAt": "2026-12-12T06:11:07+00:00",
+      "publisher": {
+        "name": "AppleInsider",
+        "domain": "appleinsider.com",
+        "website": "https://appleinsider.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=appleinsider.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=appleinsider.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Consumer Electronics"
+        },
+        {
+          "name": "Retail"
+        },
+        {
+          "name": "Audio"
+        }
+      ]
+    },
+    {
+      "slug": "europe-is-betting-on-homegrown-energy-startups-to-power-its-ai-ambitions",
+      "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
+      "dek": "European startups are raising capital for batteries, storage and synthetic fuels as AI power demand and clean-tech supply risks grow.",
+      "aiSummary": "European startups are securing funding for battery, storage, and synthetic fuel technologies. This investment is driven by increasing power demands from AI and concerns regarding clean-tech supply chains.",
+      "articleUrl": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
+      "category": "Energy",
+      "filterTags": [
+        "AI",
+        "Batteries",
+        "Energy Storage",
+        "Synthetic Fuels",
+        "Clean Tech"
+      ],
+      "publishedAt": "2026-12-12T06:00:01+00:00",
+      "publisher": {
+        "name": "CNBC",
+        "domain": "cnbc.com",
+        "website": "https://www.cnbc.com/technology/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Energy"
+        },
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Startups"
+        }
+      ]
+    },
+    {
+      "slug": "how-to-tell-whether-ai-is-safe",
+      "title": "How to tell whether AI is safe",
+      "dek": "A key problem with testing is that we cannot simulate history in a lab. Just ask the mammoths",
+      "aiSummary": "The article discusses the difficulty of testing AI safety because we cannot replicate historical events in a laboratory setting. It suggests that asking experts, metaphorically referred to as \"mammoths\", might provide insight.",
+      "articleUrl": "https://www.ft.com/content/a237e137-e9b6-44a8-be74-fbe781fbfb52",
+      "category": "AI",
+      "filterTags": [
+        "AI"
+      ],
+      "publishedAt": "2026-12-12T05:00:37+00:00",
+      "publisher": {
+        "name": "Financial Times",
+        "domain": "ft.com",
+        "website": "https://www.ft.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=ft.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=ft.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Safety"
+        }
+      ]
+    },
+    {
+      "slug": "anthropic-s-first-major-investor-says-ai-labs-are-walking-off-the-cliff",
+      "title": "Anthropic’s first major investor says AI labs are ‘walking off the cliff’",
+      "dek": "Jaan Tallinn, billionaire co-founder of Skype and early DeepMind investor, accuses AI companies of putting profits over safety",
+      "aiSummary": "Jaan Tallinn, a billionaire co-founder of Skype and early investor in DeepMind, has criticized AI laboratories for prioritizing financial gains over safety measures. Tallinn, who is also a significant investor in Anthropic, argues that these companies are recklessly proceeding with their development without adequate safeguards.",
+      "articleUrl": "https://www.ft.com/content/d7447077-db41-4790-8a3f-ba792c1fad45?syn-25a6b1a6=1",
+      "category": "AI",
+      "filterTags": [
+        "Anthropic",
+        "DeepMind",
+        "Skype",
+        "Jaan Tallinn",
+        "AI Safety"
+      ],
+      "publishedAt": "2026-12-12T05:00:27+00:00",
+      "publisher": {
+        "name": "Financial Times",
+        "domain": "ft.com",
+        "website": "https://www.ft.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=ft.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=ft.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Investment"
+        },
+        {
+          "name": "Ethics"
+        }
+      ]
+    },
+    {
+      "slug": "ai-now-s-ajeet-singh-advisor-on-health-and-ai-testifies-before-new-york-city-s-committee-on-health",
+      "title": "AI Now’s Ajeet Singh, Advisor on Health and AI, Testifies Before New York City’s Committee on Health",
+      "dek": "On Friday, December 11th, 2026, AI Now’s Ajeet Singh, Advisor on Health and AI, testified before a New York City Council hearing on “The Use of Artificial Intelligence in Public Health and Healthcare.” In his testimony, Dr. Singh discusses the systemic disparities embedded in US ",
+      "aiSummary": "On December 11, 2026, Ajeet Singh, AI Now’s Advisor on Health and AI, testified before a New York City Council hearing titled “The Use of Artificial Intelligence in Public Health and Healthcare.” He highlighted systemic disparities embedded in the U.S. health system.",
+      "articleUrl": "https://ainowinstitute.org/news/announcement/ai-nows-ajeet-singh-advisor-on-health-and-ai-testifies-before-new-york-citys-committee-on-health",
+      "category": "Artificial Intelligence",
+      "filterTags": [
+        "AI Now",
+        "Ajeet Singh",
+        "New York City Council",
+        "Artificial Intelligence"
+      ],
+      "publishedAt": "2026-12-11T18:45:49+00:00",
+      "publisher": {
+        "name": "AI Now Institute",
+        "domain": "ainowinstitute.org",
+        "website": "https://ainowinstitute.org/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=ainowinstitute.org&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=ainowinstitute.org&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Artificial Intelligence"
+        },
+        {
+          "name": "Healthcare"
+        },
+        {
+          "name": "Policy"
+        }
+      ]
+    },
+    {
+      "slug": "giving-defenders-the-advantage-in-the-ai-transition",
+      "title": "Giving defenders the advantage in the AI transition",
+      "dek": "Contents How we got here Where this leads What to do now AI is proving to be an accelerant for attackers and defenders alike. Researchers recently used AI to uncover  PHP2Shell , a vulnerability in the software behind most of the world's websites. Security teams around the globe ",
+      "aiSummary": "AI is accelerating both attacks and defenses. Researchers used AI to discover PHP2Shell, a vulnerability affecting the software behind most websites. Security teams worldwide are responding to this threat.",
+      "articleUrl": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition",
+      "category": "AI",
+      "filterTags": [
+        "AI",
+        "PHP2Shell",
+        "PHP"
+      ],
+      "publishedAt": "2026-12-11T17:23:46+00:00",
+      "publisher": {
+        "name": "Anthropic (unofficial mirror)",
+        "domain": "anthropic.com",
+        "website": "https://claude.com/blog",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=anthropic.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=anthropic.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Cybersecurity"
+        },
+        {
+          "name": "Software Vulnerabilities"
+        }
+      ]
+    },
+    {
+      "slug": "house-panel-warns-us-not-ready-for-ai-enabled-attack",
+      "title": "House Panel Warns US Not Ready for AI-Enabled Attack",
+      "dek": "AI Now’s Senior Fellow Aya Ibrahim testified before theHouse Committee on Homeland Security on managing risks to our economic and national security caused by reckless AI companies. \n The post  House Panel Warns US Not Ready for AI-Enabled Attack  appeared first on  AI Now Institu",
+      "aiSummary": "Aya Ibrahim, a Senior Fellow at AI Now, testified before the House Committee on Homeland Security regarding the management of risks to economic and national security. She highlighted that reckless practices by AI companies have left the US vulnerable to AI-enabled attacks.",
+      "articleUrl": "https://ainowinstitute.org/news/press/house-panel-warns-us-not-ready-for-ai-enabled-attack",
+      "category": "AI",
+      "filterTags": [
+        "AI Now",
+        "House Committee on Homeland Security",
+        "Aya Ibrahim"
+      ],
+      "publishedAt": "2026-12-10T19:52:21+00:00",
+      "publisher": {
+        "name": "AI Now Institute",
+        "domain": "ainowinstitute.org",
+        "website": "https://ainowinstitute.org/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=ainowinstitute.org&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=ainowinstitute.org&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "National Security"
+        },
+        {
+          "name": "Policy"
+        }
+      ]
+    },
+    {
+      "slug": "cyber-experts-democrats-accuse-feds-of-being-asleep-at-the-wheel-on-ai-hacks",
+      "title": "Cyber experts, Democrats accuse feds of being asleep at the wheel on AI hacks",
+      "dek": "At a House Homeland Security Committee hearing, AI Now's Senior Fellow Aya Ibrahim called on Congress to rein in AI companies whose reckless behavior poses serious economic and national security risks. \n The post  Cyber experts, Democrats accuse feds of being asleep at the wheel ",
+      "aiSummary": "During a House Homeland Security Committee hearing, Aya Ibrahim, a senior fellow at AI Now, urged Congress to regulate AI firms whose irresponsible actions threaten economic stability and national security. Democrats and cyber experts criticized the federal government for failing to address AI-driven hacking incidents.",
+      "articleUrl": "https://ainowinstitute.org/news/press/cyber-experts-democrats-accuse-feds-of-being-asleep-at-the-wheel-on-ai-hacks",
+      "category": "AI",
+      "filterTags": [
+        "AI Now",
+        "Aya Ibrahim",
+        "House Homeland Security Committee",
+        "AI"
+      ],
+      "publishedAt": "2026-12-10T19:38:21+00:00",
+      "publisher": {
+        "name": "AI Now Institute",
+        "domain": "ainowinstitute.org",
+        "website": "https://ainowinstitute.org/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=ainowinstitute.org&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=ainowinstitute.org&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Security"
+        },
+        {
+          "name": "Government"
+        }
+      ]
+    }
+  ]
+}
