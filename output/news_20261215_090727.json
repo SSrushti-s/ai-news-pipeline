@@ -1,0 +1,1729 @@
+{
+  "news": [
+    {
+      "slug": "data-is-a-civil-liberties-issue",
+      "title": "Data is a civil liberties issue",
+      "dek": "Ryan is joined by Michael Kranz, director of engineering at the ACLU, for a deep dive on how we can protect our privacy and civil rights in the modern digital age, where the line is between system observability and individual surveillance, and why protecting civil liberties in te",
+      "aiSummary": "Michael Kranz, director of engineering at the ACLU, discusses the challenge of balancing system observability with individual surveillance in the digital age. The conversation explores methods to protect privacy and civil rights while navigating modern technological infrastructure.",
+      "articleUrl": "https://stackoverflow.blog/2026/12/15/data-is-a-civil-liberties-issue/",
+      "category": "Civil Liberties",
+      "filterTags": [
+        "ACLU",
+        "Privacy",
+        "Civil Liberties",
+        "Surveillance",
+        "Observability"
+      ],
+      "publishedAt": "2026-12-15T08:40:00+00:00",
+      "publisher": {
+        "name": "Stack Overflow Blog",
+        "domain": "stackoverflow.blog",
+        "website": "https://stackoverflow.blog",
+        "logoUrl": "https://stackoverflow.blog/apple-touch-icon.png",
+        "faviconUrl": "https://stackoverflow.blog/favicon.ico",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Civil Liberties"
+        },
+        {
+          "name": "Privacy"
+        },
+        {
+          "name": "Technology Policy"
+        }
+      ]
+    },
+    {
+      "slug": "dangerous-ai-incident-could-be-weeks-away-warns-pm",
+      "title": "Dangerous AI incident could be weeks away, warns PM",
+      "dek": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.",
+      "aiSummary": "Andy Burnham issued a warning that a dangerous AI incident could happen within weeks. These comments were made following a meeting with AI executives on the sidelines of the G20 summit in Miami.",
+      "articleUrl": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
+      "category": "AI",
+      "filterTags": [
+        "AI",
+        "G20",
+        "Andy Burnham"
+      ],
+      "publishedAt": "2026-12-15T08:33:30+00:00",
+      "publisher": {
+        "name": "BBC",
+        "domain": "bbc.com",
+        "website": "https://www.bbc.com/news/technology",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=bbc.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=bbc.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Geopolitics"
+        },
+        {
+          "name": "Policy"
+        }
+      ]
+    },
+    {
+      "slug": "ai-taught-robots-to-think-now-they-need-to-learn-to-move",
+      "title": "AI taught robots to think. Now they need to learn to move.",
+      "dek": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s",
+      "aiSummary": "Current robots excel at planning tasks using AI but lack the reliability and speed to execute them effectively. The article argues that semantic understanding, internet data, or video demonstrations are insufficient to solve this execution gap, requiring specific practice on the robot itself for each job.",
+      "articleUrl": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "category": "AI",
+      "filterTags": [
+        "AI",
+        "Robotics",
+        "Execution",
+        "Planning"
+      ],
+      "publishedAt": "2026-12-15T08:24:23+00:00",
+      "publisher": {
+        "name": "MIT Technology Review",
+        "domain": "technologyreview.com",
+        "website": "https://www.technologyreview.com/",
+        "logoUrl": "https://www.technologyreview.com/static/media/favicon.1cfcdb44759a0f93ddf5feb5405dd4cc.ico",
+        "faviconUrl": "https://www.technologyreview.com/static/media/favicon.1cfcdb44759a0f93ddf5feb5405dd4cc.ico",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Robotics"
+        },
+        {
+          "name": "Automation"
+        }
+      ]
+    },
+    {
+      "slug": "nvidia-said-to-give-amazon-buy-now-pay-later-chips-deal",
+      "title": "Nvidia Said to Give Amazon Buy Now, Pay Later Chips Deal",
+      "dek": "Nvidia is giving Amazon up to a year to pay for its AI hardware, according to a report by the Financial Times. The contract gives Amazon 364 days to pay for deliveries of Nvidia’s most advanced graphics processing units, the FT said, citing unnamed people familiar with the terms.",
+      "aiSummary": "According to a Financial Times report, Nvidia has granted Amazon a 364-day payment window for the delivery of its most advanced graphics processing units. This arrangement allows Amazon to defer payment for the AI hardware for nearly a year.",
+      "articleUrl": "https://www.bloomberg.com/news/videos/2026-12-15/nvidia-said-to-give-amazon-buy-now-pay-later-chips-deal-video",
+      "category": "Semiconductors",
+      "filterTags": [
+        "Nvidia",
+        "Amazon",
+        "GPUs",
+        "AI Hardware"
+      ],
+      "publishedAt": "2026-12-15T07:44:53+00:00",
+      "publisher": {
+        "name": "Bloomberg",
+        "domain": "bloomberg.com",
+        "website": "https://www.bloomberg.com/technology",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Semiconductors"
+        },
+        {
+          "name": "Cloud Computing"
+        },
+        {
+          "name": "Corporate Finance"
+        }
+      ]
+    },
+    {
+      "slug": "alibaba-exec-s-firm-was-alleged-nvidia-smuggler-s-client",
+      "title": "Alibaba Exec’s Firm Was Alleged Nvidia Smuggler's Client",
+      "dek": "A Shanghai firm controlled by an Alibaba Group Holding Ltd. executive was a big customer for computing from companies affiliated with Megaspeed founder Alice Huang and Shuwei “Sam” Shao. Previously unreported corporate data and government filings illustrate how Alibaba is connect",
+      "aiSummary": "Corporate data and government filings reveal that a Shanghai firm controlled by an Alibaba Group executive was a significant customer for computing services provided by companies affiliated with Megaspeed founders Alice Huang and Shuwei “Sam” Shao. These records illustrate the business connections between Alibaba and entities involved in the alleged smuggling of Nvidia hardware.",
+      "articleUrl": "https://www.bloomberg.com/news/videos/2026-12-15/alibaba-exec-s-firm-was-alleged-nvidia-smuggler-s-client-video",
+      "category": "Technology",
+      "filterTags": [
+        "Alibaba",
+        "Nvidia",
+        "Megaspeed",
+        "Alice Huang",
+        "Shuwei Shao"
+      ],
+      "publishedAt": "2026-12-15T07:19:53+00:00",
+      "publisher": {
+        "name": "Bloomberg",
+        "domain": "bloomberg.com",
+        "website": "https://www.bloomberg.com/technology",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Technology"
+        },
+        {
+          "name": "Supply Chain"
+        },
+        {
+          "name": "Corporate Governance"
+        }
+      ]
+    },
+    {
+      "slug": "south-korea-takes-on-chatgpt-with-its-own-free-ai-service",
+      "title": "South Korea takes on ChatGPT with its own free AI service",
+      "dek": "Ministers want Modu AI to be ‘a friend . . . and a helper’ in everyday life amid battle to compete with US and China",
+      "aiSummary": "South Korean ministers are promoting Modu AI as a free service intended to serve as a helpful companion in daily life. The initiative is part of a broader effort to compete with artificial intelligence developments in the United States and China.",
+      "articleUrl": "https://www.ft.com/content/afccdd30-4dc7-4f22-91e4-2749d60fc13e?syn-25a6b1a6=1",
+      "category": "AI",
+      "filterTags": [
+        "Modu AI",
+        "ChatGPT",
+        "South Korea"
+      ],
+      "publishedAt": "2026-12-15T07:06:43+00:00",
+      "publisher": {
+        "name": "Financial Times",
+        "domain": "ft.com",
+        "website": "https://www.ft.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=ft.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=ft.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Government Policy"
+        },
+        {
+          "name": "Technology"
+        }
+      ]
+    },
+    {
+      "slug": "ainews-openai-s-skydive-makes-for-10x-26x-faster-realtime-computer-use",
+      "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
+      "dek": "December 14, 2026 — What changes when you and the model can use the same Mac at the same time?",
+      "aiSummary": "OpenAI has introduced Skydive, a feature that enhances Realtime Computer Use performance by 10x to 26x. The update explores the dynamics of simultaneous interaction between a user and an AI model on the same Mac.",
+      "articleUrl": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+      "category": "AI",
+      "filterTags": [
+        "OpenAI",
+        "Skydive",
+        "Realtime Computer Use",
+        "Mac"
+      ],
+      "publishedAt": "2026-12-15T07:03:53+00:00",
+      "publisher": {
+        "name": "Latent Space",
+        "domain": "latent.space",
+        "website": "https://www.latent.space/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=latent.space&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=latent.space&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Productivity"
+        },
+        {
+          "name": "Software"
+        }
+      ]
+    },
+    {
+      "slug": "nvidia-lets-amazon-delay-ai-chip-payments-for-up-to-a-year-ft-reports",
+      "title": "Nvidia Lets Amazon Delay AI Chip Payments for Up to a Year, FT Reports",
+      "dek": "Nvidia Corp. is giving Amazon.com Inc. up to a year to pay for its AI hardware, helping the e-commerce company lower upfront costs, according to a report by the Financial Times.",
+      "aiSummary": "Nvidia has agreed to extend the payment terms for Amazon's AI hardware purchases by up to a year. This arrangement is designed to help Amazon reduce its initial financial outlay for the equipment.",
+      "articleUrl": "https://www.bloomberg.com/news/articles/2026-12-15/nvidia-gives-amazon-up-to-a-year-to-pay-for-ai-chips-ft-says",
+      "category": "AI",
+      "filterTags": [
+        "Nvidia",
+        "Amazon",
+        "AI hardware",
+        "Financial Times"
+      ],
+      "publishedAt": "2026-12-15T06:55:51+00:00",
+      "publisher": {
+        "name": "Bloomberg",
+        "domain": "bloomberg.com",
+        "website": "https://www.bloomberg.com/technology",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Semiconductors"
+        },
+        {
+          "name": "Corporate Finance"
+        }
+      ]
+    },
+    {
+      "slug": "nvidia-shares-erase-all-gains-since-jensen-huang-returned-as-ceo",
+      "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
+      "dek": "Nvidia shares fell 3.1% to $123.62, their lowest close since May 2025, erasing all gains since the company announced Jensen Huang’s return as CEO.",
+      "aiSummary": "Nvidia shares dropped 3.1% to $123.62, marking their lowest closing price since May 2025. This decline wiped out all stock gains accumulated since the company announced Jensen Huang's return as CEO.",
+      "articleUrl": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
+      "category": "Technology",
+      "filterTags": [
+        "Nvidia",
+        "Jensen Huang",
+        "Stock Market"
+      ],
+      "publishedAt": "2026-12-15T05:37:05+00:00",
+      "publisher": {
+        "name": "CNBC",
+        "domain": "cnbc.com",
+        "website": "https://www.cnbc.com/technology/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Technology"
+        },
+        {
+          "name": "Finance"
+        }
+      ]
+    },
+    {
+      "slug": "the-case-of-the-time-travelling-cvs",
+      "title": "The case of the time-travelling CVs",
+      "dek": "We are all trying to market ourselves to a world that keeps shifting beneath our feet",
+      "aiSummary": "The article discusses the challenge of marketing oneself in a rapidly changing world. It highlights how the shifting nature of the environment makes traditional self-promotion strategies difficult to maintain.",
+      "articleUrl": "https://www.ft.com/content/fa2f3a8b-f163-450c-8f5e-8eadc8d00521?syn-25a6b1a6=1",
+      "category": "Career",
+      "filterTags": [
+        "CVs",
+        "Job Market",
+        "Personal Branding"
+      ],
+      "publishedAt": "2026-12-15T05:00:28+00:00",
+      "publisher": {
+        "name": "Financial Times",
+        "domain": "ft.com",
+        "website": "https://www.ft.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=ft.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=ft.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Career"
+        },
+        {
+          "name": "Business"
+        }
+      ]
+    },
+    {
+      "slug": "nvidia-gives-amazon-buy-now-pay-later-deal-on-chips",
+      "title": "Nvidia gives Amazon ‘buy now, pay later’ deal on chips",
+      "dek": "Meta was also given generous payment terms as the semiconductor giant looks to keep its largest customers happy",
+      "aiSummary": "Nvidia has provided Amazon with a buy‑now‑pay‑later arrangement for its chips. Meta also received generous payment terms. The semiconductor giant aims to keep its biggest customers satisfied.",
+      "articleUrl": "https://www.ft.com/content/a825f06a-ebb9-42d8-9cae-433dc71b181d?syn-25a6b1a6=1",
+      "category": "Semiconductors",
+      "filterTags": [
+        "Nvidia",
+        "Amazon",
+        "Meta",
+        "semiconductor"
+      ],
+      "publishedAt": "2026-12-15T05:00:17+00:00",
+      "publisher": {
+        "name": "Financial Times",
+        "domain": "ft.com",
+        "website": "https://www.ft.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=ft.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=ft.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Semiconductors"
+        },
+        {
+          "name": "Business & Finance"
+        },
+        {
+          "name": "Technology"
+        }
+      ]
+    },
+    {
+      "slug": "apple-s-siri-ai-is-now-on-homepod-mini-2",
+      "title": "Apple's Siri AI is now on HomePod mini 2",
+      "dek": "Apple's HomePod Software 27.3 brings Siri AI to the HomePod mini 2.",
+      "aiSummary": "Apple has released HomePod Software 27.3, which introduces Siri AI capabilities to the HomePod mini 2. This update brings the advanced AI features to the compact smart speaker.",
+      "articleUrl": "https://www.engadget.com/2346197/apple-siri-ai-homepod-mini-2/",
+      "category": "Consumer Electronics",
+      "filterTags": [
+        "Apple",
+        "Siri",
+        "HomePod mini 2",
+        "HomePod Software 27.3"
+      ],
+      "publishedAt": "2026-12-15T03:53:29+00:00",
+      "publisher": {
+        "name": "Engadget",
+        "domain": "engadget.com",
+        "website": "https://www.engadget.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=engadget.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=engadget.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Consumer Electronics"
+        },
+        {
+          "name": "AI"
+        }
+      ]
+    },
+    {
+      "slug": "uk-orders-meta-to-open-whatsapp-to-third-party-ai-agents",
+      "title": "UK orders Meta to open WhatsApp to third-party AI agents",
+      "dek": "The UK's competition regulator is investigating whether Meta had broken any law by preventing rival AI agents from accessing WhatsApp.",
+      "aiSummary": "The UK competition regulator is investigating whether Meta violated laws by blocking other AI agents from accessing WhatsApp. The regulator has ordered Meta to open WhatsApp to third‑party AI agents.",
+      "articleUrl": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/",
+      "category": "Regulation",
+      "filterTags": [
+        "Meta",
+        "WhatsApp",
+        "AI agents",
+        "UK competition regulator"
+      ],
+      "publishedAt": "2026-12-15T02:44:35+00:00",
+      "publisher": {
+        "name": "Engadget",
+        "domain": "engadget.com",
+        "website": "https://www.engadget.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=engadget.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=engadget.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Regulation"
+        },
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Social Media"
+        }
+      ]
+    },
+    {
+      "slug": "2-white-house-aides-played-role-in-helping-trump-reassure-nvidia-about-huang",
+      "title": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang",
+      "dek": "Jay Clayton, the director of national intelligence, and Cliff Sims, JD Vance’s national security adviser, spoke with a lawyer who was advising Nvidia’s board, people with knowledge of the conversations said.",
+      "aiSummary": "Jay Clayton, the director of national intelligence, and Cliff Sims, JD Vance’s national security adviser, reportedly spoke with a lawyer who was advising Nvidia’s board. According to sources, the aides discussed reassuring Nvidia about its CEO, Jensen Huang. The conversations were said to have taken place in the context of Trump’s efforts to address concerns about Huang.",
+      "articleUrl": "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html",
+      "category": "Politics",
+      "filterTags": [
+        "Nvidia",
+        "Jensen Huang",
+        "Jay Clayton",
+        "Cliff Sims",
+        "JD Vance"
+      ],
+      "publishedAt": "2026-12-15T02:29:27+00:00",
+      "publisher": {
+        "name": "The New York Times",
+        "domain": "nytimes.com",
+        "website": "https://www.nytimes.com/section/technology",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Politics"
+        },
+        {
+          "name": "National Security"
+        },
+        {
+          "name": "Corporate Governance"
+        }
+      ]
+    },
+    {
+      "slug": "a-new-mac-remote-desktop-client-called-maclink-is-built-with-iphone-duo-in-mind",
+      "title": "A new Mac remote desktop client called MacLink is built with iPhone Duo in mind",
+      "dek": "Turn your iPhone Duo into a tiny MacBook without needing an account. Folded, the top half shows your Mac while the bottom half becomes a trackpad with a Touch Bar. It is available on the App Store. https://apps.apple.com/us/app/maclink-remote-display/id6790478207   Continue Readi",
+      "aiSummary": "MacLink is a new remote desktop client designed specifically for the iPhone Duo, allowing users to turn the device into a compact MacBook-like workstation without requiring an account. When folded, the top half of the device displays the Mac screen while the bottom half functions as a trackpad with a Touch Bar. The application is currently available for download on the App Store.",
+      "articleUrl": "https://appleinsider.com/articles/26/12/15/a-new-mac-remote-desktop-client-called-maclink-is-built-with-iphone-duo-in-mind?utm_source=rss",
+      "category": "Consumer Electronics",
+      "filterTags": [
+        "MacLink",
+        "iPhone Duo",
+        "Remote Desktop",
+        "App Store",
+        "Touch Bar"
+      ],
+      "publishedAt": "2026-12-15T01:31:20+00:00",
+      "publisher": {
+        "name": "AppleInsider",
+        "domain": "appleinsider.com",
+        "website": "https://appleinsider.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=appleinsider.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=appleinsider.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Consumer Electronics"
+        },
+        {
+          "name": "Productivity"
+        },
+        {
+          "name": "Mobile Computing"
+        }
+      ]
+    },
+    {
+      "slug": "here-s-how-you-can-adjust-the-intensity-of-your-apple-watch-s-vibrations",
+      "title": "Here's how you can adjust the intensity of your Apple Watch's vibrations",
+      "dek": "The Apple Watch includes a Taptic Engine that vibrates when you receive a notification. Some feel these might be too gentle while others say it's the opposite.",
+      "aiSummary": "The article explains how to adjust the vibration intensity on the Apple Watch. It notes that the Taptic Engine provides notifications, and users have mixed opinions about the strength, with some finding it too weak and others too strong.",
+      "articleUrl": "https://www.engadget.com/2339671/how-to-adjust-vibration-intensity-on-apple-watch/",
+      "category": "Wearables",
+      "filterTags": [
+        "Apple Watch",
+        "Taptic Engine"
+      ],
+      "publishedAt": "2026-12-15T01:30:00+00:00",
+      "publisher": {
+        "name": "Engadget",
+        "domain": "engadget.com",
+        "website": "https://www.engadget.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=engadget.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=engadget.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Wearables"
+        },
+        {
+          "name": "Hardware"
+        },
+        {
+          "name": "User Experience"
+        }
+      ]
+    },
+    {
+      "slug": "repeat-requests-for-information-on-apple-s-white-house-ballroom-donations-continue",
+      "title": "Repeat requests for information on Apple's White House ballroom donations continue",
+      "dek": "Democratic Senator Richard Blumenthal has submitted a third letter to 26 tech companies that donated to President Trump's controversial ballroom project, Apple included. Renderings of the ballroom project. Image source: Whitehouse.gov Apple was one of many companies that donated ",
+      "aiSummary": "Senator Richard Blumenthal has sent a third letter to 26 tech companies, including Apple, requesting information about their contributions to President Trump's White House ballroom project. The request follows earlier letters and seeks details on the donations. Apple was among the companies that donated to the project.",
+      "articleUrl": "https://appleinsider.com/articles/26/12/15/repeat-requests-for-information-on-apples-white-house-ballroom-donations-continue?utm_source=rss",
+      "category": "Politics",
+      "filterTags": [
+        "Apple",
+        "White House",
+        "President Trump"
+      ],
+      "publishedAt": "2026-12-15T01:25:30+00:00",
+      "publisher": {
+        "name": "AppleInsider",
+        "domain": "appleinsider.com",
+        "website": "https://appleinsider.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=appleinsider.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=appleinsider.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Politics"
+        },
+        {
+          "name": "Technology"
+        },
+        {
+          "name": "Government"
+        }
+      ]
+    },
+    {
+      "slug": "clevetura-s-review-a-fiddly-touch-sensitive-keyboard-that-s-great-when-it-works",
+      "title": "Clevetura S review: A fiddly touch-sensitive keyboard that's great when it works",
+      "dek": "You'd think the Clevetura S would be the perfect portable keyboard for an  iPad , but the experience is awkward enough that you'll immediately miss having a dedicated trackpad. Clevetura S review I've reviewed  a lot of mechanical keyboards  for  AppleInsider , but occasionally s",
+      "aiSummary": "The Clevetura S is a portable touch-sensitive keyboard designed for iPad that offers an awkward user experience. Reviewers note that the lack of a dedicated trackpad makes the device feel incomplete, despite its potential as a portable input solution.",
+      "articleUrl": "https://appleinsider.com/articles/26/12/15/clevetura-s-review-a-fiddly-touch-sensitive-keyboard-thats-great-when-it-works?utm_source=rss",
+      "category": "Hardware",
+      "filterTags": [
+        "Clevetura S",
+        "iPad",
+        "Apple",
+        "touch-sensitive keyboard"
+      ],
+      "publishedAt": "2026-12-15T01:05:13+00:00",
+      "publisher": {
+        "name": "AppleInsider",
+        "domain": "appleinsider.com",
+        "website": "https://appleinsider.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=appleinsider.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=appleinsider.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Hardware"
+        },
+        {
+          "name": "Accessories"
+        }
+      ]
+    },
+    {
+      "slug": "oracle-thumbs-its-nose-at-ai-bears-says-it-s-fully-funded-through-2030-for-its-ai-build-out",
+      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+      "dek": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+      "aiSummary": "Oracle claims it is fully funded through 2030 for its AI build‑out. However, its remaining performance obligations show a gap between capital expenditures and revenue.",
+      "articleUrl": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "category": "Artificial Intelligence",
+      "filterTags": [
+        "Oracle",
+        "AI"
+      ],
+      "publishedAt": "2026-12-15T00:46:47+00:00",
+      "publisher": {
+        "name": "TechCrunch",
+        "domain": "techcrunch.com",
+        "website": "https://techcrunch.com/",
+        "logoUrl": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
+        "faviconUrl": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=32",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Artificial Intelligence"
+        },
+        {
+          "name": "Enterprise Software"
+        },
+        {
+          "name": "Finance"
+        }
+      ]
+    },
+    {
+      "slug": "cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first",
+      "title": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
+      "dek": "The internet may get a lot scarier before it gets safer, according to Cloudflare CEO Matthew Prince.",
+      "aiSummary": "Cloudflare CEO Matthew Prince believes that artificial intelligence will ultimately make the internet safer, but he warns that the transition could bring significant disruptions. He suggests that the period of change may be unsettling before the benefits are realized.",
+      "articleUrl": "https://www.cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html",
+      "category": "AI",
+      "filterTags": [
+        "Cloudflare",
+        "AI"
+      ],
+      "publishedAt": "2026-12-15T00:30:14+00:00",
+      "publisher": {
+        "name": "CNBC",
+        "domain": "cnbc.com",
+        "website": "https://www.cnbc.com/technology/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Security"
+        },
+        {
+          "name": "Technology"
+        }
+      ]
+    },
+    {
+      "slug": "best-inference-platforms-for-kimi-k3-1-pro-and-deepseek-v4-1-flash-december-2026",
+      "title": "Best Inference Platforms for Kimi K3.1 Pro and DeepSeek V4.1 Flash (December 2026)",
+      "dek": "Kimi K3.1 Pro and DeepSeek V4.1 Flash now run on 30+ inference hosts. We compare price, throughput, latency and agent-task error rates, plus hardware needs and licenses, to find the best provider for each workload. \n The post  Best Inference Platforms for Kimi K3.1 Pro and DeepSe",
+      "aiSummary": "Kimi K3.1 Pro and DeepSeek V4.1 Flash are currently available on over 30 inference hosts. The article compares these providers based on price, throughput, latency, and agent-task error rates to identify the best option for specific workloads.",
+      "articleUrl": "https://www.marktechpost.com/2026/12/14/best-inference-platforms-kimi-k3-1-pro-deepseek-v4-1-flash/",
+      "category": "AI",
+      "filterTags": [
+        "Kimi K3.1 Pro",
+        "DeepSeek V4.1 Flash",
+        "Inference Platforms"
+      ],
+      "publishedAt": "2026-12-15T00:10:03+00:00",
+      "publisher": {
+        "name": "MarkTechPost",
+        "domain": "marktechpost.com",
+        "website": "https://www.marktechpost.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=marktechpost.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=marktechpost.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Cloud Infrastructure"
+        }
+      ]
+    },
+    {
+      "slug": "will-the-nvidia-scandal-help-rival-chip-makers",
+      "title": "Will the Nvidia scandal help rival chip makers?",
+      "dek": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
+      "aiSummary": "Nvidia's CEO has been involved in a scandal, raising questions about whether competitors can capture some of its market share. The incident may create opportunities for rival chip makers to expand their presence.",
+      "articleUrl": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+      "category": "Semiconductors",
+      "filterTags": [
+        "Nvidia",
+        "chip makers"
+      ],
+      "publishedAt": "2026-12-15T00:03:13+00:00",
+      "publisher": {
+        "name": "BBC",
+        "domain": "bbc.com",
+        "website": "https://www.bbc.com/news/technology",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=bbc.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=bbc.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Semiconductors"
+        },
+        {
+          "name": "Business"
+        }
+      ]
+    },
+    {
+      "slug": "two-channel-robust-kalman-temporal-difference-learning-under-drift-and-contamination",
+      "title": "Two-Channel Robust Kalman Temporal-Difference Learning under Drift and Contamination",
+      "dek": "Online policy evaluation from streaming data is a central component of reinforcement learning, and the temporal-difference (TD) innovation is widely used as an update signal. This paper formulates an attribution problem within this setting: a large TD innovation may reflect rewar",
+      "aiSummary": "The paper tackles online policy evaluation from streaming data, focusing on the temporal‑difference (TD) innovation used as an update signal. It identifies an attribution problem where large TD innovations may indicate reward changes rather than learning progress. To address this, the authors propose a robust Kalman TD learning approach that employs two channels to handle drift and contamination in the data.",
+      "articleUrl": "http://jmlr.org/papers/v27/26-2195.html",
+      "category": "Machine Learning",
+      "filterTags": [
+        "Kalman filter",
+        "Temporal-Difference learning",
+        "Reinforcement learning",
+        "Online policy evaluation",
+        "Drift",
+        "Contamination"
+      ],
+      "publishedAt": "2026-12-15T00:00:00+00:00",
+      "publisher": {
+        "name": "Journal of Machine Learning Research",
+        "domain": "jmlr.org",
+        "website": "https://www.jmlr.org/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=jmlr.org&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=jmlr.org&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Machine Learning"
+        },
+        {
+          "name": "Reinforcement Learning"
+        },
+        {
+          "name": "Algorithms"
+        }
+      ]
+    },
+    {
+      "slug": "when-pinns-go-wrong-pseudo-time-stepping-against-spurious-solutions",
+      "title": "When PINNs Go Wrong: Pseudo-Time Stepping Against Spurious Solutions",
+      "dek": "Physics-informed neural networks (PINNs) provide a promising machine learning framework for solving partial differential equations, but their training often breaks down on challenging problems, sometimes converging to physically incorrect solutions despite achieving small residua",
+      "aiSummary": "Physics-informed neural networks (PINNs) often fail to solve complex partial differential equations, sometimes converging to physically incorrect solutions even when residuals are low. The article introduces a pseudo-time stepping technique designed to mitigate these spurious solutions and improve training reliability.",
+      "articleUrl": "http://jmlr.org/papers/v27/26-1486.html",
+      "category": "AI",
+      "filterTags": [
+        "PINNs",
+        "Partial Differential Equations",
+        "Machine Learning",
+        "Pseudo-Time Stepping"
+      ],
+      "publishedAt": "2026-12-15T00:00:00+00:00",
+      "publisher": {
+        "name": "Journal of Machine Learning Research",
+        "domain": "jmlr.org",
+        "website": "https://www.jmlr.org/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=jmlr.org&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=jmlr.org&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Scientific Computing"
+        }
+      ]
+    },
+    {
+      "slug": "a-bias-correction-decentralized-stochastic-gradient-algorithm-with-momentum-acceleration",
+      "title": "A Bias-Correction Decentralized Stochastic Gradient Algorithm with Momentum Acceleration",
+      "dek": "Decentralized stochastic optimization algorithms can process large-scale data sets in parallel. Unlike centralized stochastic gradient descent (CSGD), the convergence behavior of decentralized algorithms is influenced by the network sparsity, which amplifies the impact of stochas",
+      "aiSummary": "Decentralized stochastic optimization algorithms efficiently handle large-scale data in parallel, though their convergence behavior depends heavily on network sparsity. This sparsity can amplify the impact of stochastic processes, an issue addressed by this bias-correction algorithm featuring momentum acceleration.",
+      "articleUrl": "http://jmlr.org/papers/v27/26-0243.html",
+      "category": "AI",
+      "filterTags": [
+        "stochastic gradient descent",
+        "decentralized optimization"
+      ],
+      "publishedAt": "2026-12-15T00:00:00+00:00",
+      "publisher": {
+        "name": "Journal of Machine Learning Research",
+        "domain": "jmlr.org",
+        "website": "https://www.jmlr.org/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=jmlr.org&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=jmlr.org&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Algorithms"
+        },
+        {
+          "name": "Data Science"
+        }
+      ]
+    },
+    {
+      "slug": "refactoring-tables-in-datasette-with-extract-columns-datasette-advent-day-14",
+      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+      "dek": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14) \nToday's demo is a feature that I just landed but have not yet released in an alpha - \"extract columns\" ( PR here ), which adds a UI to Datasette for refactoring a denormalized table by extracting on",
+      "aiSummary": "The article introduces a new, unreleased feature for Datasette called 'extract columns,' which provides a user interface for refactoring denormalized tables. This functionality allows users to extract specific data into separate tables, improving database structure.",
+      "articleUrl": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+      "category": "Data Management",
+      "filterTags": [
+        "Datasette",
+        "SQL",
+        "Refactoring",
+        "Database"
+      ],
+      "publishedAt": "2026-12-14T23:52:55+00:00",
+      "publisher": {
+        "name": "Simon Willison",
+        "domain": "simonwillison.net",
+        "website": "https://simonwillison.net",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=simonwillison.net&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=simonwillison.net&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Data Management"
+        },
+        {
+          "name": "Open Source"
+        }
+      ]
+    },
+    {
+      "slug": "oracle-beats-on-earnings-and-guidance-as-cloud-revenue-jumps-80",
+      "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+      "dek": "Oracle headed into its quarterly earnings report with a challenging backdrop as capital costs are rising.",
+      "aiSummary": "Oracle is preparing to release its quarterly earnings report. The company faces a challenging backdrop due to rising capital costs. Investors will be watching how these costs affect the company's performance.",
+      "articleUrl": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+      "category": "Finance",
+      "filterTags": [
+        "Oracle",
+        "capital costs"
+      ],
+      "publishedAt": "2026-12-14T23:51:05+00:00",
+      "publisher": {
+        "name": "CNBC",
+        "domain": "cnbc.com",
+        "website": "https://www.cnbc.com/technology/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Finance"
+        },
+        {
+          "name": "Enterprise Software"
+        },
+        {
+          "name": "Cloud Computing"
+        }
+      ]
+    },
+    {
+      "slug": "multi-model-serving-routing-and-adapters",
+      "title": "Multi-Model Serving, Routing, and Adapters",
+      "dek": "Overview This post is divided into six parts; they are: • What a Route Selects • A vLLM Router • Choosing Routes from Measurements • Cascades and Fallbacks • LoRA Memory and Batching • Loading, Placement, and Expert Routing What a Route Selects A route identifies a model checkpoi",
+      "aiSummary": "The article outlines a six-part guide to multi-model serving, covering route selection, vLLM routers, and measurement-based routing. It also discusses cascades, fallbacks, LoRA memory management, and expert routing strategies.",
+      "articleUrl": "https://machinelearningmastery.com/multi-model-serving-routing-and-adapters/",
+      "category": "AI Infrastructure",
+      "filterTags": [
+        "vLLM",
+        "LoRA",
+        "Multi-Model Serving",
+        "Routing"
+      ],
+      "publishedAt": "2026-12-14T23:07:03+00:00",
+      "publisher": {
+        "name": "Jason Brownlee",
+        "domain": "machinelearningmastery.com",
+        "website": "https://machinelearningmastery.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=machinelearningmastery.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=machinelearningmastery.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI Infrastructure"
+        },
+        {
+          "name": "Machine Learning"
+        }
+      ]
+    },
+    {
+      "slug": "quoting-sarah-drasner",
+      "title": "Quoting Sarah Drasner",
+      "dek": "AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] \n You don't need a Google-sized platform team to care anymore. If you're building plu",
+      "aiSummary": "AI has reduced the toolchain and FFI/binding friction that previously kept teams from targeting WebAssembly, while also creating a strong demand for fast, portable sandboxes. It means developers no longer need a large platform team to manage these concerns. Building plugins can now take advantage of this shift.",
+      "articleUrl": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+      "category": "AI",
+      "filterTags": [
+        "AI",
+        "WebAssembly",
+        "FFI",
+        "sandboxes",
+        "platform team",
+        "plugin"
+      ],
+      "publishedAt": "2026-12-14T23:01:10+00:00",
+      "publisher": {
+        "name": "Simon Willison",
+        "domain": "simonwillison.net",
+        "website": "https://simonwillison.net",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=simonwillison.net&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=simonwillison.net&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Software Development"
+        },
+        {
+          "name": "Web Development"
+        }
+      ]
+    },
+    {
+      "slug": "sqlite-utils-4-4",
+      "title": "sqlite-utils 4.4",
+      "dek": "Release:   sqlite-utils 4.4 \n \n table.transform()  and  table.extract()  now accept a  before_swap=  callback. You can use this to  inspect or modify the replacement table  after the rows have been copied but before it takes the place of the original. ( #1064 ) \n \n That feature w",
+      "aiSummary": "The sqlite-utils 4.4 release introduces a before_swap= callback parameter to the table.transform() and table.extract() methods. This feature allows users to inspect or modify the replacement table after rows are copied but before it replaces the original table.",
+      "articleUrl": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+      "category": "Open Source",
+      "filterTags": [
+        "sqlite-utils",
+        "Python",
+        "table.transform",
+        "table.extract"
+      ],
+      "publishedAt": "2026-12-14T22:41:58+00:00",
+      "publisher": {
+        "name": "Simon Willison",
+        "domain": "simonwillison.net",
+        "website": "https://simonwillison.net",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=simonwillison.net&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=simonwillison.net&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Open Source"
+        },
+        {
+          "name": "Database"
+        }
+      ]
+    },
+    {
+      "slug": "programmatic-inference-compiling-requests-into-self-verifying-programs",
+      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "dek": "Turning requests into programs that can check themselves for correctness.",
+      "aiSummary": "No article content provided.",
+      "articleUrl": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "category": "Artificial Intelligence",
+      "filterTags": [
+        "Programmatic Inference",
+        "Self-Verifying Programs",
+        "Compilation"
+      ],
+      "publishedAt": "2026-12-14T21:49:44+00:00",
+      "publisher": {
+        "name": "Hugging Face",
+        "domain": "huggingface.co",
+        "website": "https://huggingface.co/",
+        "logoUrl": "https://huggingface.co/front/thumbnails/v2-2.png",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=huggingface.co&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Artificial Intelligence"
+        },
+        {
+          "name": "Software Engineering"
+        }
+      ]
+    },
+    {
+      "slug": "apple-just-delayed-siri-recap-and-live-rewind-release-to-address-feedback",
+      "title": "Apple just delayed Siri Recap and Live Rewind release to ‘address feedback’",
+      "dek": "Apple’s controversial always-listening AI features won’t make it out this year after all.",
+      "aiSummary": "Apple has delayed the release of its Siri Recap and Live Rewind features, which are described as controversial always-listening AI capabilities. The company stated that the delay is necessary to address feedback, meaning these features will not be released this year.",
+      "articleUrl": "https://www.zdnet.com/innovation/apple-siri-recap-live-recall-release-delayed/",
+      "category": "AI",
+      "filterTags": [
+        "Apple",
+        "Siri",
+        "AI"
+      ],
+      "publishedAt": "2026-12-14T21:43:22+00:00",
+      "publisher": {
+        "name": "ZDNet",
+        "domain": "zdnet.com",
+        "website": "https://www.zdnet.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=zdnet.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=zdnet.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Consumer Electronics"
+        }
+      ]
+    },
+    {
+      "slug": "perplexity-raises-at-35b-valuation-with-participation-from-nvidia",
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "dek": "Perplexity's pivot to enterprise AI is working.",
+      "aiSummary": "Perplexity has raised a new round that values the company at $35 billion, with Nvidia among the investors. The funding supports the company’s shift toward enterprise AI solutions, which the firm says is proving successful.",
+      "articleUrl": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "category": "Artificial Intelligence",
+      "filterTags": [
+        "Perplexity",
+        "Nvidia",
+        "Enterprise AI"
+      ],
+      "publishedAt": "2026-12-14T20:41:52+00:00",
+      "publisher": {
+        "name": "TechCrunch",
+        "domain": "techcrunch.com",
+        "website": "https://techcrunch.com/",
+        "logoUrl": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
+        "faviconUrl": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=32",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Artificial Intelligence"
+        },
+        {
+          "name": "Enterprise Technology"
+        }
+      ]
+    },
+    {
+      "slug": "from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale",
+      "title": "From pilot to production: What it takes to deploy AWS Quick at enterprise scale",
+      "dek": "After a successful AWS Quick pilot, taking it to production is a different challenge: more people, more data, and higher expectations for security and real results. This post organizes the lessons into four dimensions you revisit for every new team or use case: Govern, Integrate,",
+      "aiSummary": "Transitioning AWS Quick from a pilot to production involves addressing increased complexity in user base, data volume, and security requirements. The article outlines a framework of four dimensions, including governance and integration, that must be revisited for each new team or use case to ensure successful deployment.",
+      "articleUrl": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale/",
+      "category": "Cloud Computing",
+      "filterTags": [
+        "AWS Quick",
+        "Enterprise",
+        "Production Deployment",
+        "Governance",
+        "Integration"
+      ],
+      "publishedAt": "2026-12-14T20:02:11+00:00",
+      "publisher": {
+        "name": "Amazon Web Services",
+        "domain": "aws.amazon.com",
+        "website": "https://aws.amazon.com/",
+        "logoUrl": "https://a0.awsstatic.com/libra-css/images/site/touch-icon-iphone-114-smile.png",
+        "faviconUrl": "https://a0.awsstatic.com/libra-css/images/site/fav/favicon.ico",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Cloud Computing"
+        },
+        {
+          "name": "Enterprise IT"
+        },
+        {
+          "name": "AI"
+        }
+      ]
+    },
+    {
+      "slug": "openai-and-norad-bring-more-holiday-magic-to-norad-tracks-santa",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "dek": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "aiSummary": "OpenAI and NORAD have introduced three new holiday activities in the Holiday Workshop. Participants can dress up as elves, design their own toys, or create a personalized version of a classic holiday story.",
+      "articleUrl": "https://openai.com/index/norad-tracks-santa-2026",
+      "category": "Entertainment",
+      "filterTags": [
+        "OpenAI",
+        "NORAD"
+      ],
+      "publishedAt": "2026-12-14T20:00:00+00:00",
+      "publisher": {
+        "name": "OpenAI",
+        "domain": "openai.com",
+        "website": "https://openai.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=openai.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=openai.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Entertainment"
+        },
+        {
+          "name": "Education"
+        },
+        {
+          "name": "Technology"
+        }
+      ]
+    },
+    {
+      "slug": "openai-s-skydive-offers-high-speed-voice-controlled-computer-use",
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "dek": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+      "aiSummary": "OpenAI has introduced Skydive, a feature that enables users to control their computers by speaking directly to the company's AI models. The system is designed to facilitate high-speed, voice-driven interaction with computer functions.",
+      "articleUrl": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "category": "AI",
+      "filterTags": [
+        "OpenAI",
+        "Skydive",
+        "Voice Control",
+        "Computer Use"
+      ],
+      "publishedAt": "2026-12-14T19:38:11+00:00",
+      "publisher": {
+        "name": "TechCrunch",
+        "domain": "techcrunch.com",
+        "website": "https://techcrunch.com/",
+        "logoUrl": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
+        "faviconUrl": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=32",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Productivity"
+        },
+        {
+          "name": "Human-Computer Interaction"
+        }
+      ]
+    },
+    {
+      "slug": "import-your-old-s-note-and-memo-files-to-samsung-notes-while-you-still-can-here-s-how",
+      "title": "Import your old S Note and Memo files to Samsung Notes while you still can – here’s how",
+      "dek": "Samsung is ending support for converting old files into Samsung Notes. Here’s how to transfer your files in minutes.",
+      "aiSummary": "Samsung will no longer support converting old S Note and Memo files into Samsung Notes. The article explains a quick method to transfer those files before the support ends.",
+      "articleUrl": "https://www.zdnet.com/tech/how-to-import-s-note-memo-scrapbook-files-to-samsung-notes/",
+      "category": "Mobile",
+      "filterTags": [
+        "Samsung",
+        "S Note",
+        "Memo",
+        "Samsung Notes"
+      ],
+      "publishedAt": "2026-12-14T19:05:23+00:00",
+      "publisher": {
+        "name": "ZDNet",
+        "domain": "zdnet.com",
+        "website": "https://www.zdnet.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=zdnet.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=zdnet.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Mobile"
+        },
+        {
+          "name": "Software"
+        },
+        {
+          "name": "Productivity"
+        }
+      ]
+    },
+    {
+      "slug": "identical-correlation-matrices-hid-a-32-6-point-mlp-accuracy-gap",
+      "title": "Identical Correlation Matrices Hid a 32.6-Point MLP Accuracy Gap",
+      "dek": "Gaussian, XOR-like, Rings, Clusters, and Heavy-tailed data shared one Pearson matrix, yet an MLP hit 66.33% on Gaussian and 98.96% on XOR-like. \n The post  Identical Correlation Matrices Hid a 32.6-Point MLP Accuracy Gap  appeared first on  Towards Data Science .",
+      "aiSummary": "Gaussian, XOR-like, Rings, Clusters, and Heavy-tailed datasets shared an identical Pearson correlation matrix, yet a Multi-Layer Perceptron (MLP) achieved vastly different accuracy scores on them. Specifically, the model reached 66.33% accuracy on Gaussian data compared to 98.96% on XOR-like data, revealing a 32.6-point gap hidden by the shared statistical metric.",
+      "articleUrl": "https://towardsdatascience.com/identical-correlation-matrices-hid-a-326-point-mlp-accuracy-gap/",
+      "category": "Machine Learning",
+      "filterTags": [
+        "MLP",
+        "Pearson Correlation",
+        "Gaussian",
+        "XOR",
+        "Towards Data Science"
+      ],
+      "publishedAt": "2026-12-14T19:00:13+00:00",
+      "publisher": {
+        "name": "Medium",
+        "domain": "towardsdatascience.com",
+        "website": "https://towardsdatascience.com/",
+        "logoUrl": "https://towardsdatascience.com/apple-touch-icon.png",
+        "faviconUrl": "https://towardsdatascience.com/favicon.ico",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Machine Learning"
+        },
+        {
+          "name": "Data Science"
+        },
+        {
+          "name": "Statistics"
+        }
+      ]
+    },
+    {
+      "slug": "openai-claims-chatgpt-will-use-your-computer-faster-than-you-can-with-skydive",
+      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "dek": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, a",
+      "aiSummary": "OpenAI is updating the macOS desktop app for ChatGPT with a feature called Skydive. Powered by the new GPT-6.1 Terra model, this interface is designed to control a user's computer to complete tasks significantly faster than a human.",
+      "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "category": "AI",
+      "filterTags": [
+        "OpenAI",
+        "ChatGPT",
+        "macOS",
+        "Skydive",
+        "GPT-6.1 Terra"
+      ],
+      "publishedAt": "2026-12-14T19:00:00+00:00",
+      "publisher": {
+        "name": "The Verge",
+        "domain": "theverge.com",
+        "website": "https://www.theverge.com/",
+        "logoUrl": "https://www.theverge.com/static-assets/icons/apple-touch-icon.png",
+        "faviconUrl": "https://www.theverge.com/static-assets/icons/favicon.ico",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Software"
+        }
+      ]
+    },
+    {
+      "slug": "after-its-most-expensive-macbook-ever-apple-s-2027-lineup-will-be-more-affordable",
+      "title": "After its most expensive MacBook ever, Apple’s 2027 lineup will be more affordable",
+      "dek": "With budget-friendly devices coming at the top of the year and novel, premium devices unveiled later, 2027 could be a hallmark year for Apple product launches.",
+      "aiSummary": "Apple's 2027 product lineup is expected to feature more affordable devices compared to its recent high-end offerings. The company plans to launch budget-friendly models early in the year, followed by novel premium devices later in the year.",
+      "articleUrl": "https://www.zdnet.com/tech/apple-2027-lineup-budget-devices-report/",
+      "category": "Consumer Electronics",
+      "filterTags": [
+        "Apple",
+        "MacBook"
+      ],
+      "publishedAt": "2026-12-14T18:56:49+00:00",
+      "publisher": {
+        "name": "ZDNet",
+        "domain": "zdnet.com",
+        "website": "https://www.zdnet.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=zdnet.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=zdnet.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Consumer Electronics"
+        },
+        {
+          "name": "Hardware"
+        }
+      ]
+    },
+    {
+      "slug": "re-invent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands",
+      "title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
+      "dek": "At re:Invent 2026, agents were at the center of the conversation. Learn how new launches across Amazon Bedrock, Amazon Bedrock AgentCore and Strands Agents help you control AI costs, govern agent fleets, let agents act in your business systems, and choose where to build and run a",
+      "aiSummary": "At re:Invent 2026, Amazon showcased new releases for Bedrock, Bedrock AgentCore, and Strands Agents that aim to help users control AI costs and govern agent fleets. These tools also allow agents to interact with business systems and give users flexibility in choosing where to build and run them.",
+      "articleUrl": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/",
+      "category": "Artificial Intelligence",
+      "filterTags": [
+        "Amazon Bedrock",
+        "Amazon Bedrock AgentCore",
+        "Strands Agents"
+      ],
+      "publishedAt": "2026-12-14T18:44:07+00:00",
+      "publisher": {
+        "name": "Amazon Web Services",
+        "domain": "aws.amazon.com",
+        "website": "https://aws.amazon.com/",
+        "logoUrl": "https://a0.awsstatic.com/libra-css/images/site/touch-icon-iphone-114-smile.png",
+        "faviconUrl": "https://a0.awsstatic.com/libra-css/images/site/fav/favicon.ico",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Artificial Intelligence"
+        },
+        {
+          "name": "Cloud Computing"
+        },
+        {
+          "name": "Enterprise Automation"
+        }
+      ]
+    },
+    {
+      "slug": "apple-s-ios-27-3-update-expands-siri-ai",
+      "title": "Apple’s iOS 27.3 update expands Siri AI",
+      "dek": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with",
+      "aiSummary": "Apple has released iOS 27.3, which introduces expanded capabilities for Siri AI. The update also includes improvements to the Safari, Health, and Apple TV apps on iPhones, continuing the software enhancements that began with the Siri AI overhaul in iOS 27.",
+      "articleUrl": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+      "category": "Mobile",
+      "filterTags": [
+        "Apple",
+        "iOS 27.3",
+        "Siri AI",
+        "Safari",
+        "Health",
+        "Apple TV"
+      ],
+      "publishedAt": "2026-12-14T18:32:19+00:00",
+      "publisher": {
+        "name": "The Verge",
+        "domain": "theverge.com",
+        "website": "https://www.theverge.com/",
+        "logoUrl": "https://www.theverge.com/static-assets/icons/apple-touch-icon.png",
+        "faviconUrl": "https://www.theverge.com/static-assets/icons/favicon.ico",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Mobile"
+        },
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Consumer Electronics"
+        }
+      ]
+    },
+    {
+      "slug": "deepseek-v4-1-flash-1214-adds-computer-use-and-parallel-tool-calls",
+      "title": "DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls",
+      "dek": "DeepSeek-V4.1-Flash-1214 is an MIT-licensed update to V4.1-Flash that adds desktop computer use and parallel tool calls. It scores 61.1 on Terminal-Bench 4.1, up from 39.2, at unchanged API prices. \n The post  DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls  ap",
+      "aiSummary": "DeepSeek released an MIT‑licensed update, V4.1‑Flash‑1214, that adds desktop computer use and parallel tool calls. The new model achieves a score of 61.1 on Terminal‑Bench 4.1, up from 39.2, while keeping API prices the same.",
+      "articleUrl": "https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/",
+      "category": "AI",
+      "filterTags": [
+        "DeepSeek",
+        "MIT license",
+        "Terminal-Bench",
+        "API"
+      ],
+      "publishedAt": "2026-12-14T18:23:33+00:00",
+      "publisher": {
+        "name": "MarkTechPost",
+        "domain": "marktechpost.com",
+        "website": "https://www.marktechpost.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=marktechpost.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=marktechpost.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Open Source"
+        },
+        {
+          "name": "Benchmarking"
+        }
+      ]
+    },
+    {
+      "slug": "apple-is-delaying-siri-recap-and-live-rewind",
+      "title": "Apple is delaying Siri Recap and Live Rewind",
+      "dek": "Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback fro",
+      "aiSummary": "Apple has decided to delay the public rollout of the Siri Recap and Live Rewind features for the Apple Watch Series 12 and Ultra 4. The company stated that the postponement will allow more time to refine the capabilities and incorporate user feedback.",
+      "articleUrl": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+      "category": "Hardware",
+      "filterTags": [
+        "Apple",
+        "Siri Recap",
+        "Live Rewind",
+        "Apple Watch"
+      ],
+      "publishedAt": "2026-12-14T18:16:12+00:00",
+      "publisher": {
+        "name": "The Verge",
+        "domain": "theverge.com",
+        "website": "https://www.theverge.com/",
+        "logoUrl": "https://www.theverge.com/static-assets/icons/apple-touch-icon.png",
+        "faviconUrl": "https://www.theverge.com/static-assets/icons/favicon.ico",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Hardware"
+        },
+        {
+          "name": "Wearables"
+        },
+        {
+          "name": "Consumer Tech"
+        }
+      ]
+    },
+    {
+      "slug": "the-ai-clone-economy",
+      "title": "The AI clone economy",
+      "dek": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), ",
+      "aiSummary": "The article discusses the emerging 'AI clone economy' through the experience of Brian Michel, a semi-retired nephrologist. It highlights the unsettling nature of interacting with AI replicas, as illustrated by a phone call he received in October.",
+      "articleUrl": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+      "category": "AI",
+      "filterTags": [
+        "AI",
+        "The Algorithm"
+      ],
+      "publishedAt": "2026-12-14T18:07:49+00:00",
+      "publisher": {
+        "name": "MIT Technology Review",
+        "domain": "technologyreview.com",
+        "website": "https://www.technologyreview.com/",
+        "logoUrl": "https://www.technologyreview.com/static/media/favicon.1cfcdb44759a0f93ddf5feb5405dd4cc.ico",
+        "faviconUrl": "https://www.technologyreview.com/static/media/favicon.1cfcdb44759a0f93ddf5feb5405dd4cc.ico",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Economy"
+        }
+      ]
+    },
+    {
+      "slug": "meet-skydive",
+      "title": "Meet Skydive",
+      "dek": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "aiSummary": "Skydive is a tool that lets ChatGPT view and control a Mac in real time. Users can give typed or voice commands to guide the AI while it performs tasks.",
+      "articleUrl": "https://openai.com/index/meet-skydive",
+      "category": "AI",
+      "filterTags": [
+        "ChatGPT",
+        "Mac"
+      ],
+      "publishedAt": "2026-12-14T18:00:00+00:00",
+      "publisher": {
+        "name": "OpenAI",
+        "domain": "openai.com",
+        "website": "https://openai.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=openai.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=openai.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Software"
+        }
+      ]
+    },
+    {
+      "slug": "is-insurance-the-answer",
+      "title": "Is insurance the answer?",
+      "dek": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "aiSummary": "Dean Ball examines the potential for insurance companies to utilize independent evaluations to determine the cost of risks associated with losing control of advanced AI agents. This approach aims to address safety concerns within research laboratories by quantifying the financial implications of such failures.",
+      "articleUrl": "https://openai.com/index/is-insurance-the-answer",
+      "category": "AI",
+      "filterTags": [
+        "Dean Ball",
+        "Frontier AI",
+        "Insurance",
+        "Risk Assessment"
+      ],
+      "publishedAt": "2026-12-14T18:00:00+00:00",
+      "publisher": {
+        "name": "OpenAI",
+        "domain": "openai.com",
+        "website": "https://openai.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=openai.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=openai.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Risk Management"
+        },
+        {
+          "name": "Insurance"
+        }
+      ]
+    },
+    {
+      "slug": "google-takes-on-meta-s-muse-with-gemini-agent",
+      "title": "Google Takes on Meta’s Muse With Gemini Agent",
+      "dek": "Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.",
+      "aiSummary": "Google's new Gemini Agent is a free, continuous-thread AI assistant that proactively offers help, signaling a shift away from conventional chatbots. Unlike typical chatbots, Gemini Agent maintains context across interactions and can prompt users before they request assistance.",
+      "articleUrl": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+      "category": "Artificial Intelligence",
+      "filterTags": [
+        "Google",
+        "Meta",
+        "Gemini Agent",
+        "chatbot"
+      ],
+      "publishedAt": "2026-12-14T17:01:57+00:00",
+      "publisher": {
+        "name": "WIRED",
+        "domain": "wired.com",
+        "website": "https://www.wired.com/",
+        "logoUrl": "https://www.wired.com/verso/static/wired-us/assets/favicon.ico",
+        "faviconUrl": "https://www.wired.com/verso/static/wired-us/assets/favicon.ico",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Artificial Intelligence"
+        },
+        {
+          "name": "Software"
+        }
+      ]
+    },
+    {
+      "slug": "small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists",
+      "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+      "dek": "The ability to avoid giving actionable answers to harmful requests is important for AI safety. Microsoft researchers found that Fool’s Gold, a defense that makes harmful AI answers unreliable, remained effective against Sparbliterate, a new technique that removed refusal more eff",
+      "aiSummary": "Microsoft researchers discovered that a defense mechanism named Fool's Gold remains effective against Sparbliterate, a new method designed to eliminate refusal behavior in artificial intelligence. This defense works by making harmful AI responses unreliable.",
+      "articleUrl": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+      "category": "AI",
+      "filterTags": [
+        "Microsoft",
+        "Fool's Gold",
+        "Sparbliterate"
+      ],
+      "publishedAt": "2026-12-14T17:01:03+00:00",
+      "publisher": {
+        "name": "Microsoft Research",
+        "domain": "microsoft.com",
+        "website": "https://www.microsoft.com/en-us/research/",
+        "logoUrl": "https://www.microsoft.com/en-us/research/wp-content/uploads/2024/07/About-page-promo_1066x600.jpg",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=microsoft.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Security"
+        },
+        {
+          "name": "Research"
+        }
+      ]
+    },
+    {
+      "slug": "what-should-companies-invest-in-when-ai-models-keep-getting-better",
+      "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+      "dek": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open sta",
+      "aiSummary": "This article from the Nemotron Labs blog series discusses how businesses can leverage the latest open models, datasets, and training techniques to build specialized AI systems on NVIDIA platforms. It highlights practical methods for utilizing open-state resources to adapt to continuously improving AI models.",
+      "articleUrl": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+      "category": "AI",
+      "filterTags": [
+        "NVIDIA",
+        "Nemotron Labs",
+        "Open Models",
+        "AI"
+      ],
+      "publishedAt": "2026-12-14T17:00:57+00:00",
+      "publisher": {
+        "name": "NVIDIA",
+        "domain": "nvidia.com",
+        "website": "https://blogs.nvidia.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=nvidia.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=nvidia.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Enterprise Technology"
+        }
+      ]
+    }
+  ]
+}
