@@ -1,0 +1,647 @@
+{
+  "news": [
+    {
+      "slug": "what-do-the-different-lines-mean-on-google-maps",
+      "title": "What do the different lines mean on Google Maps?",
+      "dek": "Google Maps uses colors to indicate how quickly traffic is moving, which are intuitive enough. But what do the thinner blue and green lines mean?",
+      "aiSummary": "While Google Maps uses intuitive colors to show traffic speed, the article addresses the specific meaning of thinner blue and green lines on the map interface.",
+      "articleUrl": "https://www.engadget.com/2345348/google-maps-different-lines-meaning/",
+      "category": "Technology",
+      "filterTags": [
+        "Google Maps",
+        "Traffic",
+        "UI"
+      ],
+      "publishedAt": "2026-12-20T01:30:00+00:00",
+      "publisher": {
+        "name": "Engadget",
+        "domain": "engadget.com",
+        "website": "https://www.engadget.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=engadget.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=engadget.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Technology"
+        },
+        {
+          "name": "Navigation"
+        }
+      ]
+    },
+    {
+      "slug": "what-does-it-mean-when-your-roku-player-has-a-red-light",
+      "title": "What does it mean when your Roku player has a red light?",
+      "dek": "Figure out how to get your streamer running like new.",
+      "aiSummary": "The article explains that a red light on a Roku player signals a problem and offers steps to resolve it. It covers checking power connections, resetting the device, and updating firmware to restore normal operation.",
+      "articleUrl": "https://www.engadget.com/2345343/red-light-on-roku-player-meaning/",
+      "category": "Hardware",
+      "filterTags": [
+        "Roku",
+        "Roku player"
+      ],
+      "publishedAt": "2026-12-20T01:00:00+00:00",
+      "publisher": {
+        "name": "Engadget",
+        "domain": "engadget.com",
+        "website": "https://www.engadget.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=engadget.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=engadget.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Hardware"
+        },
+        {
+          "name": "Streaming"
+        },
+        {
+          "name": "Consumer Electronics"
+        }
+      ]
+    },
+    {
+      "slug": "i-asked-an-ai-bot-to-make-my-phone-calls-here-s-what-happened",
+      "title": "I asked an AI bot to make my phone calls. Here's what happened",
+      "dek": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+      "aiSummary": "AI bots are increasingly used to place phone calls for people, with millions of calls already made. Experts warn about potential risks such as privacy concerns, regulatory issues, and the possibility of misuse.",
+      "articleUrl": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+      "category": "Artificial Intelligence",
+      "filterTags": [
+        "AI bots",
+        "phone calls"
+      ],
+      "publishedAt": "2026-12-20T00:40:33+00:00",
+      "publisher": {
+        "name": "BBC",
+        "domain": "bbc.com",
+        "website": "https://www.bbc.com/news/technology",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=bbc.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=bbc.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Artificial Intelligence"
+        },
+        {
+          "name": "Telecommunications"
+        },
+        {
+          "name": "Privacy & Security"
+        }
+      ]
+    },
+    {
+      "slug": "these-chromebooks-will-stop-getting-updates-in-2027",
+      "title": "These Chromebooks will stop getting updates in 2027",
+      "dek": "You can keep using your Chromebook, but there are some things to consider as updates end.",
+      "aiSummary": "Specific Chromebook models will cease receiving software updates in 2027. While users can continue to operate these devices, they should be aware of the implications and considerations associated with the end of support.",
+      "articleUrl": "https://www.engadget.com/2345332/chromebooks-stop-getting-updates-2027/",
+      "category": "Hardware",
+      "filterTags": [
+        "Chromebook",
+        "Chrome OS",
+        "Google"
+      ],
+      "publishedAt": "2026-12-20T00:30:00+00:00",
+      "publisher": {
+        "name": "Engadget",
+        "domain": "engadget.com",
+        "website": "https://www.engadget.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=engadget.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=engadget.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Hardware"
+        },
+        {
+          "name": "Consumer Tech"
+        }
+      ]
+    },
+    {
+      "slug": "spectral-representation-based-reinforcement-learning",
+      "title": "Spectral Representation-based Reinforcement Learning",
+      "dek": "In real-world applications with large state and action spaces, reinforcement learning (RL) typically employs function approximation to represent core components like the policies, value functions, and dynamics models. Although powerful approximations such as neural networks offer",
+      "aiSummary": "Reinforcement learning often uses function approximation to handle large state and action spaces, representing policies, value functions, and dynamics models. Neural networks are a powerful type of approximation used in these settings.",
+      "articleUrl": "http://jmlr.org/papers/v27/25-3174.html",
+      "category": "Artificial Intelligence",
+      "filterTags": [
+        "Reinforcement Learning",
+        "Function Approximation",
+        "Neural Networks",
+        "Policies",
+        "Value Functions",
+        "Dynamics Models"
+      ],
+      "publishedAt": "2026-12-20T00:00:00+00:00",
+      "publisher": {
+        "name": "Journal of Machine Learning Research",
+        "domain": "jmlr.org",
+        "website": "https://www.jmlr.org/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=jmlr.org&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=jmlr.org&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Artificial Intelligence"
+        },
+        {
+          "name": "Machine Learning"
+        },
+        {
+          "name": "Deep Learning"
+        }
+      ]
+    },
+    {
+      "slug": "enhancing-causal-effect-estimation-with-diffusion-generated-data",
+      "title": "Enhancing Causal Effect Estimation with Diffusion-Generated Data",
+      "dek": "Estimating causal effects from observational data is challenging due to missing counterfactual outcomes and the potential presence of unmeasured confounding. We propose Augmented Causal Effect Estimation (ACEE), a proxy-assisted framework that leverages conditional diffusion mode",
+      "aiSummary": "The paper tackles the challenge of estimating causal effects from observational data, where missing counterfactual outcomes and unmeasured confounding complicate analysis. It proposes Augmented Causal Effect Estimation (ACEE), a proxy-assisted framework that employs conditional diffusion models to generate data for more accurate causal inference.",
+      "articleUrl": "http://jmlr.org/papers/v27/25-0717.html",
+      "category": "Machine Learning",
+      "filterTags": [
+        "Augmented Causal Effect Estimation",
+        "ACEE",
+        "conditional diffusion models",
+        "causal inference"
+      ],
+      "publishedAt": "2026-12-20T00:00:00+00:00",
+      "publisher": {
+        "name": "Journal of Machine Learning Research",
+        "domain": "jmlr.org",
+        "website": "https://www.jmlr.org/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=jmlr.org&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=jmlr.org&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Machine Learning"
+        },
+        {
+          "name": "Causal Inference"
+        },
+        {
+          "name": "Data Science"
+        }
+      ]
+    },
+    {
+      "slug": "wall-street-s-china-stock-bets-go-awry-after-20-market-rout",
+      "title": "Wall Street’s China Stock Bets Go Awry After 20% Market Rout",
+      "dek": "Wall Street keeps betting on a revival in Chinese stocks. China keeps disappointing it.",
+      "aiSummary": "Wall Street continues to bet on a rebound in Chinese equities, but the market has fallen 20% and China has not met expectations.",
+      "articleUrl": "https://www.bloomberg.com/news/articles/2026-12-20/wall-street-s-china-stock-bets-go-awry-after-20-market-rout",
+      "category": "Finance",
+      "filterTags": [
+        "Wall Street",
+        "Chinese stocks",
+        "China"
+      ],
+      "publishedAt": "2026-12-20T00:00:00+00:00",
+      "publisher": {
+        "name": "Bloomberg",
+        "domain": "bloomberg.com",
+        "website": "https://www.bloomberg.com/technology",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Finance"
+        },
+        {
+          "name": "International Markets"
+        }
+      ]
+    },
+    {
+      "slug": "how-datasette-io-and-the-datasette-advent-calendar-are-built-on-top-of-datasette-advent-day-19",
+      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "dek": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) \nA behind-the-scenes look at how  datasette.io  runs on top of Datasette, how the new  Advent calendar  works, and how the video transcript pages are constructed using MacWhisper an",
+      "aiSummary": "The article provides a behind-the-scenes look at how datasette.io and the Datasette Advent calendar are built using the Datasette framework. It also details the construction of video transcript pages using MacWhisper.",
+      "articleUrl": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "category": "Web Development",
+      "filterTags": [
+        "Datasette",
+        "datasette.io",
+        "MacWhisper"
+      ],
+      "publishedAt": "2026-12-19T23:56:01+00:00",
+      "publisher": {
+        "name": "Simon Willison",
+        "domain": "simonwillison.net",
+        "website": "https://simonwillison.net",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=simonwillison.net&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=simonwillison.net&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Web Development"
+        },
+        {
+          "name": "Open Source"
+        }
+      ]
+    },
+    {
+      "slug": "australia-s-home-affairs-unit-hacked-in-non-stop-wave-of-attacks",
+      "title": "Australia’s Home Affairs Unit Hacked in Non-Stop Wave of Attacks",
+      "dek": "Australia’s home affairs department said it was struck by a cyberattack, the highest-profile government site to be hit in the unprecedented nationwide wave of hacks.",
+      "aiSummary": "Australia's home affairs department confirmed it was targeted by a cyberattack, marking the most prominent government site compromised in a widespread series of hacks across the country. The incident is part of an unprecedented nationwide wave of security breaches affecting multiple entities.",
+      "articleUrl": "https://www.bloomberg.com/news/articles/2026-12-19/australia-s-home-affairs-unit-hacked-in-non-stop-wave-of-attacks",
+      "category": "Security",
+      "filterTags": [
+        "Australia",
+        "Home Affairs",
+        "Cyberattack"
+      ],
+      "publishedAt": "2026-12-19T23:47:27+00:00",
+      "publisher": {
+        "name": "Bloomberg",
+        "domain": "bloomberg.com",
+        "website": "https://www.bloomberg.com/technology",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Security"
+        },
+        {
+          "name": "Government"
+        }
+      ]
+    },
+    {
+      "slug": "his-stunning-exam-results-sparked-suspicions-of-ai-cheating-then-he-was-found-dead",
+      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+      "dek": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+      "aiSummary": "The death of study coach Lee Jin-woo highlights how important exams are for Korean students' futures. His passing has sparked discussions about the intense pressure Korean students face.",
+      "articleUrl": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+      "category": "Education",
+      "filterTags": [
+        "Lee Jin-woo",
+        "study coach",
+        "Korean exams"
+      ],
+      "publishedAt": "2026-12-19T23:05:29+00:00",
+      "publisher": {
+        "name": "BBC",
+        "domain": "bbc.com",
+        "website": "https://www.bbc.com/news/technology",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=bbc.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=bbc.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Education"
+        },
+        {
+          "name": "Mental Health"
+        },
+        {
+          "name": "South Korean Society"
+        }
+      ]
+    },
+    {
+      "slug": "quoting-maciej-ceg-owski",
+      "title": "Quoting Maciej Cegłowski",
+      "dek": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants",
+      "aiSummary": "The article highlights a clear split among participants: those who used AI coding assistants for writing code or manipulating data were fully convinced of AI’s transformative potential, while those who only interacted with AI in text were less persuaded. This contrast underscores differing experiences with AI tools in practical work.",
+      "articleUrl": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "category": "Artificial Intelligence",
+      "filterTags": [
+        "AI coding assistants",
+        "AI"
+      ],
+      "publishedAt": "2026-12-19T21:53:24+00:00",
+      "publisher": {
+        "name": "Simon Willison",
+        "domain": "simonwillison.net",
+        "website": "https://simonwillison.net",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=simonwillison.net&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=simonwillison.net&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Artificial Intelligence"
+        },
+        {
+          "name": "Software Development"
+        }
+      ]
+    },
+    {
+      "slug": "faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "dek": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "aiSummary": "An FAA air traffic controller has complained that the rapid deployment of the SMART AI system has caused confusion and frustration among his colleagues. The controller described the integration as hasty.",
+      "articleUrl": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "category": "Aviation",
+      "filterTags": [
+        "FAA",
+        "AI",
+        "SMART system"
+      ],
+      "publishedAt": "2026-12-19T20:43:28+00:00",
+      "publisher": {
+        "name": "TechCrunch",
+        "domain": "techcrunch.com",
+        "website": "https://techcrunch.com/",
+        "logoUrl": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
+        "faviconUrl": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=32",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Aviation"
+        },
+        {
+          "name": "Artificial Intelligence"
+        }
+      ]
+    },
+    {
+      "slug": "is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "dek": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "aiSummary": "Anthropic said that it expects its approach to be unpopular. The company said, \"We expect this approach to be unpopular.\"",
+      "articleUrl": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "category": "AI",
+      "filterTags": [
+        "Anthropic"
+      ],
+      "publishedAt": "2026-12-19T20:05:57+00:00",
+      "publisher": {
+        "name": "TechCrunch",
+        "domain": "techcrunch.com",
+        "website": "https://techcrunch.com/",
+        "logoUrl": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
+        "faviconUrl": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=32",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Business Strategy"
+        }
+      ]
+    },
+    {
+      "slug": "mixture-of-experts-explained-why-a-1-1t-model-only-uses-55b-parameters",
+      "title": "Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters",
+      "dek": "A complete guide to mixture of experts (MoE). Learn how routers, shared experts and load balancing let Amazon Ergo run 55B of its 1.1T parameters per token, and why memory still scales with the full model. \n The post  Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B P",
+      "aiSummary": "The article explains the mixture of experts architecture, describing how routers, shared experts, and load balancing enable Amazon Ergo to activate only 55 billion of its 1.1 trillion parameters for each token. It also notes that memory usage still scales with the full model size.",
+      "articleUrl": "https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/",
+      "category": "Artificial Intelligence",
+      "filterTags": [
+        "Mixture of Experts",
+        "Amazon Ergo",
+        "Routers",
+        "Load Balancing",
+        "Shared Experts"
+      ],
+      "publishedAt": "2026-12-19T19:11:05+00:00",
+      "publisher": {
+        "name": "MarkTechPost",
+        "domain": "marktechpost.com",
+        "website": "https://www.marktechpost.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=marktechpost.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=marktechpost.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Artificial Intelligence"
+        },
+        {
+          "name": "Machine Learning"
+        },
+        {
+          "name": "Model Optimization"
+        }
+      ]
+    },
+    {
+      "slug": "inworld-ai-releases-realtime-stt-1-5-58-ms-speech-to-text-at-0-10-an-hour",
+      "title": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour",
+      "dek": "Inworld AI released Realtime STT-1.5, a streaming speech-to-text model for voice agents. It cuts conversational English errors 34%, adds SAVA turn detection, and costs $0.10 per audio hour on every plan. \n The post  Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0",
+      "aiSummary": "Inworld AI has launched its Realtime STT‑1.5 model, a streaming speech‑to‑text system designed for voice agents. The new model reduces conversational English errors by 34 % and introduces SAVA turn detection. It is priced at $0.10 per audio hour across all plans.",
+      "articleUrl": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/",
+      "category": "AI",
+      "filterTags": [
+        "Inworld AI",
+        "Realtime STT-1.5",
+        "SAVA",
+        "speech-to-text"
+      ],
+      "publishedAt": "2026-12-19T18:34:00+00:00",
+      "publisher": {
+        "name": "MarkTechPost",
+        "domain": "marktechpost.com",
+        "website": "https://www.marktechpost.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=marktechpost.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=marktechpost.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Speech Recognition"
+        },
+        {
+          "name": "Voice Technology"
+        }
+      ]
+    },
+    {
+      "slug": "ai-investment-cycle-faces-new-financing-challenges",
+      "title": "AI Investment Cycle Faces New Financing Challenges",
+      "dek": "Ann Miletti, Head of Equity Investments at Allspring Global Investments, joins Bloomberg This Weekend to discuss why she believes the AI earnings cycle has peaked as investors increasingly scrutinize the financing of AI infrastructure and returns on capital spending. Speaking wit",
+      "aiSummary": "Ann Miletti, Head of Equity Investments at Allspring Global Investments, argues that the AI earnings cycle has reached its peak. She notes that investors are now closely examining the financing methods for AI infrastructure and the returns on capital spending.",
+      "articleUrl": "https://www.bloomberg.com/news/videos/2026-12-19/ai-investment-cycle-faces-new-financing-challenges-video",
+      "category": "AI",
+      "filterTags": [
+        "Allspring Global Investments",
+        "Bloomberg",
+        "AI Infrastructure",
+        "Capital Spending"
+      ],
+      "publishedAt": "2026-12-19T18:24:13+00:00",
+      "publisher": {
+        "name": "Bloomberg",
+        "domain": "bloomberg.com",
+        "website": "https://www.bloomberg.com/technology",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Investment"
+        },
+        {
+          "name": "Finance"
+        }
+      ]
+    },
+    {
+      "slug": "from-market-rout-to-rally-how-we-navigated-wall-street-s-wild-week-in-stocks",
+      "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+      "dek": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
+      "aiSummary": "The article discusses the extreme volatility in the stock market last week, which saw a transition from a significant decline to a rally. It highlights that this period demonstrated the importance of holding sufficient cash reserves and maintaining the discipline to invest during periods when other market participants are selling.",
+      "articleUrl": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+      "category": "Finance",
+      "filterTags": [
+        "Wall Street",
+        "Stock Market",
+        "Volatility",
+        "Cash Management"
+      ],
+      "publishedAt": "2026-12-19T18:19:58+00:00",
+      "publisher": {
+        "name": "CNBC",
+        "domain": "cnbc.com",
+        "website": "https://www.cnbc.com/technology/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Finance"
+        },
+        {
+          "name": "Investing"
+        },
+        {
+          "name": "Markets"
+        }
+      ]
+    },
+    {
+      "slug": "ep237-top-ai-lab-model-families",
+      "title": "EP237: Top AI Lab Model Families",
+      "dek": "Every top AI lab now offers a family of models, and most of them go beyond text.",
+      "aiSummary": "Leading AI labs now provide a range of models, many of which extend beyond text. This shift reflects the growing demand for versatile AI tools.",
+      "articleUrl": "https://blog.bytebytego.com/p/ep237-top-ai-lab-model-families",
+      "category": "Artificial Intelligence",
+      "filterTags": [
+        "AI labs",
+        "model families",
+        "text generation"
+      ],
+      "publishedAt": "2026-12-19T16:31:17+00:00",
+      "publisher": {
+        "name": "ByteByteGo",
+        "domain": "bytebytego.com",
+        "website": "https://bytebytego.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=bytebytego.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=bytebytego.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Artificial Intelligence"
+        },
+        {
+          "name": "Machine Learning"
+        },
+        {
+          "name": "Technology"
+        }
+      ]
+    },
+    {
+      "slug": "airpods-max-2-return-to-record-low-399-during-amazon-s-last-minute-sale",
+      "title": "AirPods Max 2 return to record-low $399 during Amazon's last-minute sale",
+      "dek": "AirPods Max 2 are back down to the lowest price on record at $399 in Amazon's bid for your last-minute holiday business. Plus grab AirPods earbud deals from just $89. Save $150 on AirPods Max 2 for last-minute holiday gift-giving - Image credit: Apple AirPods Max 2 are currently ",
+      "aiSummary": "Apple's AirPods Max 2 are currently available at a record-low price of $399 during Amazon's last-minute holiday sale. This offer represents a $150 discount, making it a potential option for late holiday gift-giving, while other AirPods earbuds are also discounted starting at $89.",
+      "articleUrl": "https://appleinsider.com/articles/26/12/19/airpods-max-2-return-to-record-low-399-during-amazons-last-minute-sale?utm_source=rss",
+      "category": "Consumer Electronics",
+      "filterTags": [
+        "Apple",
+        "AirPods Max 2",
+        "Amazon",
+        "AirPods"
+      ],
+      "publishedAt": "2026-12-19T16:19:56+00:00",
+      "publisher": {
+        "name": "AppleInsider",
+        "domain": "appleinsider.com",
+        "website": "https://appleinsider.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=appleinsider.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=appleinsider.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Consumer Electronics"
+        },
+        {
+          "name": "Retail"
+        }
+      ]
+    }
+  ]
+}
