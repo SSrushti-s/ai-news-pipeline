@@ -1,0 +1,238 @@
+{
+  "news": [
+    {
+      "slug": "snap-s-350-million-settlement-includes-increased-protections-from-online-predators",
+      "title": "Snap's $350 million settlement includes increased protections from online predators",
+      "dek": "NC Attorney General Jeff Jackson provided more info on the various changes Snap will make for teen users.",
+      "aiSummary": "North Carolina Attorney General Jeff Jackson detailed the specific changes Snap will implement for teen users as part of a $350 million settlement. These measures are designed to enhance protections against online predators.",
+      "articleUrl": "https://www.engadget.com/2361769/snaps-350-million-settlement-includes-increased-protections-from-online-predators/",
+      "category": "Legal",
+      "filterTags": [
+        "Snap",
+        "NC Attorney General",
+        "Jeff Jackson"
+      ],
+      "publishedAt": "2027-01-02T01:39:00+00:00",
+      "publisher": {
+        "name": "Engadget",
+        "domain": "engadget.com",
+        "website": "https://www.engadget.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=engadget.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=engadget.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Legal"
+        },
+        {
+          "name": "Online Safety"
+        }
+      ]
+    },
+    {
+      "slug": "2026-in-llms-the-year-of-tools-in-a-loop",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "dek": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your co",
+      "aiSummary": "The year 2026 marked a significant milestone for large language models, characterized by the emergence of agents as a viable software category and a fundamental transformation in software development practices. This shift was commercially validated when Anthropic achieved a trillion-dollar IPO, indicating that AI labs had successfully established a sustainable business model.",
+      "articleUrl": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "category": "AI",
+      "filterTags": [
+        "LLMs",
+        "Anthropic",
+        "Agents",
+        "Software Development"
+      ],
+      "publishedAt": "2027-01-01T23:58:18+00:00",
+      "publisher": {
+        "name": "Simon Willison",
+        "domain": "simonwillison.net",
+        "website": "https://simonwillison.net",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=simonwillison.net&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=simonwillison.net&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Software Engineering"
+        },
+        {
+          "name": "Business"
+        }
+      ]
+    },
+    {
+      "slug": "anthropic-says-some-claude-user-data-was-unintentionally-sent-to-a-fraud-detection-vendor",
+      "title": "Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
+      "dek": "Anthropic said the data includes chat titles, page addresses and device locations from various Claude apps.",
+      "aiSummary": "Anthropic disclosed that certain user data, including chat titles, page addresses, and device locations from various Claude applications, was unintentionally transmitted to a fraud detection vendor. The company identified the specific types of information involved in this data exposure incident.",
+      "articleUrl": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+      "category": "AI",
+      "filterTags": [
+        "Anthropic",
+        "Claude",
+        "Fraud Detection"
+      ],
+      "publishedAt": "2027-01-01T22:36:00+00:00",
+      "publisher": {
+        "name": "Engadget",
+        "domain": "engadget.com",
+        "website": "https://www.engadget.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=engadget.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=engadget.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Data Privacy"
+        }
+      ]
+    },
+    {
+      "slug": "plaud-says-a-hacker-may-have-accessed-your-private-recordings-and-conversations",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "dek": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the mo",
+      "aiSummary": "Plaud has announced a data breach in which a hacker accessed user data, potentially including complete recordings, transcriptions, and AI summaries of private conversations. The company confirmed that the attacker actually accessed the sensitive information stored on their platform.",
+      "articleUrl": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "category": "Security",
+      "filterTags": [
+        "Plaud",
+        "AI voice recorder",
+        "data breach",
+        "transcription"
+      ],
+      "publishedAt": "2027-01-01T21:08:31+00:00",
+      "publisher": {
+        "name": "The Verge",
+        "domain": "theverge.com",
+        "website": "https://www.theverge.com/",
+        "logoUrl": "https://www.theverge.com/static-assets/icons/apple-touch-icon.png",
+        "faviconUrl": "https://www.theverge.com/static-assets/icons/favicon.ico",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Security"
+        },
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Consumer Electronics"
+        }
+      ]
+    },
+    {
+      "slug": "airpods-max-2-siri-ai-terrible-rumors-apple-s-worst-moments-of-2026",
+      "title": "AirPods Max 2, Siri AI, & terrible rumors: Apple's worst moments of 2026",
+      "dek": "It may have been an incredible year for Apple, but there were plenty of bad moments too. Here are Apple's worst moments from poor product launches to bad reporting. Apple Vision Pro continues to be a divisive product If you follow Apple, there's more news to catch up with than ev",
+      "aiSummary": "The article highlights Apple's most negative moments in 2026, ranging from poor product launches to inaccurate media reporting. It specifically notes that the Apple Vision Pro remains a divisive product despite the company's overall success that year.",
+      "articleUrl": "https://appleinsider.com/articles/27/01/01/airpods-max-2-siri-ai-terrible-rumors-apples-worst-moments-of-2026?utm_source=rss",
+      "category": "Consumer Electronics",
+      "filterTags": [
+        "Apple",
+        "AirPods Max 2",
+        "Siri AI",
+        "Apple Vision Pro"
+      ],
+      "publishedAt": "2027-01-01T20:30:00+00:00",
+      "publisher": {
+        "name": "AppleInsider",
+        "domain": "appleinsider.com",
+        "website": "https://appleinsider.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=appleinsider.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=appleinsider.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Consumer Electronics"
+        },
+        {
+          "name": "Technology News"
+        }
+      ]
+    },
+    {
+      "slug": "five-apps-andrew-o-hara-uses-every-day-for-work-and-play",
+      "title": "Five apps Andrew O'Hara uses every day for work and play",
+      "dek": "There are a lot of apps and games that I use regularly, but here are five that stand out to me, including a few recent releases across  iPhone , iPad, and Mac. The apps I use the most right now  Trying to narrow down my list of favorite apps is a daunting task. I use so many, for",
+      "aiSummary": "Andrew O'Hara highlights five specific apps and games that he uses regularly across iPhone, iPad, and Mac platforms. The selection includes several recent releases that stand out among his many daily tools.",
+      "articleUrl": "https://appleinsider.com/articles/27/01/01/five-apps-andrew-ohara-uses-every-day-for-work-and-play?utm_source=rss",
+      "category": "Consumer Tech",
+      "filterTags": [
+        "Andrew O'Hara",
+        "iPhone",
+        "iPad",
+        "Mac"
+      ],
+      "publishedAt": "2027-01-01T20:22:23+00:00",
+      "publisher": {
+        "name": "AppleInsider",
+        "domain": "appleinsider.com",
+        "website": "https://appleinsider.com/",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=appleinsider.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=appleinsider.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "Consumer Tech"
+        },
+        {
+          "name": "Mobile Apps"
+        }
+      ]
+    },
+    {
+      "slug": "anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+      "title": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+      "dek": "Anthropic PBC has apologized for sharing chat and location data with an outside vendor following two privacy incidents disclosed in recent days.",
+      "aiSummary": "Anthropic PBC has apologized for sharing user chat and location data with an outside vendor. This disclosure follows two recent privacy incidents that were revealed in the past few days.",
+      "articleUrl": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+      "category": "AI",
+      "filterTags": [
+        "Anthropic",
+        "Claude",
+        "Privacy"
+      ],
+      "publishedAt": "2027-01-01T20:12:38+00:00",
+      "publisher": {
+        "name": "Bloomberg",
+        "domain": "bloomberg.com",
+        "website": "https://www.bloomberg.com/technology",
+        "logoUrl": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=128",
+        "faviconUrl": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=128",
+        "colorHex": null,
+        "followersLabel": null,
+        "credibilityScore": 0.8
+      },
+      "topics": [
+        {
+          "name": "AI"
+        },
+        {
+          "name": "Data Privacy"
+        }
+      ]
+    }
+  ]
+}
